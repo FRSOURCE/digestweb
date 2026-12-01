@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-11-30T06:42:51.027Z</updated>
+    <updated>2026-12-01T17:04:34.398Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,332 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[AI Unlearning: Is Forgotten Information Just Hidden?]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/ai-unlearning-forgotten-or-hidden-information</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/ai-unlearning-forgotten-or-hidden-information"/>
+        <link rel="enclosure" href="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-TWLIFB-1200x627-1.png" type="image/png"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft Research reveals that AI models might not truly "forget" information, but rather hide it, making it recoverable with strategic prompts, challenging current unlearning test methodologies.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Microsoft Research conducted a study on AI model unlearning.
+- Standard tests often suggest AI successfully forgets information.
+- The study found that "forgotten" data might only be hidden.
+- Strategic prompts allowed researchers to recover supposedly unlearned information.
+- This highlights a gap between apparent forgetting and true data resistance.
+- The findings have implications for AI privacy and security.
+
+## Our Commentary
+
+This Microsoft Research piece is genuinely unsettling. The idea that AI models might not truly "unlearn" but merely hide information has massive implications for data privacy and security. It makes me question the efficacy of current unlearning techniques and what "erasure" really means in the context of complex models. We need to dig deeper into this.
+
+Original Link: https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AutoFA: A New Approach for Targeted AI Improvement]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/autofa-targeted-ai-improvement</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/autofa-targeted-ai-improvement"/>
+        <link rel="enclosure" href="https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png" type="image/png"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[NVIDIA and Hugging Face present AutoFA, a method aimed at enabling more precise and targeted improvements in AI models, potentially optimizing the fine-tuning process.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- AutoFA is introduced as a new initiative or method.
+- Its primary goal is to enable targeted improvements in AI.
+- This approach focuses on making AI enhancements more precise.
+- It could streamline the process of fine-tuning and optimization.
+- The article likely details the methodology behind AutoFA.
+
+## Our Commentary
+
+"Targeted AI Improvement" – this is what we need. The current state of AI development often feels like throwing compute at a problem until it works. A more surgical approach, like what AutoFA suggests, could drastically improve efficiency and reduce resource waste. I'm always looking for ways to make AI development less of a black box.
+
+Original Link: https://huggingface.co/blog/nvidia/autofa]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chris' Corner: A Look at the JPEG XL Image Format]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/chris-corner-jpeg-xl-image-format</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/chris-corner-jpeg-xl-image-format"/>
+        <link rel="enclosure" href="https://picsum.photos/id/941/800/450" type="image//id/941/800/450"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Chris Coyier shares his thoughts on the JPEG XL image format, discussing its naming, the official `.jxl` extension, and its potential impact on web development and browser compatibility.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Chris Coyier discusses the JPEG XL image format.
+- He comments on the format's name and its `.jxl` extension.
+- The article likely touches on the benefits of JPEG XL.
+- It may also address challenges related to browser support.
+- The discussion is relevant for web performance and image optimization.
+
+## Our Commentary
+
+JPEG XL has been a bit of a rollercoaster, hasn't it? I appreciate Chris's candid take on the naming and the practicalities of its adoption. We're always looking for better image formats for the web, and while the browser support story has been messy, it's still a format with a lot of promise. It's a good reminder that even seemingly small details like file extensions matter for adoption.
+
+Original Link: https://blog.codepen.io/2026/11/30/chris-corner-on-jpeg-xl/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS `@property`: Best Practice for Custom Property Types?]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/css-at-property-best-practice-custom-properties</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/css-at-property-best-practice-custom-properties"/>
+        <link rel="enclosure" href="https://blog.master.dev/wp-json/social-image-generator/v1/image/12153" type="image//wp-json/social-image-generator/v1/image/12153"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Frontend Masters explores whether declaring types for CSS custom properties with `@property` should be a universal best practice, detailing its requirements, advantages, and potential pitfalls.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- The article examines the use of `@property` for CSS custom properties.
+- It questions if declaring types with `@property` is always a best practice.
+- The discussion covers scenarios where `@property` is explicitly required.
+- It highlights the benefits gained from registering custom properties.
+- Potential "foot guns" or downsides of using `@property` are also explored.
+
+## Our Commentary
+
+`@property` is one of those CSS features that feels like a game-changer for component-driven design, but it also comes with its own set of complexities. This kind of nuanced discussion about when and how to use it, including the "foot guns," is incredibly valuable. We need more articles that go beyond just "here's how it works" to "here's how to use it _well_."
+
+Original Link: https://blog.master.dev/is-declaring-types-for-css-custom-properties-with-property-a-best-practice/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS `timeline-scope`: One Scroll, Multiple Carousels Explained]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/css-timeline-scope-multiple-carousels</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/css-timeline-scope-multiple-carousels"/>
+        <link rel="enclosure" href="https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png" type="image/png"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CSS-Tricks explores the `timeline-scope` property, showing how a single scroll or view timeline can control animations across multiple child and descendant elements, enabling complex carousel effects.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- The article explains the `timeline-scope` CSS property.
+- It demonstrates how one scroll timeline can control multiple animations.
+- Animations can be driven in any child or descendant element.
+- The example focuses on creating multiple carousels from a single scroll.
+- This feature enhances complex scroll-driven animation possibilities.
+
+## Our Commentary
+
+`timeline-scope` is one of those CSS features that feels like magic when you first see it. The ability to drive multiple animations from a single scroll is incredibly powerful for creating rich, interactive UIs. This kind of deep dive from CSS-Tricks is exactly what we need to understand and leverage these new web platform capabilities. I'm excited to see what developers build with this.
+
+Original Link: https://css-tricks.com/css-timeline-scope-multiple-carousels/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inside GitHub Copilot Code Review: Multi-Agent AI for Fewer Bugs]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/github-copilot-code-review-multi-agent-ai</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/github-copilot-code-review-multi-agent-ai"/>
+        <link rel="enclosure" href="https://github.blog/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png?fit=1920%2C1080" type="image/png"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[GitHub details how its Copilot code review leverages independent AI agents to find more bugs with reduced noise, offering a deeper look into its internal mechanisms.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- GitHub Copilot's code review now uses multiple independent AI agents.
+- This multi-agent approach aims to find more bugs.
+- The system is designed to reduce noise in code review suggestions.
+- The article explains the internal workings of this advanced AI feature.
+
+## Our Commentary
+
+We've been watching Copilot evolve, and this multi-agent approach for code review is fascinating. I wonder about the overhead of coordinating multiple agents versus a single, more powerful one. It feels like a step towards more sophisticated AI assistance, but also, how much 'noise' is truly eliminated? I'm always a bit skeptical of claims about 'less noise' when it comes to AI suggestions.
+
+Original Link: https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Private Vulnerability Reporting Reshapes Open Source Security on GitHub]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/github-private-vulnerability-reporting-open-source-security</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/github-private-vulnerability-reporting-open-source-security"/>
+        <link rel="enclosure" href="https://github.blog/wp-content/uploads/2026/11/ae7abe8a6102c05f108374036512e81500ce8b4ec9c3817b27ff7252e38287aa-1920x1080-1.png?fit=1920%2C1080" type="image/png"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[GitHub shares data on the widespread adoption of private vulnerability reporting, detailing its impact on open-source security, researcher engagement, and response times.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Private vulnerability reporting on GitHub is seeing record adoption.
+- More open-source repositories are using private channels for security reports.
+- Researchers are actively utilizing this feature at scale.
+- The report provides data on adoption rates and response times.
+- It also covers advisory metadata and future plans for the initiative.
+
+## Our Commentary
+
+This is genuinely good news. The idea of private vulnerability reporting has always felt like a no-brainer for open source, and seeing it gain traction is reassuring. It's a practical step towards making projects safer without immediately exposing critical flaws. We need more of this proactive security work.
+
+Original Link: https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Granite Docling V2: Compact Vision-Language Models for Documents]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/granite-docling-v2-compact-vision-language-models</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/granite-docling-v2-compact-vision-language-models"/>
+        <link rel="enclosure" href="https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png" type="image/png"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[IBM and Hugging Face unveil Granite Docling V2, an enhanced version of their compact vision-language models optimized for end-to-end document conversion and understanding.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Granite Docling V2 is a new release from IBM and Hugging Face.
+- It features compact vision-language models.
+- The models are specialized for end-to-end document conversion.
+- This update likely brings improvements in efficiency and accuracy.
+- It targets applications involving document understanding and processing.
+
+## Our Commentary
+
+Document AI is a huge, often overlooked, application area for LLMs. Granite Docling V2 sounds like a solid step forward for that specific niche. "Compact" is the keyword here; we need more specialized, efficient models rather than just bigger ones for every task. I'm curious about the real-world performance gains.
+
+Original Link: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hugging Face: State of Open Source AI, Fall 2026]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/hugging-face-state-of-open-source-ai-fall-2026</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/hugging-face-state-of-open-source-ai-fall-2026"/>
+        <link rel="enclosure" href="https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png" type="image/png"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Hugging Face releases its Fall 2026 report on the state of open-source AI, offering insights into trends, adoption, and key developments within its ecosystem.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Hugging Face published its "State of Open Source" report for Fall 2026.
+- The report provides an overview of the open-source AI landscape.
+- It likely covers trends, growth, and key contributions on the platform.
+- Insights into model development and community engagement are expected.
+
+## Our Commentary
+
+Hugging Face's "State of Open Source" reports are always a must-read for anyone tracking AI. They offer a crucial pulse check on where the community is heading and what's gaining traction. I'm always curious to see what new patterns emerge from their data.
+
+Original Link: https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing Olmicro: Small, Efficient Hybrid AI Models]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/introducing-olmicro-small-efficient-hybrid-ai-models</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/introducing-olmicro-small-efficient-hybrid-ai-models"/>
+        <link rel="enclosure" href="https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png" type="image/png"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Hugging Face announces Olmicro, a new series of compact and efficient hybrid AI models developed openly, aiming to make advanced AI more accessible for various applications.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Hugging Face introduces Olmicro, a new line of AI models.
+- Olmicro models are designed to be small and highly efficient.
+- They are described as "hybrid" models, suggesting novel architectures.
+- The development of Olmicro is conducted in the open.
+- These models aim to provide accessible AI solutions.
+
+## Our Commentary
+
+"Small, efficient hybrid models built in the open" – this is music to my ears. The push for smaller, more deployable models is critical for broader AI adoption, especially on edge devices or in scenarios where massive models are overkill. I'm eager to see the architectural details of these "hybrid" models. This feels like a step in the right direction for practical AI.
+
+Original Link: https://huggingface.co/blog/allenai/olmicro]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mat Marquis on Updating "JavaScript for Everyone" & Industry Changes]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/mat-marquis-javascript-for-everyone-update-industry-changes</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/mat-marquis-javascript-for-everyone-update-industry-changes"/>
+        <link rel="enclosure" href="https://piccalil.b-cdn.net/api/og-image?slug=another-q-and-a-with-javascript-for-everyone-author-mat-marquis/" type="image//api/og-image"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Mat Marquis, author of "JavaScript for Everyone," discusses the motivations behind a significant course update and shares his perspective on navigating the rapid changes and challenges within the tech industry.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Mat Marquis discusses the major update to his "JavaScript for Everyone" course.
+- He reveals motivations for the update, including "hubris" and "spite."
+- The update incorporated feedback and added coding exercises.
+- Marquis expresses concern over the decline of trustworthy web dev resources.
+- He offers advice for developers navigating recent tech industry changes.
+- The interview touches on the emotional toll of industry shifts on developers.
+
+## Our Commentary
+
+Mat Marquis's candidness about updating "JavaScript for Everyone" – driven by "spite" against the erosion of quality web dev resources – really resonates with me. It's a sentiment I've felt deeply. His perspective on the industry's changes and the impact on developers who care about craft is a crucial conversation. We need more voices like his pushing back against the noise.
+
+Original Link: https://piccalil.li/blog/another-q-and-a-with-javascript-for-everyone-author-mat-marquis/?ref=articles-rss-feed]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nathan Lambert on Post-Training & Open Models]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/nathan-lambert-post-training-open-models</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/nathan-lambert-post-training-open-models"/>
+        <link rel="enclosure" href="https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk" type="image//image/youtube/w_728,c_limit/Ud4sQz-5TOk"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Nathan Lambert shares insights from his recent talks, discussing the current state of post-training techniques and the landscape of open-source AI models.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Nathan Lambert summarizes his recent discussions and talks.
+- The talks focus on the state of post-training methods in AI.
+- Another key topic is the current landscape of open-source AI models.
+- The post likely provides links or summaries of these presentations.
+
+## Our Commentary
+
+Nathan Lambert always has interesting perspectives on the AI space. While this is a summary of past talks, it's a good way to catch up on his thinking about post-training and the open model ecosystem. I appreciate these kinds of personal reflections; they often cut through the hype.
+
+Original Link: https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post]]></content>
+        <author>
+            <name>Nathan Lambert</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Organizational AI Gap: Single-Player AI in a Multiplayer World]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/organizational-ai-gap-single-player-multiplayer</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/organizational-ai-gap-single-player-multiplayer"/>
+        <link rel="enclosure" href="https://substackcdn.com/image/fetch/$s_!XU5y!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22485fdb-55c4-414b-bacb-6a0819912be8_2400x1260.png" type="image/png"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This article from "One Useful Thing" explores the "Organizational AI Gap," analyzing the challenges of integrating individual-focused AI tools into collaborative, multi-user organizational structures.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- The article discusses the "Organizational AI Gap."
+- It highlights the challenge of using "single-player" AI tools.
+- These tools are often deployed in "multiplayer" organizational settings.
+- The piece likely explores the disconnects and integration difficulties.
+- It offers insights into practical AI adoption within companies.
+
+## Our Commentary
+
+"Single-player AIs in a multiplayer world" – what a perfect framing for the current state of enterprise AI. We've all seen individuals boost their productivity with AI, but scaling that across an organization is a whole different beast. This article sounds like it's hitting on a crucial, often overlooked, challenge. I'm always looking for insights into how AI actually integrates into workflows, not just what it _can_ do.
+
+Original Link: https://www.oneusefulthing.org/p/the-organizational-ai-gap]]></content>
+        <author>
+            <name>Ethan Mollick</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Simon Willison's Tool to Track Anthropic API Quota]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/simon-willison-anthropic-api-quota-tracker</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/simon-willison-anthropic-api-quota-tracker"/>
+        <link rel="enclosure" href="https://picsum.photos/id/446/800/450" type="image//id/446/800/450"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Simon Willison shares a highly specific tool he built to visualize his weekly Anthropic API allowance progress, helping him manage usage against percentage-based quotas.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Simon Willison created a tool called "Week Progress."
+- The tool helps visualize Anthropic API subscription limits.
+- It converts percentage-based Claude Code quotas into weekly progress.
+- This allows users to compare their usage against their allowance.
+- The tool addresses a specific pain point for AI developers.
+
+## Our Commentary
+
+Simon Willison's blog always delivers these hyper-specific, incredibly useful little tools. This one, for tracking Anthropic API quotas, is a perfect example of developer ingenuity solving a real-world friction point. It's a small thing, but it speaks volumes about the practical challenges of working with AI services. I love seeing these kinds of personal projects.
+
+Original Link: https://simonwillison.net/2026/Nov/30/week-progress/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vitest v5.2.0-beta.1 Introduces New Testing Features]]></title>
+        <id>https://digestweb.dev/articles/2026-11-30/vitest-v5-2-beta-new-testing-features</id>
+        <link href="https://digestweb.dev/articles/2026-11-30/vitest-v5-2-beta-new-testing-features"/>
+        <link rel="enclosure" href="https://opengraph.githubassets.com/0010c5b27700c71f9968969b7b75c0bc93ac962cca3d87601cdceb6dcd990441/vitest-dev/vitest/releases/tag/v5.2.0-beta.1" type="image/1"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Vitest's latest beta brings new features like AsyncLocalStorage for task tracking, improved fake timers with `tickMode`, and experimental options for seeding random values in tests.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Vitest v5.2.0-beta.1 is now available with new features.
+- It introduces `AsyncLocalStorage` for tracking current tasks in tests.
+- Fake timers now support a `tickMode` option for more control.
+- Experimental features include adding a `seed` option and `context.random`.
+- Users can now use `vi.useFakeRandom` and `restoreRandom`.
+- The update also allows seeding test repeats with `--replay-seed`.
+- Seeds are now displayed in test reports and the UI.
+- Performance improvements include parsing inlined modules once.
+
+## Our Commentary
+
+A beta release with some genuinely useful testing features. The `AsyncLocalStorage` for task tracking is a nice touch, and the random seeding options feel like a big win for reproducible tests. I'm also intrigued by the mention of Claude Opus 5.5 contributing to a feature – it's a small detail, but it makes me wonder how much AI is now directly involved in writing core library code.
+
+Original Link: https://github.com/vitest-dev/vitest/releases/tag/v5.2.0-beta.1]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The De-Individualizing Effect of AI on Communication]]></title>
         <id>https://digestweb.dev/articles/2026-11-26/ai-de-individualization-jack-despain-zhou</id>
