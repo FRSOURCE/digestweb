@@ -11,6 +11,189 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-02/claude-managed-agents-amazon-bedrock",
+            "content_html": "## Summary & Key Takeaways\n\n- Public preview launch for Claude Managed Agents on Amazon Bedrock.\n- Integrates directly with existing enterprise AWS security controls.\n- Streamlines agent deployment for corporate engineering teams.\n\n## Our Commentary\n\nPlacing autonomous agents inside corporate governance perimeters feels like a necessary safety dance. Enterprises won't touch unmanaged loops with a ten-foot pole.\n\nOriginal Link: https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+            "url": "https://digestweb.dev/articles/2026-12-02/claude-managed-agents-amazon-bedrock",
+            "title": "Claude Managed Agents for Amazon Bedrock in Public Preview",
+            "summary": "Developers can now build and deploy Claude agents using existing AWS governance controls on Bedrock.",
+            "image": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/eva-bench-goes-multilingual",
+            "content_html": "## Summary & Key Takeaways\n\n- Expands EVA-Bench to test multilingual model capabilities.\n- Highlights gaps between English benchmark scores and real-world performance.\n- Provides deeper insights into cross-lingual language model proficiency.\n\n## Our Commentary\n\nWe spend way too much time obsessing over English leaderboard scores while ignoring how models perform in the rest of the world. Good benchmarks should expose those blind spots.\n\nOriginal Link: https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+            "url": "https://digestweb.dev/articles/2026-12-02/eva-bench-goes-multilingual",
+            "title": "EVA-Bench Goes Multilingual",
+            "summary": "Recent benchmark evaluations reveal the limitations of English-centric scoring in modern AI models.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/expanded-font-fallbacks-css",
+            "content_html": "## Summary & Key Takeaways\n\n- Covers custom font registration using modern @font-face rules.\n- Explores managing variable font weights and rendering behavior.\n- Highlights strategies for smooth fallback typography loading.\n\n## Our Commentary\n\nVariable fonts are wonderful until layout shifts ruin your first contentful paint. Getting fallbacks right takes more care than most folks realize.\n\nOriginal Link: https://css-tricks.com/expanded-font-fallbacks/",
+            "url": "https://digestweb.dev/articles/2026-12-02/expanded-font-fallbacks-css",
+            "title": "Handling Expanded Font Fallbacks in CSS",
+            "summary": "A quick CSS-Tricks guide on registering variable fonts and configuring proper fallbacks.",
+            "image": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/frontiercs-2-ai-coding-agents-benchmark",
+            "content_html": "## Summary & Key Takeaways\n\n- Benchmarks 20 frontier models on 48 open-ended R&D tasks across 13 computer science domains.\n- Removes key contributions from published codebases and tasks agents with rewriting them.\n- Requires agents to beat original author benchmarks on development workloads and held-out tests.\n- Claude Opus 5.5 leads the pack by successfully passing 28 out of 48 tasks (58%).\n- Gemini 4 Carbon and Argon follow closely with 26 completed tasks.\n\n## Our Commentary\n\nThis is how you actually test coding agents. Instead of solving toy puzzles, they are dropping models into messy, real-world research codebases and telling them to outperform human authors. Seeing top models clear over fifty percent of these tasks is genuinely mind-bending.\n\nOriginal Link: http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+            "url": "https://digestweb.dev/articles/2026-12-02/frontiercs-2-ai-coding-agents-benchmark",
+            "title": "FrontierCS 2: Testing AI Agents on Real Computer Science R&D",
+            "summary": "A new benchmark strips core contributions from 48 published CS papers to test whether frontier AI agents can write better code than the original authors.",
+            "image": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/molmoweb-2-visual-web-agents",
+            "content_html": "## Summary & Key Takeaways\n\n- Focuses on open visual web agents powered by reinforcement learning.\n- Released via Hugging Face in collaboration with Allen AI.\n- Aims to improve browser navigation and interaction capabilities for open models.\n\n## Our Commentary\n\nOpen-source visual agents are catching up to proprietary offerings faster than expected. Giving models native vision and browser execution loops changes the game entirely.\n\nOriginal Link: https://huggingface.co/blog/allenai/molmoweb2",
+            "url": "https://digestweb.dev/articles/2026-12-02/molmoweb-2-visual-web-agents",
+            "title": "MolmoWeb 2 Advances Open Visual Web Agents",
+            "summary": "Hugging Face and Allen AI introduce MolmoWeb 2, advancing open-source visual web agents trained with reinforcement learning.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/new-ways-to-build-with-claude-on-aws",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces Claude Managed Agents for Amazon Bedrock in public preview.\n- Highlights on-premises deployment options via AWS AI Factories.\n- Expands developer choices for agent orchestration in secure environments.\n\n## Our Commentary\n\nAgentic workflows are getting productized at a dizzying pace. The real test is whether these managed layers actually reduce friction or just add another abstraction tax.\n\nOriginal Link: https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+            "url": "https://digestweb.dev/articles/2026-12-02/new-ways-to-build-with-claude-on-aws",
+            "title": "New Ways to Build with Claude on AWS",
+            "summary": "Anthropic highlights new options for deploying managed agents and hosting Claude models through AWS.",
+            "image": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/openai-expands-proactive-chatgpt-features",
+            "content_html": "## Summary & Key Takeaways\n\n- Proactive assistant capabilities roll out globally to ChatGPT Plus subscribers.\n- Designed to handle everyday tasks and interact across multiple applications.\n- Aims to streamline personal and professional workflows.\n\n## Our Commentary\n\nMoving from reactive chat boxes to proactive assistants is the obvious trajectory. I am equal parts excited and exhausted by software trying to anticipate my every move.\n\nOriginal Link: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+            "url": "https://digestweb.dev/articles/2026-12-02/openai-expands-proactive-chatgpt-features",
+            "title": "OpenAI Expands Proactive ChatGPT Features for Plus Users",
+            "summary": "OpenAI rolls out proactive assistant capabilities to ChatGPT Plus users worldwide.",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&amp;h=900&amp;fit=fill",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/pnpm-12-26-cli-tools",
+            "content_html": "## Summary & Key Takeaways\n\n- Installs command-line tools like jq and GitHub CLI straight from publisher archives.\n- Adds sideEffectsCache.key configurations to isolate builds targeting different runtimes.\n- Separates supportedArchitectures lists for lockfile coverage and local downloads.\n- Strips control characters from registry metadata during pnpm view.\n\n## Our Commentary\n\nPulling CLI tools directly through package managers blurs the line between project dependencies and system setup in a fascinating way. We are moving toward environments that bootstrap themselves entirely from a lockfile.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v12.26.0",
+            "url": "https://digestweb.dev/articles/2026-12-02/pnpm-12-26-cli-tools",
+            "title": "pnpm 12.26 Adds Direct CLI Tool Installation",
+            "summary": "The latest pnpm release lets you install command-line tools like ripgrep and GitHub CLI directly from publishers.",
+            "image": "https://opengraph.githubassets.com/80eeaac2d2679ac8a28beb712cff4629397e317a044665b9ef203fcbe6ffd78b/pnpm/pnpm/releases/tag/v12.26.0",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/run-claude-on-premises-aws-ai-factories",
+            "content_html": "## Summary & Key Takeaways\n\n- Brings Claude models directly into private data centers.\n- Relies on infrastructure built and managed by AWS AI Factories.\n- Caters to enterprise security and compliance requirements.\n\n## Our Commentary\n\nEnterprise data governance demands physical control, so bridging cloud intelligence with on-prem infrastructure makes total sense. Nobody wants their proprietary data traversing the open web if they can avoid it.\n\nOriginal Link: https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+            "url": "https://digestweb.dev/articles/2026-12-02/run-claude-on-premises-aws-ai-factories",
+            "title": "Run Claude On-Premises via AWS AI Factories",
+            "summary": "Organizations can now access Anthropic's models on-premises using infrastructure operated by AWS.",
+            "image": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories/opengraph-image/og",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/testing-flashing-content-accessibility",
+            "content_html": "## Summary & Key Takeaways\n\n- Examines WCAG success criteria for three flashes or below threshold rules.\n- Highlights that standard compliance testing toolsets often mark flashing checks as untested.\n- Discusses the difficulties testers face regarding seizure, vestibular, and headache triggers.\n- Emphasizes the need for better automated verification of rapid visual changes.\n\n## Our Commentary\n\nIt is wild that automated accessibility tooling still struggles to safely evaluate flashing content. We preach modern web standards while leaving critical seizure and vestibular checks marked as untested in official compliance audits.\n\nOriginal Link: https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/?ref=articles-rss-feed",
+            "url": "https://digestweb.dev/articles/2026-12-02/testing-flashing-content-accessibility",
+            "title": "Testing Flashing Content for Accessibility Compliance",
+            "summary": "An in-depth look at the gaps in automated tools and testing processes for seizure and vestibular disorders under WCAG 2.2.",
+            "image": "https://piccalil.b-cdn.net/api/og-image?slug=testing-flashing-content-for-accessibility-issues/",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/vite-v8-4-1",
+            "content_html": "## Summary & Key Takeaways\n\n- Updates Rolldown-related dependencies and exposes ResolvedEnvironmentOptions.\n- Fixes a fallback issue for es-module-lexer when WASM SIMD is unavailable.\n- Treats Bun as a runtime builtin instead of a Node builtin.\n- Avoids descriptor round-trips when injecting the SSR flag during builds.\n\n## Our Commentary\n\nAnother day, another solid drop from the Vite crew. Watching them slowly stitch Rolldown deeper into the core machinery makes you realize how relentless the build-tool arms race has become.\n\nOriginal Link: https://github.com/vitejs/vite/releases/tag/v8.4.1",
+            "url": "https://digestweb.dev/articles/2026-12-02/vite-v8-4-1",
+            "title": "Vite v8.4.1 Released",
+            "summary": "Vite v8.4.1 arrives with Rolldown CSS module size integration and internal bug fixes.",
+            "image": "https://opengraph.githubassets.com/c7d37444b0ec15d2c1e1f372d560eeb6b808e6a0f8688169760f95b5cb7e1b61/vitejs/vite/releases/tag/v8.4.1",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-02/what-the-rain-saw-threejs-glsl",
+            "content_html": "## Summary & Key Takeaways\n\n- Uses Three.js and GLSL to render a real-time digital oil painting.\n- Captures a single frozen second of motion to create atmospheric depth.\n- Demonstrates advanced shader techniques for artistic web experiences.\n\n## Our Commentary\n\nCodrops never misses when it comes to pushing what the browser can handle visually. There is something intensely hypnotic about watching shaders mimic traditional canvas mediums this smoothly.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/02/what-the-rain-saw/",
+            "url": "https://digestweb.dev/articles/2026-12-02/what-the-rain-saw-threejs-glsl",
+            "title": "What the Rain Saw: Real-Time Browser Oil Painting",
+            "summary": "Explore how a frozen second of time powers a real-time oil painting built with Three.js and GLSL.",
+            "image": "https://picsum.photos/id/881/800/450",
+            "date_modified": "2026-12-02T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-01/astral-ty-1-0-python-type-checker",
+            "content_html": "## Summary & Key Takeaways\n\n- Hits version 1.0 and is officially recommended for production workloads.\n- Serves as the default type checker across millions of lines of Python at OpenAI.\n- Delivers a median 24x speedup and a 73% reduction in peak memory usage internally.\n- Includes built-in Django support via compatible type packages.\n\n## Our Commentary\n\nAstral is systematically rewriting the foundational tooling of the Python ecosystem. A twenty-four times speedup on type checking changes how fast your feedback loop feels during heavy development.\n\nOriginal Link: https://simonwillison.net/2026/Dec/1/ty/",
+            "url": "https://digestweb.dev/articles/2026-12-01/astral-ty-1-0-python-type-checker",
+            "title": "Astral's Ty 1.0 Python Type Checker Reaches Production Ready",
+            "summary": "Astral's fast Python type checker hits 1.0, boasting massive speedups and adoption as the default checker at OpenAI.",
+            "image": "https://picsum.photos/id/848/800/450",
+            "date_modified": "2026-12-01T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-01/at-protocol-spaces-public-beta",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces private and selectively shared data models to AT Protocol.\n- Allows users to host private data on personal data servers attached to designated spaces.\n- Enables developers to build applications supporting group-restricted data access.\n- Shifts the protocol beyond purely public timelines and feeds.\n\n## Our Commentary\n\nDecentralized networks have struggled with the all-or-nothing nature of public feeds. Giving apps a protocol-native way to handle private group data opens up actual social utility beyond microblogging.\n\nOriginal Link: https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+            "url": "https://digestweb.dev/articles/2026-12-01/at-protocol-spaces-public-beta",
+            "title": "AT Protocol Launches Public Beta for Spaces",
+            "summary": "Bluesky's underlying protocol introduces Spaces, bringing private and selectively shared data models to the decentralized social web.",
+            "image": "https://picsum.photos/id/891/800/450",
+            "date_modified": "2026-12-01T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-01/cellgemma-deepmind-cancer-research",
+            "content_html": "## Summary & Key Takeaways\n\n- Predicts cellular responses to accelerate oncology research.\n- Built on Google's open model family foundations.\n- Targets complex biological data modeling for scientific discovery.\n\n## Our Commentary\n\nSeeing models applied to structural biology and cell response prediction is where the hype actually justifies itself. This is real, tangible scientific leverage.\n\nOriginal Link: https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+            "url": "https://digestweb.dev/articles/2026-12-01/cellgemma-deepmind-cancer-research",
+            "title": "Google DeepMind Introduces CellGemma for Cancer Research",
+            "summary": "DeepMind releases CellGemma to predict cellular responses and help accelerate cancer research.",
+            "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+            "date_modified": "2026-12-01T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-01/css-alpha-function-reference",
+            "content_html": "## Summary & Key Takeaways\n\n- Explains the mechanics of the CSS alpha() relative color function.\n- Demonstrates how to dynamically add transparency to existing color values.\n- Simplifies color manipulation directly within stylesheets.\n\n## Our Commentary\n\nRelative colors in CSS have quietly eliminated so many preprocessor hacks. Being able to derive alpha channels on the fly right inside native syntax is liberating.\n\nOriginal Link: https://css-tricks.com/almanac/functions/a/alpha/",
+            "url": "https://digestweb.dev/articles/2026-12-01/css-alpha-function-reference",
+            "title": "Understanding the CSS alpha() Function",
+            "summary": "An overview of how the CSS alpha() function applies transparency modifications to relative colors.",
+            "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+            "date_modified": "2026-12-01T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-01/datasette-1-0a46-release",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds browser-based streaming upload support for large CSV and TSV files.\n- Introduces incoming many-to-one foreign key listings on row detail pages.\n- Launches alongside an advent calendar video series demonstrating new capabilities.\n\n## Our Commentary\n\nSimon's relentless iteration on Datasette continues to inspire. Watching 1.0 slowly solidify into a robust data exploration platform has been a masterclass in independent open-source maintenance.\n\nOriginal Link: https://simonwillison.net/2026/Dec/1/datasette-2/",
+            "url": "https://digestweb.dev/articles/2026-12-01/datasette-1-0a46-release",
+            "title": "Datasette 1.0a46 Released with Browser CSV Uploads",
+            "summary": "The latest Datasette alpha introduces client-side CSV streaming uploads and enhanced foreign key relationship views.",
+            "image": "https://picsum.photos/id/831/800/450",
+            "date_modified": "2026-12-01T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-01/google-antigravity-scientific-data-curation",
+            "content_html": "## Summary & Key Takeaways\n\n- Transforms academic papers into structured datasets and verified manuscripts.\n- Focuses on accurate scientific data curation and citation verification.\n- Streamlines research synthesis for technical literature.\n\n## Our Commentary\n\nAutomating citation verification and dataset extraction from messy PDFs could save researchers hundreds of tedious hours. If it actually works without hallucinations, it's a massive win.\n\nOriginal Link: https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+            "url": "https://digestweb.dev/articles/2026-12-01/google-antigravity-scientific-data-curation",
+            "title": "Google Antigravity Automates Scientific Data Curation",
+            "summary": "Google introduces Antigravity to turn scientific literature into verified datasets and manuscripts.",
+            "image": "https://picsum.photos/id/167/800/450",
+            "date_modified": "2026-12-01T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-01/large-csv-imports-in-datasette",
+            "content_html": "## Summary & Key Takeaways\n\n- Kicks off a December advent calendar highlighting new Datasette features.\n- Demonstrates browser-based streaming and parsing of large CSV and TSV files.\n- Uploads 26,000 rows of iNaturalist data in seconds using the insert API.\n- Showcases built-in faceting and a new column reordering UI.\n\n## Our Commentary\n\nClient-side file streaming is such a clean architectural pattern. Pushing the heavy lifting of parsing gigabytes of CSV into the browser keeps the server lean and snappy.\n\nOriginal Link: https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+            "url": "https://digestweb.dev/articles/2026-12-01/large-csv-imports-in-datasette",
+            "title": "Streaming Large CSV Imports Directly in Datasette",
+            "summary": "Simon Willison demonstrates how Datasette 1.0a46 streams and parses large CSV files entirely in the browser before sending batches to the insert API.",
+            "image": "https://picsum.photos/id/624/800/450",
+            "date_modified": "2026-12-01T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-11-30/ai-unlearning-forgotten-or-hidden-information",
             "content_html": "## Summary & Key Takeaways\n\n- Microsoft Research conducted a study on AI model unlearning.\n- Standard tests often suggest AI successfully forgets information.\n- The study found that \"forgotten\" data might only be hidden.\n- Strategic prompts allowed researchers to recover supposedly unlearned information.\n- This highlights a gap between apparent forgetting and true data resistance.\n- The findings have implications for AI privacy and security.\n\n## Our Commentary\n\nThis Microsoft Research piece is genuinely unsettling. The idea that AI models might not truly \"unlearn\" but merely hide information has massive implications for data privacy and security. It makes me question the efficacy of current unlearning techniques and what \"erasure\" really means in the context of complex models. We need to dig deeper into this.\n\nOriginal Link: https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
             "url": "https://digestweb.dev/articles/2026-11-30/ai-unlearning-forgotten-or-hidden-information",
