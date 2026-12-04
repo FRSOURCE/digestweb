@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Wed, 02 Dec 2026 22:25:44 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 01:46:55 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,230 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Can AI Agents Be Trusted With Accounting Work?]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/ai-agents-accounting-benchmark</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/ai-agents-accounting-benchmark</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Surge AI tests whether AI agents can handle messy professional accounting tasks and catch hidden discrepancies.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Evaluates agent performance on professional accounting tasks.
+- Tests handling of messy evidence and unflagged discrepancies.
+- Examines whether agents know when to abstain from making erroneous changes.
+- Highlights the current gap between general task execution and domain-specific financial precision.
+
+## Our Commentary
+
+Accounting is the ultimate test of cautious agent behavior because a single hallucinated comma can ruin someone's fiscal year. Watching benchmarks test restraint rather than just generation is a welcome shift.
+
+Original Link: https://www.surgehq.ai/blog/dayjob-accounting]]></content:encoded>
+            <enclosure url="https://cdn.prod.website-files.com/68dcd2ceb173c46fa029931c/6b11a7ce5dde678a127b1f5d_CleanShot%202026-12-03%20at%209.32.30%20AM%402x.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Is Amazon's Writing Culture Collapsing Under AI?]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/amazons-writing-culture-ai-collapse</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/amazons-writing-culture-ai-collapse</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An analysis into whether Amazon's famous six-pager memo culture is degrading due to AI generation and reading.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores the degradation of Amazon's traditional 'six-pager' decision-making documents.
+- Suggests that memo creation is increasingly outsourced to LLMs.
+- Notes that executives are reportedly using AI to read and summarize documents as well.
+- Raises concerns about the loss of deep critical thinking when machines talk to machines instead of humans.
+
+## Our Commentary
+
+If AI writes the memo and AI summarizes the memo, did any human actually think? We are fast approaching an absurd corporate dystopia where software agents argue with each other while humans nod along. It's efficient until you realize nobody understands what the company is actually doing anymore.
+
+Original Link: https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/]]></content:encoded>
+            <author>Gergely Orosz</author>
+            <enclosure url="https://picsum.photos/id/976/800/450" length="0" type="image//id/976/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[Looking Back on the 2026 Midterms with Claude]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/claude-2026-midterms-research</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/claude-2026-midterms-research</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An analysis of how people interacted with Claude for information during the 2026 US midterm elections.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Examines user interaction data with Claude during the 2026 US midterms.
+- Roughly 10% of US conversations on Election Day touched on politics.
+- Most political sessions involved users searching for factual information rather than persuasive outputs.
+- Highlights the role AI assistants play as information retrieval tools during civic events.
+
+## Our Commentary
+
+It's wild that AI interfaces are now primary information utilities during major elections. I'm glad users are mostly using them to hunt for facts, but the burden on model providers to remain neutral is massive. Nobody signed up to be an election referee.
+
+Original Link: https://www.anthropic.com/research/2026-midterms]]></content:encoded>
+            <enclosure url="https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[CSS Almanac: translate3d()]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/css-translate3d-reference</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/css-translate3d-reference</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A quick reference guide for the CSS translate3d() transform function across three-dimensional space.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Details the functionality of the CSS translate3d() transform function.
+- Moves elements along the X, Y, and Z axes in 3D space.
+- Often used historically to force hardware acceleration on browser composite layers.
+
+## Our Commentary
+
+A classic CSS-Tricks almanac entry. Even with modern layout engines, remembering how the Z-axis behaves in transforms is something we all look up at least once a month.
+
+Original Link: https://css-tricks.com/almanac/functions/t/translate3d/]]></content:encoded>
+            <enclosure url="https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp" length="0" type="image/webp"/>
+        </item>
+        <item>
+            <title><![CDATA[Google Antigravity Arrives in Eclipse IDE]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/google-antigravity-eclipse-ide</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/google-antigravity-eclipse-ide</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Google Antigravity brings autonomous Gemini agents into the Eclipse workspace for enterprise developers.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Integrates Google Antigravity into the Eclipse Marketplace.
+- Brings Gemini-powered autonomous coding agents directly to enterprise Java and C/C++ workflows.
+- Hooks into native Eclipse features like the Compare editor and terminal buffers.
+- Includes workspace trust controls to protect uncommitted changes during background agent execution.
+
+## Our Commentary
+
+Eclipse users finally get their autonomous agent integration. It feels like every IDE under the sun is turning into a multi-agent control center overnight. I just hope the background sandboxes don't go rogue on legacy enterprise codebases.
+
+Original Link: https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/]]></content:encoded>
+            <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/antigravity-eclipse-hero-light-di.2e16d0ba.fill-1200x600.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[How OpenAI Measures AI Alignment]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/how-openai-measures-alignment</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/how-openai-measures-alignment</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A breakdown of static evals, training monitoring, and adversarial auditing used to measure AI alignment.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores the methodologies OpenAI uses to evaluate model alignment.
+- Details the role of static benchmarks and evaluations.
+- Covers automated and human monitoring during active training and deployment phases.
+- Discusses adversarial auditing to uncover blind spots and failure modes.
+- Acknowledges the current limitations inherent in each testing approach.
+
+## Our Commentary
+
+Transparency reports on alignment always read like a high-stakes tightrope walk. Everyone knows static evals leak and humans miss subtle edge cases. It's good to see them spell out the limitations explicitly instead of pretending they've solved alignment.
+
+Original Link: https://openai.com/index/how-we-measure-alignment]]></content:encoded>
+            <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Introducing TanStack Oracles]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/introducing-tanstack-oracles</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/introducing-tanstack-oracles</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An early preview of TanStack Oracles, a framework designed for defining software behavior and validating real implementations.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Previewing TanStack Oracles, a new framework approach for defining software requirements.
+- Focuses on specifying how software should behave rather than just writing traditional unit tests.
+- Tests real-world implementations against declared requirements.
+- Created by the TanStack team, expanding their footprint beyond state management and UI libraries.
+- Aimed at improving architectural correctness and developer confidence.
+
+## Our Commentary
+
+We didn't necessarily expect TanStack to tackle requirement definition and validation next, but honestly, it makes sense. The ecosystem keeps creeping upstream into how we think about app architecture. I'm curious if this actually changes how we write tests or just adds another layer of abstraction we have to learn.
+
+Original Link: https://tanstack.com/blog/introducing-tanstack-oracles]]></content:encoded>
+            <enclosure url="https://tanstack.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=80,format=auto/blog-assets/introducing-tanstack-oracles/header.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Molmo 3: Open Vision-Language Model with 3D Grounding]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/molmo-3-open-vision-language-model</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/molmo-3-open-vision-language-model</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Allen AI introduces Molmo 3, bringing spatial understanding and 3D grounding to open VLMs.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Introduces Molmo 3, an open-source vision-language model.
+- Focuses on 3D understanding and precise spatial grounding.
+- Bridges the gap between 2D image tokenization and real-world spatial reasoning.
+- Released by Allen AI to support open vision research.
+
+## Our Commentary
+
+Spatial understanding is the missing link for vision models trying to interact with physical or virtual environments. Watching open-source alternatives catch up to proprietary spatial reasoning is happening way faster than expected.
+
+Original Link: https://huggingface.co/blog/allenai/molmo3]]></content:encoded>
+            <enclosure url="https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Building Procedural Textures with Three.js and TSL]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/procedural-organic-texture-threejs-tsl</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/procedural-organic-texture-threejs-tsl</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Learn how to build organic, procedural ink shaders in Three.js using TSL on WebGPU.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Breaks down the ink shader behind the Propagande portfolio.
+- Built using Three.js Shading Language (TSL) running on WebGPU.
+- Covers drifting Voronoi shapes, hatching, grain, and gradient maps.
+- Demonstrates how to achieve organic, analog-feeling textures programmatically in the browser.
+- Highlights the power and flexibility of modern web graphics APIs.
+
+## Our Commentary
+
+There is something endlessly satisfying about watching procedural graphics evolve past raw GLSL boilerplate. TSL makes this kind of math approachable without losing that raw, pixel-pushing magic. Codrops always delivers the kind of visual eye candy that makes you want to drop everything and build a demo.
+
+Original Link: https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/]]></content:encoded>
+            <enclosure url="https://picsum.photos/id/839/800/450" length="0" type="image//id/839/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[Tech Leaders Urge Urgent Move to Post-Quantum Encryption]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/urgent-move-to-post-quantum-encryption</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/urgent-move-to-post-quantum-encryption</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Cloudflare CEO Matthew Prince and major tech leaders warn that encrypted systems must upgrade to post-quantum standards immediately.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Highlights a joint statement from major tech companies including Apple, Anthropic, Google, and Microsoft.
+- Cloudflare CEO Matthew Prince stresses the urgency of migrating encrypted systems.
+- Focuses on transitioning to post-quantum (or post-AI) cryptographic standards.
+- Warns against underestimating incoming threats to current encryption protocols.
+
+## Our Commentary
+
+When executives from competing giants like Apple, Google, and Microsoft issue a joint warning, you stop scrolling. There's a ticking clock on current encryption methods that people outside security circles completely ignore. Moving the entire web stack over to post-quantum algorithms is going to be an absolute logistical nightmare.
+
+Original Link: https://simonwillison.net/2026/Dec/3/matthew-prince/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/762/800/450" length="0" type="image//id/762/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/visionpsy2-sub-1b-on-device-vlm</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/visionpsy2-sub-1b-on-device-vlm</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A look at VisionPsy2, a compact sub-1B vision-language model built for on-device execution.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Targets the sub-1B parameter weight class for vision-language models.
+- Optimized for resource-constrained, on-device execution.
+- Explores efficiency trade-offs without heavily degrading visual comprehension.
+- Useful for local inference pipelines on consumer hardware.
+
+## Our Commentary
+
+Tiny models that can actually parse images locally are getting surprisingly punchy. We love seeing anything that reduces our reliance on cloud round-trips for basic vision tasks.
+
+Original Link: https://huggingface.co/blog/qvac/visionpsy2-blog]]></content:encoded>
+            <enclosure url="https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif" length="0" type="image/gif"/>
+        </item>
         <item>
             <title><![CDATA[Claude Managed Agents for Amazon Bedrock in Public Preview]]></title>
             <link>https://digestweb.dev/articles/2026-12-02/claude-managed-agents-amazon-bedrock</link>
@@ -33,6 +257,27 @@ Placing autonomous agents inside corporate governance perimeters feels like a ne
 
 Original Link: https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock]]></content:encoded>
             <enclosure url="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og" length="0" type="image//resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og"/>
+        </item>
+        <item>
+            <title><![CDATA[Datasette Charts: Automated Data Visualization]]></title>
+            <link>https://digestweb.dev/articles/2026-12-02/datasette-charts-plugin</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-02/datasette-charts-plugin</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison highlights Datasette Charts, a new plugin that automatically suggests visualizations based on data shape.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Introduces Datasette Charts as part of the Datasette Advent calendar series.
+- Automatically recommends charts based on the underlying shape of queried data.
+- Supports maps, line charts, bar charts, calendar heatmaps, and box plots.
+- Simplifies quick exploratory data analysis directly inside SQLite-backed interfaces.
+
+## Our Commentary
+
+Simon's annual Datasette advent calendar is always a treat, and auto-charting is a fantastic addition. Sometimes you just want to dump a random CSV into a local tool and see what the data actually looks like without clicking through a dozen configuration menus.
+
+Original Link: https://simonwillison.net/2026/Dec/2/datasette-charts/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/813/800/450" length="0" type="image//id/813/800/450"/>
         </item>
         <item>
             <title><![CDATA[EVA-Bench Goes Multilingual]]></title>
