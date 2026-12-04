@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Fri, 04 Dec 2026 01:46:55 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 15:43:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,48 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[A First Look at Native Swipe Menus in HTML]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/native-swipe-menus-overscroll-html</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/native-swipe-menus-overscroll-html</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Brecht De Ruyte explores upcoming native HTML and CSS features for edge-swipe content and overscroll areas.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Examines native swipe-from-edge content patterns.
+- Relies on upcoming HTML and CSS attributes.
+- Eliminates the need for complex custom touch gesture libraries.
+- Integrates tightly with browser overscroll mechanics.
+- Standardizes common mobile app navigation patterns.
+
+## Our Commentary
+
+We have spent years hacking together custom touch listeners and momentum scrolling libraries just to get smooth edge-swipes working. If browsers are finally giving us native primitives for this, it is going to clean up mobile web UX immensely. Let's just hope interop doesn't take five years.
+
+Original Link: https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/]]></content:encoded>
+            <enclosure url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12202" length="0" type="image//wp-json/social-image-generator/v1/image/12202"/>
+        </item>
+        <item>
+            <title><![CDATA[Qwen 4 Arrives with Cutting-Edge On-Device Intelligence]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/qwen-4-on-device-intelligence</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/qwen-4-on-device-intelligence</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Alibaba drops Qwen 4, bringing powerful new intelligence capabilities directly to local hardware.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Qwen 4 introduces advanced on-device intelligence capabilities.
+- Designed for high performance locally on consumer hardware.
+- Expands the open-weights Qwen ecosystem.
+- Targets efficient inference without sacrificing capability.
+- Bridges the gap between cloud models and local execution.
+
+## Our Commentary
+
+We love seeing more heavy-hitting models actually runnable on local hardware. There's a certain peace of mind in knowing your queries aren't pinging some distant data center every time you hit enter. Still, the hardware requirements keep creeping up, so 'on-device' might mean your M-series Mac rather than your old phone.
+
+Original Link: https://huggingface.co/blog/qwen4]]></content:encoded>
+            <enclosure url="https://huggingface.co/blog/assets/qwen4/thumbnail.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Can AI Agents Be Trusted With Accounting Work?]]></title>
             <link>https://digestweb.dev/articles/2026-12-03/ai-agents-accounting-benchmark</link>
@@ -77,6 +119,28 @@ Original Link: https://www.anthropic.com/research/2026-midterms]]></content:enco
             <enclosure url="https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[Creating Tables and Data Entry in Datasette 1.0]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/creating-tables-and-data-entry-in-datasette</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/creating-tables-and-data-entry-in-datasette</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison demonstrates table creation, data entry, and foreign keys in the Datasette 1.0 alpha.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Covers building tables and inserting data directly in Datasette.
+- Explains how to set up foreign key and many-to-many relationships.
+- Demonstrates the new label column feature for summarizing related tables.
+- Shows how to launch the latest alpha instantly using `uvx`.
+- Uses the `--root` flag to provision instant administrative access.
+
+## Our Commentary
+
+Watching Datasette mature into a full data-management tool rather than just a viewer is a treat. Using `uvx` to spin up an instant sandbox with zero install overhead makes trying out these alpha features ridiculously frictionless.
+
+Original Link: https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/i3dfR7xm3iI/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[CSS Almanac: translate3d()]]></title>
             <link>https://digestweb.dev/articles/2026-12-03/css-translate3d-reference</link>
             <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/css-translate3d-reference</guid>
@@ -94,6 +158,28 @@ A classic CSS-Tricks almanac entry. Even with modern layout engines, remembering
 
 Original Link: https://css-tricks.com/almanac/functions/t/translate3d/]]></content:encoded>
             <enclosure url="https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp" length="0" type="image/webp"/>
+        </item>
+        <item>
+            <title><![CDATA[datasette-graphql 3.1a0 Released]]></title>
+            <link>https://digestweb.dev/articles/2026-12-03/datasette-graphql-31a0-release</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-03/datasette-graphql-31a0-release</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The Datasette GraphQL plugin now supports authenticated queries and bundles GraphiQL 4.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- GraphQL queries now run under the signed-in actor context.
+- Supports both cookie and API token authentication.
+- Upgrades bundled GraphiQL to version 4.1.2.
+- Enables live demos running directly inside Datasette Lite.
+- Requires Datasette 1.0a47 or newer.
+
+## Our Commentary
+
+Auth support for the GraphQL endpoint makes this plugin infinitely more useful for real apps. Bumping GraphiQL just short of version 5 to avoid Monaco on mobile devices is a very pragmatic UI call.
+
+Original Link: https://simonwillison.net/2026/Dec/3/datasette-graphql/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/620/800/450" length="0" type="image//id/620/800/450"/>
         </item>
         <item>
             <title><![CDATA[Google Antigravity Arrives in Eclipse IDE]]></title>

@@ -11,6 +11,24 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-04/native-swipe-menus-overscroll-html",
+            "content_html": "## Summary & Key Takeaways\n\n- Examines native swipe-from-edge content patterns.\n- Relies on upcoming HTML and CSS attributes.\n- Eliminates the need for complex custom touch gesture libraries.\n- Integrates tightly with browser overscroll mechanics.\n- Standardizes common mobile app navigation patterns.\n\n## Our Commentary\n\nWe have spent years hacking together custom touch listeners and momentum scrolling libraries just to get smooth edge-swipes working. If browsers are finally giving us native primitives for this, it is going to clean up mobile web UX immensely. Let's just hope interop doesn't take five years.\n\nOriginal Link: https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/",
+            "url": "https://digestweb.dev/articles/2026-12-04/native-swipe-menus-overscroll-html",
+            "title": "A First Look at Native Swipe Menus in HTML",
+            "summary": "Brecht De Ruyte explores upcoming native HTML and CSS features for edge-swipe content and overscroll areas.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12202",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-04/qwen-4-on-device-intelligence",
+            "content_html": "## Summary & Key Takeaways\n\n- Qwen 4 introduces advanced on-device intelligence capabilities.\n- Designed for high performance locally on consumer hardware.\n- Expands the open-weights Qwen ecosystem.\n- Targets efficient inference without sacrificing capability.\n- Bridges the gap between cloud models and local execution.\n\n## Our Commentary\n\nWe love seeing more heavy-hitting models actually runnable on local hardware. There's a certain peace of mind in knowing your queries aren't pinging some distant data center every time you hit enter. Still, the hardware requirements keep creeping up, so 'on-device' might mean your M-series Mac rather than your old phone.\n\nOriginal Link: https://huggingface.co/blog/qwen4",
+            "url": "https://digestweb.dev/articles/2026-12-04/qwen-4-on-device-intelligence",
+            "title": "Qwen 4 Arrives with Cutting-Edge On-Device Intelligence",
+            "summary": "Alibaba drops Qwen 4, bringing powerful new intelligence capabilities directly to local hardware.",
+            "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-03/ai-agents-accounting-benchmark",
             "content_html": "## Summary & Key Takeaways\n\n- Evaluates agent performance on professional accounting tasks.\n- Tests handling of messy evidence and unflagged discrepancies.\n- Examines whether agents know when to abstain from making erroneous changes.\n- Highlights the current gap between general task execution and domain-specific financial precision.\n\n## Our Commentary\n\nAccounting is the ultimate test of cautious agent behavior because a single hallucinated comma can ruin someone's fiscal year. Watching benchmarks test restraint rather than just generation is a welcome shift.\n\nOriginal Link: https://www.surgehq.ai/blog/dayjob-accounting",
             "url": "https://digestweb.dev/articles/2026-12-03/ai-agents-accounting-benchmark",
@@ -41,6 +59,18 @@
             "date_modified": "2026-12-03T00:00:00.000Z"
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-03/creating-tables-and-data-entry-in-datasette",
+            "content_html": "## Summary & Key Takeaways\n\n- Covers building tables and inserting data directly in Datasette.\n- Explains how to set up foreign key and many-to-many relationships.\n- Demonstrates the new label column feature for summarizing related tables.\n- Shows how to launch the latest alpha instantly using `uvx`.\n- Uses the `--root` flag to provision instant administrative access.\n\n## Our Commentary\n\nWatching Datasette mature into a full data-management tool rather than just a viewer is a treat. Using `uvx` to spin up an instant sandbox with zero install overhead makes trying out these alpha features ridiculously frictionless.\n\nOriginal Link: https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+            "url": "https://digestweb.dev/articles/2026-12-03/creating-tables-and-data-entry-in-datasette",
+            "title": "Creating Tables and Data Entry in Datasette 1.0",
+            "summary": "Simon Willison demonstrates table creation, data entry, and foreign keys in the Datasette 1.0 alpha.",
+            "image": "https://img.youtube.com/vi/i3dfR7xm3iI/maxresdefault.jpg",
+            "date_modified": "2026-12-03T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-03/css-translate3d-reference",
             "content_html": "## Summary & Key Takeaways\n\n- Details the functionality of the CSS translate3d() transform function.\n- Moves elements along the X, Y, and Z axes in 3D space.\n- Often used historically to force hardware acceleration on browser composite layers.\n\n## Our Commentary\n\nA classic CSS-Tricks almanac entry. Even with modern layout engines, remembering how the Z-axis behaves in transforms is something we all look up at least once a month.\n\nOriginal Link: https://css-tricks.com/almanac/functions/t/translate3d/",
             "url": "https://digestweb.dev/articles/2026-12-03/css-translate3d-reference",
@@ -48,6 +78,18 @@
             "summary": "A quick reference guide for the CSS translate3d() transform function across three-dimensional space.",
             "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
             "date_modified": "2026-12-03T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-03/datasette-graphql-31a0-release",
+            "content_html": "## Summary & Key Takeaways\n\n- GraphQL queries now run under the signed-in actor context.\n- Supports both cookie and API token authentication.\n- Upgrades bundled GraphiQL to version 4.1.2.\n- Enables live demos running directly inside Datasette Lite.\n- Requires Datasette 1.0a47 or newer.\n\n## Our Commentary\n\nAuth support for the GraphQL endpoint makes this plugin infinitely more useful for real apps. Bumping GraphiQL just short of version 5 to avoid Monaco on mobile devices is a very pragmatic UI call.\n\nOriginal Link: https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+            "url": "https://digestweb.dev/articles/2026-12-03/datasette-graphql-31a0-release",
+            "title": "datasette-graphql 3.1a0 Released",
+            "summary": "The Datasette GraphQL plugin now supports authenticated queries and bundles GraphiQL 4.",
+            "image": "https://picsum.photos/id/620/800/450",
+            "date_modified": "2026-12-03T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
         },
         {
             "id": "https://digestweb.dev/articles/2026-12-03/google-antigravity-eclipse-ide",
