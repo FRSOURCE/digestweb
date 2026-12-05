@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Fri, 04 Dec 2026 15:43:14 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 08:49:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,82 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Building 6G Studio's Portfolio with Claude Code and Three.js]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/6g-studio-portfolio-threejs-claude</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/6g-studio-portfolio-threejs-claude</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Codrops breaks down how 6G Studio built an interactive portfolio featuring a 3D glass avatar and hidden pixel game.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores the creation of 6G Studio's portfolio website.
+- Uses Three.js for 3D rendering and a custom avatar built in Meshy.
+- Leveraged Claude Code during the development process.
+
+## Our Commentary
+
+Seeing how people piece together weird web experiments using AI coding assistants is fascinating. The results are getting so bizarre and polished.
+
+Original Link: https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/]]></content:encoded>
+            <enclosure url="https://picsum.photos/id/661/800/450" length="0" type="image//id/661/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[Ash: A Compact Physical AI Model for the Edge]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/ash-physical-ai-model-edge</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/ash-physical-ai-model-edge</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Multiverse Computing introduces Ash, a physical AI model designed for edge robotics applications.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Ash is a physical AI model tailored for edge deployment.
+- Released on Hugging Face by Multiverse Computing.
+- Aimed at robotics and spatial computing use cases.
+
+## Our Commentary
+
+Edge robotics models are going to get weird very quickly once developers start hooking them up to weird hardware. I'm keeping my eyes on this.
+
+Original Link: https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model]]></content:encoded>
+            <enclosure url="https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Exploring Strings in CSS text-overflow]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/css-text-overflow-strings</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/css-text-overflow-strings</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A look at what text-overflow with custom strings can do for modern web typography and text truncation.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores using arbitrary strings for text truncation beyond basic ellipses.
+- Improves design flexibility for overflowing text lines in CSS.
+
+## Our Commentary
+
+It's wild how long we've accepted basic ellipses for text truncation. Little CSS quality-of-life additions like custom strings make custom design systems so much cleaner.
+
+Original Link: https://css-tricks.com/css-text-overflow-strings/]]></content:encoded>
+            <enclosure url="https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Datasette in the Browser Using Datasette Lite and WebAssembly]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/datasette-lite-webassembly-pyodide</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/datasette-lite-webassembly-pyodide</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison demonstrates running Datasette entirely in the browser using WebAssembly and Pyodide for Datasette Advent.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Runs server-side Python applications client-side with Pyodide and WebAssembly.
+- Showcases querying datasets like the 2019 Squirrel Census directly in browser tabs.
+- Zero server infrastructure required for lightweight data analysis.
+
+## Our Commentary
+
+Running full Python web servers inside a browser tab via WebAssembly still feels like illegal magic. The fact that you can just spin up a database tool locally without touching a terminal is wonderful.
+
+Original Link: https://simonwillison.net/2026/Dec/4/datasette-lite/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[A First Look at Native Swipe Menus in HTML]]></title>
             <link>https://digestweb.dev/articles/2026-12-04/native-swipe-menus-overscroll-html</link>
@@ -37,6 +113,63 @@ Original Link: https://blog.master.dev/a-first-look-at-native-swipe-menus-with-o
             <enclosure url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12202" length="0" type="image//wp-json/social-image-generator/v1/image/12202"/>
         </item>
         <item>
+            <title><![CDATA[Design Systems 101: Standards for Scale]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/nngroup-design-systems-101</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/nngroup-design-systems-101</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Nielsen Norman Group breaks down the fundamentals of building and maintaining design systems to reduce redundancy at scale.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Defines a design system as a standard set of rules for multi-channel design.
+- Focuses on reducing visual redundancy and establishing a shared team language.
+
+## Our Commentary
+
+Design systems are either the glue that keeps a massive product cohesive or a bureaucratic nightmare that stops buttons from getting shipped. Usually a bit of both.
+
+Original Link: https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication]]></content:encoded>
+            <enclosure url="https://media.nngroup.com/media/articles/opengraph_images/Design_Systems_101.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[UX Research Cheat Sheet by NNGroup]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/nngroup-ux-research-cheat-sheet</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/nngroup-ux-research-cheat-sheet</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A handy reference guide from Nielsen Norman Group for selecting UX research methods across development stages.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Breaks down UX research methods across discover, explore, test, and listen phases.
+- Helps teams pick the right qualitative or quantitative activity for product lifecycle stages.
+
+## Our Commentary
+
+Always good to have a reminder of how much user research we are probably skipping when shipping features at 2am.
+
+Original Link: https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication]]></content:encoded>
+            <enclosure url="https://media.nngroup.com/media/articles/opengraph_images/UX_Methods_Across_the_Product__Development_Cycle.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[pnpm 12.27 Adds gh-release Protocol and Security Fixes]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/pnpm-12-27-released</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/pnpm-12-27-released</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The latest pnpm release introduces the gh-release protocol for direct GitHub asset installation and updates bundled dependencies.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Added gh-release protocol for installing CLI tools directly from GitHub releases.
+- Expanded aqua protocol support for gzip and tar.xz archives.
+- Added .exe extensions to bin files on Windows to help Cargo and rustc run commands.
+- Updated bundled node-gyp with tar 8 to fix security advisories.
+- Enforced stricter package naming for tarball and git dependencies.
+
+## Our Commentary
+
+Pulling CLI tools straight via GitHub release protocols is wild. I love watching package managers slowly evolve into full-blown operating system package distributors. Whether that's a good thing is probably up for debate.
+
+Original Link: https://github.com/pnpm/pnpm/releases/tag/v12.27.0]]></content:encoded>
+            <enclosure url="https://opengraph.githubassets.com/2e75158272080d41f313690b60297a8748be0847595a07045816f35d24497576/pnpm/pnpm/releases/tag/v12.27.0" length="0" type="image/0"/>
+        </item>
+        <item>
             <title><![CDATA[Qwen 4 Arrives with Cutting-Edge On-Device Intelligence]]></title>
             <link>https://digestweb.dev/articles/2026-12-04/qwen-4-on-device-intelligence</link>
             <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/qwen-4-on-device-intelligence</guid>
@@ -56,6 +189,45 @@ We love seeing more heavy-hitting models actually runnable on local hardware. Th
 
 Original Link: https://huggingface.co/blog/qwen4]]></content:encoded>
             <enclosure url="https://huggingface.co/blog/assets/qwen4/thumbnail.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Rollup v4.70.0 Released]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/rollup-v4-70-0</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/rollup-v4-70-0</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Rollup v4.70.0 brings new originalMessage parameters to augmented logs and fixes a CLI stdin parsing bug.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Added originalMessage parameter to augmented rollup logs.
+- Fixed bare dash values for CLI input and files.
+- Updated minor and patch dependencies via Renovate.
+- Maintained lock files.
+
+## Our Commentary
+
+Another day, another Rollup release. Honestly, keeping track of bundler minor versions feels like a full-time job these days, but at least the log improvements are nice.
+
+Original Link: https://github.com/rollup/rollup/releases/tag/v4.70.0]]></content:encoded>
+            <enclosure url="https://opengraph.githubassets.com/9caa8d93648806166a04838152d6e62aa37d27332e696241a39d5fced3847f51/rollup/rollup/releases/tag/v4.70.0" length="0" type="image/0"/>
+        </item>
+        <item>
+            <title><![CDATA[TypeScript 7.1 Release Candidate Now Available]]></title>
+            <link>https://digestweb.dev/articles/2026-12-04/typescript-7-1-rc-announced</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-04/typescript-7-1-rc-announced</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Microsoft has pushed out the release candidate for TypeScript 7.1, bringing performance bumps and refinements since the beta.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Release candidate for TypeScript 7.1 is now live on npm.
+- Includes speed and memory usage optimizations built on top of the beta release.
+- Focuses on refinement and stability leading up to the final stable drop.
+
+## Our Commentary
+
+TypeScript 7.1 already? The version numbers are spinning up so fast I feel like I'm aging in dog years. Still, any speed bump to the compiler is a massive win when working in giant codebases.
+
+Original Link: https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/]]></content:encoded>
+            <enclosure url="https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts7-1-rc-1.png" length="0" type="image/png"/>
         </item>
         <item>
             <title><![CDATA[Can AI Agents Be Trusted With Accounting Work?]]></title>

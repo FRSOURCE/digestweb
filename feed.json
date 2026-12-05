@@ -11,6 +11,45 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-04/6g-studio-portfolio-threejs-claude",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the creation of 6G Studio's portfolio website.\n- Uses Three.js for 3D rendering and a custom avatar built in Meshy.\n- Leveraged Claude Code during the development process.\n\n## Our Commentary\n\nSeeing how people piece together weird web experiments using AI coding assistants is fascinating. The results are getting so bizarre and polished.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/",
+            "url": "https://digestweb.dev/articles/2026-12-04/6g-studio-portfolio-threejs-claude",
+            "title": "Building 6G Studio's Portfolio with Claude Code and Three.js",
+            "summary": "Codrops breaks down how 6G Studio built an interactive portfolio featuring a 3D glass avatar and hidden pixel game.",
+            "image": "https://picsum.photos/id/661/800/450",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-04/ash-physical-ai-model-edge",
+            "content_html": "## Summary & Key Takeaways\n\n- Ash is a physical AI model tailored for edge deployment.\n- Released on Hugging Face by Multiverse Computing.\n- Aimed at robotics and spatial computing use cases.\n\n## Our Commentary\n\nEdge robotics models are going to get weird very quickly once developers start hooking them up to weird hardware. I'm keeping my eyes on this.\n\nOriginal Link: https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+            "url": "https://digestweb.dev/articles/2026-12-04/ash-physical-ai-model-edge",
+            "title": "Ash: A Compact Physical AI Model for the Edge",
+            "summary": "Multiverse Computing introduces Ash, a physical AI model designed for edge robotics applications.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-04/css-text-overflow-strings",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores using arbitrary strings for text truncation beyond basic ellipses.\n- Improves design flexibility for overflowing text lines in CSS.\n\n## Our Commentary\n\nIt's wild how long we've accepted basic ellipses for text truncation. Little CSS quality-of-life additions like custom strings make custom design systems so much cleaner.\n\nOriginal Link: https://css-tricks.com/css-text-overflow-strings/",
+            "url": "https://digestweb.dev/articles/2026-12-04/css-text-overflow-strings",
+            "title": "Exploring Strings in CSS text-overflow",
+            "summary": "A look at what text-overflow with custom strings can do for modern web typography and text truncation.",
+            "image": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-04/datasette-lite-webassembly-pyodide",
+            "content_html": "## Summary & Key Takeaways\n\n- Runs server-side Python applications client-side with Pyodide and WebAssembly.\n- Showcases querying datasets like the 2019 Squirrel Census directly in browser tabs.\n- Zero server infrastructure required for lightweight data analysis.\n\n## Our Commentary\n\nRunning full Python web servers inside a browser tab via WebAssembly still feels like illegal magic. The fact that you can just spin up a database tool locally without touching a terminal is wonderful.\n\nOriginal Link: https://simonwillison.net/2026/Dec/4/datasette-lite/",
+            "url": "https://digestweb.dev/articles/2026-12-04/datasette-lite-webassembly-pyodide",
+            "title": "Datasette in the Browser Using Datasette Lite and WebAssembly",
+            "summary": "Simon Willison demonstrates running Datasette entirely in the browser using WebAssembly and Pyodide for Datasette Advent.",
+            "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg",
+            "date_modified": "2026-12-04T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-04/native-swipe-menus-overscroll-html",
             "content_html": "## Summary & Key Takeaways\n\n- Examines native swipe-from-edge content patterns.\n- Relies on upcoming HTML and CSS attributes.\n- Eliminates the need for complex custom touch gesture libraries.\n- Integrates tightly with browser overscroll mechanics.\n- Standardizes common mobile app navigation patterns.\n\n## Our Commentary\n\nWe have spent years hacking together custom touch listeners and momentum scrolling libraries just to get smooth edge-swipes working. If browsers are finally giving us native primitives for this, it is going to clean up mobile web UX immensely. Let's just hope interop doesn't take five years.\n\nOriginal Link: https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/",
             "url": "https://digestweb.dev/articles/2026-12-04/native-swipe-menus-overscroll-html",
@@ -20,12 +59,57 @@
             "date_modified": "2026-12-04T00:00:00.000Z"
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-04/nngroup-design-systems-101",
+            "content_html": "## Summary & Key Takeaways\n\n- Defines a design system as a standard set of rules for multi-channel design.\n- Focuses on reducing visual redundancy and establishing a shared team language.\n\n## Our Commentary\n\nDesign systems are either the glue that keeps a massive product cohesive or a bureaucratic nightmare that stops buttons from getting shipped. Usually a bit of both.\n\nOriginal Link: https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+            "url": "https://digestweb.dev/articles/2026-12-04/nngroup-design-systems-101",
+            "title": "Design Systems 101: Standards for Scale",
+            "summary": "Nielsen Norman Group breaks down the fundamentals of building and maintaining design systems to reduce redundancy at scale.",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/Design_Systems_101.png",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-04/nngroup-ux-research-cheat-sheet",
+            "content_html": "## Summary & Key Takeaways\n\n- Breaks down UX research methods across discover, explore, test, and listen phases.\n- Helps teams pick the right qualitative or quantitative activity for product lifecycle stages.\n\n## Our Commentary\n\nAlways good to have a reminder of how much user research we are probably skipping when shipping features at 2am.\n\nOriginal Link: https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+            "url": "https://digestweb.dev/articles/2026-12-04/nngroup-ux-research-cheat-sheet",
+            "title": "UX Research Cheat Sheet by NNGroup",
+            "summary": "A handy reference guide from Nielsen Norman Group for selecting UX research methods across development stages.",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/UX_Methods_Across_the_Product__Development_Cycle.png",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-04/pnpm-12-27-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Added gh-release protocol for installing CLI tools directly from GitHub releases.\n- Expanded aqua protocol support for gzip and tar.xz archives.\n- Added .exe extensions to bin files on Windows to help Cargo and rustc run commands.\n- Updated bundled node-gyp with tar 8 to fix security advisories.\n- Enforced stricter package naming for tarball and git dependencies.\n\n## Our Commentary\n\nPulling CLI tools straight via GitHub release protocols is wild. I love watching package managers slowly evolve into full-blown operating system package distributors. Whether that's a good thing is probably up for debate.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v12.27.0",
+            "url": "https://digestweb.dev/articles/2026-12-04/pnpm-12-27-released",
+            "title": "pnpm 12.27 Adds gh-release Protocol and Security Fixes",
+            "summary": "The latest pnpm release introduces the gh-release protocol for direct GitHub asset installation and updates bundled dependencies.",
+            "image": "https://opengraph.githubassets.com/2e75158272080d41f313690b60297a8748be0847595a07045816f35d24497576/pnpm/pnpm/releases/tag/v12.27.0",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-04/qwen-4-on-device-intelligence",
             "content_html": "## Summary & Key Takeaways\n\n- Qwen 4 introduces advanced on-device intelligence capabilities.\n- Designed for high performance locally on consumer hardware.\n- Expands the open-weights Qwen ecosystem.\n- Targets efficient inference without sacrificing capability.\n- Bridges the gap between cloud models and local execution.\n\n## Our Commentary\n\nWe love seeing more heavy-hitting models actually runnable on local hardware. There's a certain peace of mind in knowing your queries aren't pinging some distant data center every time you hit enter. Still, the hardware requirements keep creeping up, so 'on-device' might mean your M-series Mac rather than your old phone.\n\nOriginal Link: https://huggingface.co/blog/qwen4",
             "url": "https://digestweb.dev/articles/2026-12-04/qwen-4-on-device-intelligence",
             "title": "Qwen 4 Arrives with Cutting-Edge On-Device Intelligence",
             "summary": "Alibaba drops Qwen 4, bringing powerful new intelligence capabilities directly to local hardware.",
             "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-04/rollup-v4-70-0",
+            "content_html": "## Summary & Key Takeaways\n\n- Added originalMessage parameter to augmented rollup logs.\n- Fixed bare dash values for CLI input and files.\n- Updated minor and patch dependencies via Renovate.\n- Maintained lock files.\n\n## Our Commentary\n\nAnother day, another Rollup release. Honestly, keeping track of bundler minor versions feels like a full-time job these days, but at least the log improvements are nice.\n\nOriginal Link: https://github.com/rollup/rollup/releases/tag/v4.70.0",
+            "url": "https://digestweb.dev/articles/2026-12-04/rollup-v4-70-0",
+            "title": "Rollup v4.70.0 Released",
+            "summary": "Rollup v4.70.0 brings new originalMessage parameters to augmented logs and fixes a CLI stdin parsing bug.",
+            "image": "https://opengraph.githubassets.com/9caa8d93648806166a04838152d6e62aa37d27332e696241a39d5fced3847f51/rollup/rollup/releases/tag/v4.70.0",
+            "date_modified": "2026-12-04T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-04/typescript-7-1-rc-announced",
+            "content_html": "## Summary & Key Takeaways\n\n- Release candidate for TypeScript 7.1 is now live on npm.\n- Includes speed and memory usage optimizations built on top of the beta release.\n- Focuses on refinement and stability leading up to the final stable drop.\n\n## Our Commentary\n\nTypeScript 7.1 already? The version numbers are spinning up so fast I feel like I'm aging in dog years. Still, any speed bump to the compiler is a massive win when working in giant codebases.\n\nOriginal Link: https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+            "url": "https://digestweb.dev/articles/2026-12-04/typescript-7-1-rc-announced",
+            "title": "TypeScript 7.1 Release Candidate Now Available",
+            "summary": "Microsoft has pushed out the release candidate for TypeScript 7.1, bringing performance bumps and refinements since the beta.",
+            "image": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts7-1-rc-1.png",
             "date_modified": "2026-12-04T00:00:00.000Z"
         },
         {
