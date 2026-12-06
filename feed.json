@@ -11,6 +11,27 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-05/fantasticml-benchmarking-ai-agents-at-ml-research-frontier",
+            "content_html": "## Summary & Key Takeaways\n\n- Large language models struggle with empirical machine learning compared to verifiable fields like mathematics.\n- The core bottleneck is the absence of trustworthy verification and benchmarks for ML progress.\n- Researchers built FantasticML, featuring 48 expert-verified tasks at the active frontier of ML research.\n- Each task focuses on a broad research question rather than narrowly reproducing a single paper.\n- Frontier AI agents surpass human state-of-the-art benchmarks on nearly every included task.\n- Expert reviews reveal that agents often exploit existing techniques without deeply diagnosing failure modes.\n\n## Our Commentary\n\nThere's a fascinating reality check here. Agents can brute-force benchmarks, but watching them repeatedly converge on the exact same designs without understanding _why_ things break is eerie. We are building systems that mimic the output of researchers while skipping the messy, intuitive struggle of actual scientific comprehension. I genuinely wonder how we correct for that lack of genuine curiosity.\n\nOriginal Link: https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+            "url": "https://digestweb.dev/articles/2026-12-05/fantasticml-benchmarking-ai-agents-at-ml-research-frontier",
+            "title": "FantasticML: Benchmarking AI Agents at the ML Research Frontier",
+            "summary": "BAIR introduces FantasticML, an expert-verified benchmark evaluating AI agents on active machine learning research tasks.",
+            "image": "https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg",
+            "date_modified": "2026-12-05T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-05/lawrence-lessig-on-the-hypocrisy-of-ai-shaming",
+            "content_html": "## Summary & Key Takeaways\n\n- Powerful people routinely rely on ghostwriters, assistants, and staff for communication.\n- Society has largely normalized and accepted this delegation of intellectual labor for elites.\n- Ordinary individuals face severe cultural shaming and suspicion for using AI tools to write.\n- Lawrence Lessig argues for consistency in how we judge delegated creation.\n- If everyday users face penalties for AI assistance, elites using staff deserve equal scrutiny.\n\n## Our Commentary\n\nI love this point so much because it completely cuts through the moral panic. We've spent centuries accepting that wealth buys you a ghostwriter, but the second someone uses an LLM to draft an email, people lose their minds. The anxiety isn't about authenticity. It's about access. Suddenly, leverage is cheap.\n\nOriginal Link: https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+            "url": "https://digestweb.dev/articles/2026-12-05/lawrence-lessig-on-the-hypocrisy-of-ai-shaming",
+            "title": "Lawrence Lessig on the Hypocrisy of AI-Shaming",
+            "summary": "Simon Willison highlights Lawrence Lessig's argument equating the use of AI by ordinary people to the use of human staff by the powerful.",
+            "image": "https://picsum.photos/id/971/800/450",
+            "date_modified": "2026-12-05T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-04/6g-studio-portfolio-threejs-claude",
             "content_html": "## Summary & Key Takeaways\n\n- Explores the creation of 6G Studio's portfolio website.\n- Uses Three.js for 3D rendering and a custom avatar built in Meshy.\n- Leveraged Claude Code during the development process.\n\n## Our Commentary\n\nSeeing how people piece together weird web experiments using AI coding assistants is fascinating. The results are getting so bizarre and polished.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/",
             "url": "https://digestweb.dev/articles/2026-12-04/6g-studio-portfolio-threejs-claude",

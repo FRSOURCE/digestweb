@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Sat, 05 Dec 2026 08:49:25 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 08:33:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,50 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[FantasticML: Benchmarking AI Agents at the ML Research Frontier]]></title>
+            <link>https://digestweb.dev/articles/2026-12-05/fantasticml-benchmarking-ai-agents-at-ml-research-frontier</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-05/fantasticml-benchmarking-ai-agents-at-ml-research-frontier</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[BAIR introduces FantasticML, an expert-verified benchmark evaluating AI agents on active machine learning research tasks.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Large language models struggle with empirical machine learning compared to verifiable fields like mathematics.
+- The core bottleneck is the absence of trustworthy verification and benchmarks for ML progress.
+- Researchers built FantasticML, featuring 48 expert-verified tasks at the active frontier of ML research.
+- Each task focuses on a broad research question rather than narrowly reproducing a single paper.
+- Frontier AI agents surpass human state-of-the-art benchmarks on nearly every included task.
+- Expert reviews reveal that agents often exploit existing techniques without deeply diagnosing failure modes.
+
+## Our Commentary
+
+There's a fascinating reality check here. Agents can brute-force benchmarks, but watching them repeatedly converge on the exact same designs without understanding _why_ things break is eerie. We are building systems that mimic the output of researchers while skipping the messy, intuitive struggle of actual scientific comprehension. I genuinely wonder how we correct for that lack of genuine curiosity.
+
+Original Link: https://bair.berkeley.edu/blog/2026/12/05/fantasticml/]]></content:encoded>
+            <enclosure url="https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Lawrence Lessig on the Hypocrisy of AI-Shaming]]></title>
+            <link>https://digestweb.dev/articles/2026-12-05/lawrence-lessig-on-the-hypocrisy-of-ai-shaming</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-05/lawrence-lessig-on-the-hypocrisy-of-ai-shaming</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison highlights Lawrence Lessig's argument equating the use of AI by ordinary people to the use of human staff by the powerful.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Powerful people routinely rely on ghostwriters, assistants, and staff for communication.
+- Society has largely normalized and accepted this delegation of intellectual labor for elites.
+- Ordinary individuals face severe cultural shaming and suspicion for using AI tools to write.
+- Lawrence Lessig argues for consistency in how we judge delegated creation.
+- If everyday users face penalties for AI assistance, elites using staff deserve equal scrutiny.
+
+## Our Commentary
+
+I love this point so much because it completely cuts through the moral panic. We've spent centuries accepting that wealth buys you a ghostwriter, but the second someone uses an LLM to draft an email, people lose their minds. The anxiety isn't about authenticity. It's about access. Suddenly, leverage is cheap.
+
+Original Link: https://simonwillison.net/2026/Dec/5/lawrence-lessig/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/971/800/450" length="0" type="image//id/971/800/450"/>
+        </item>
         <item>
             <title><![CDATA[Building 6G Studio's Portfolio with Claude Code and Three.js]]></title>
             <link>https://digestweb.dev/articles/2026-12-04/6g-studio-portfolio-threejs-claude</link>
