@@ -11,6 +11,18 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-06/datasette-apps-custom-html-js-apps",
+            "content_html": "## Summary & Key Takeaways\n\n- Datasette Apps allow running custom HTML and JavaScript applications directly within Datasette.\n- Applications execute in a sandboxed environment with controlled access to query attached databases.\n- Demonstrated via a video building a custom dashboard for iNaturalist pelican sightings.\n- Leverages vanilla web tech to turn raw data into interactive tools quickly.\n\n## Our Commentary\n\nI love seeing creative uses of sandboxed environments. Giving vanilla JS a direct, controlled pipe into local databases just feels liberating. It bypasses so much enterprise boilerplate.\n\nOriginal Link: https://simonwillison.net/2026/Dec/6/datasette-apps/",
+            "url": "https://digestweb.dev/articles/2026-12-06/datasette-apps-custom-html-js-apps",
+            "title": "Datasette Apps: Custom HTML and JS Apps for Your Data",
+            "summary": "Simon Willison demonstrates running sandboxed HTML and JavaScript apps directly inside Datasette with controlled database query access.",
+            "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg",
+            "date_modified": "2026-12-06T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-05/fantasticml-benchmarking-ai-agents-at-ml-research-frontier",
             "content_html": "## Summary & Key Takeaways\n\n- Large language models struggle with empirical machine learning compared to verifiable fields like mathematics.\n- The core bottleneck is the absence of trustworthy verification and benchmarks for ML progress.\n- Researchers built FantasticML, featuring 48 expert-verified tasks at the active frontier of ML research.\n- Each task focuses on a broad research question rather than narrowly reproducing a single paper.\n- Frontier AI agents surpass human state-of-the-art benchmarks on nearly every included task.\n- Expert reviews reveal that agents often exploit existing techniques without deeply diagnosing failure modes.\n\n## Our Commentary\n\nThere's a fascinating reality check here. Agents can brute-force benchmarks, but watching them repeatedly converge on the exact same designs without understanding _why_ things break is eerie. We are building systems that mimic the output of researchers while skipping the messy, intuitive struggle of actual scientific comprehension. I genuinely wonder how we correct for that lack of genuine curiosity.\n\nOriginal Link: https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
             "url": "https://digestweb.dev/articles/2026-12-05/fantasticml-benchmarking-ai-agents-at-ml-research-frontier",

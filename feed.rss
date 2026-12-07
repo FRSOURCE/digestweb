@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Mon, 07 Dec 2026 06:32:20 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 09:28:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,27 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Datasette Apps: Custom HTML and JS Apps for Your Data]]></title>
+            <link>https://digestweb.dev/articles/2026-12-06/datasette-apps-custom-html-js-apps</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-06/datasette-apps-custom-html-js-apps</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison demonstrates running sandboxed HTML and JavaScript apps directly inside Datasette with controlled database query access.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Datasette Apps allow running custom HTML and JavaScript applications directly within Datasette.
+- Applications execute in a sandboxed environment with controlled access to query attached databases.
+- Demonstrated via a video building a custom dashboard for iNaturalist pelican sightings.
+- Leverages vanilla web tech to turn raw data into interactive tools quickly.
+
+## Our Commentary
+
+I love seeing creative uses of sandboxed environments. Giving vanilla JS a direct, controlled pipe into local databases just feels liberating. It bypasses so much enterprise boilerplate.
+
+Original Link: https://simonwillison.net/2026/Dec/6/datasette-apps/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[FantasticML: Benchmarking AI Agents at the ML Research Frontier]]></title>
             <link>https://digestweb.dev/articles/2026-12-05/fantasticml-benchmarking-ai-agents-at-ml-research-frontier</link>

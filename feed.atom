@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-07T06:32:20.420Z</updated>
+    <updated>2026-12-07T09:28:20.802Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,29 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Datasette Apps: Custom HTML and JS Apps for Your Data]]></title>
+        <id>https://digestweb.dev/articles/2026-12-06/datasette-apps-custom-html-js-apps</id>
+        <link href="https://digestweb.dev/articles/2026-12-06/datasette-apps-custom-html-js-apps"/>
+        <link rel="enclosure" href="https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg" type="image/jpg"/>
+        <updated>2026-12-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Simon Willison demonstrates running sandboxed HTML and JavaScript apps directly inside Datasette with controlled database query access.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Datasette Apps allow running custom HTML and JavaScript applications directly within Datasette.
+- Applications execute in a sandboxed environment with controlled access to query attached databases.
+- Demonstrated via a video building a custom dashboard for iNaturalist pelican sightings.
+- Leverages vanilla web tech to turn raw data into interactive tools quickly.
+
+## Our Commentary
+
+I love seeing creative uses of sandboxed environments. Giving vanilla JS a direct, controlled pipe into local databases just feels liberating. It bypasses so much enterprise boilerplate.
+
+Original Link: https://simonwillison.net/2026/Dec/6/datasette-apps/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[FantasticML: Benchmarking AI Agents at the ML Research Frontier]]></title>
         <id>https://digestweb.dev/articles/2026-12-05/fantasticml-benchmarking-ai-agents-at-ml-research-frontier</id>
