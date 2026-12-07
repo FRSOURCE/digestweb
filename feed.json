@@ -11,6 +11,15 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-06/anton-sokolov-3d-journaling-and-tools",
+            "content_html": "## Summary & Key Takeaways\n\n- Discusses keeping a journal in 3D environments.\n- Explores the process of building bespoke design tools.\n- Reflects on rebuilding digital spaces inspired by Tokyo.\n\n## Our Commentary\n\nThere is something endlessly inspiring about designers who just build their own strange little digital worlds from scratch.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+            "url": "https://digestweb.dev/articles/2026-12-06/anton-sokolov-3d-journaling-and-tools",
+            "title": "Anton Sokolov on 3D Journaling and Building Custom Tools",
+            "summary": "An interview with Tokyo-based designer Anton Sokolov exploring personal digital spaces and custom tool creation.",
+            "image": "https://picsum.photos/id/477/800/450",
+            "date_modified": "2026-12-06T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-06/datasette-apps-custom-html-js-apps",
             "content_html": "## Summary & Key Takeaways\n\n- Datasette Apps allow running custom HTML and JavaScript applications directly within Datasette.\n- Applications execute in a sandboxed environment with controlled access to query attached databases.\n- Demonstrated via a video building a custom dashboard for iNaturalist pelican sightings.\n- Leverages vanilla web tech to turn raw data into interactive tools quickly.\n\n## Our Commentary\n\nI love seeing creative uses of sandboxed environments. Giving vanilla JS a direct, controlled pipe into local databases just feels liberating. It bypasses so much enterprise boilerplate.\n\nOriginal Link: https://simonwillison.net/2026/Dec/6/datasette-apps/",
             "url": "https://digestweb.dev/articles/2026-12-06/datasette-apps-custom-html-js-apps",
@@ -18,6 +27,57 @@
             "summary": "Simon Willison demonstrates running sandboxed HTML and JavaScript apps directly inside Datasette with controlled database query access.",
             "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg",
             "date_modified": "2026-12-06T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-06/solid-js-signals-2-0-5-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Optimizes `createRoot` initialization to be 10-25% faster in Node microbenchmarks.\n- Fixes pending state bugs with declared reloads.\n- Cleans up cleanup ownership scopes during teardown.\n\n## Our Commentary\n\nGetting internal reactive primitives faster without changing public behavior is always neat plumbing work.\n\nOriginal Link: https://github.com/solidjs/solid/releases/tag/%40solidjs%2Fsignals%402.0.5",
+            "url": "https://digestweb.dev/articles/2026-12-06/solid-js-signals-2-0-5-released",
+            "title": "SolidJS Signals v2.0.5 Released",
+            "summary": "Minor patch update for SolidJS signals improving root allocation performance and fixing edge cases in cleanup scopes.",
+            "image": "https://opengraph.githubassets.com/16975f47614104b7230387dfa72621aebf57685a36ad0f24ef5caca819d01bdf/solidjs/solid/releases/tag/%40solidjs/signals%402.0.5",
+            "date_modified": "2026-12-06T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-06/solid-js-web-2-0-5-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds Link headers for client entry assets during SSR to trigger early hints.\n- Improves error fallback rendering inside streaming shells.\n- Includes various reliability fixes for streaming and hydration.\n\n## Our Commentary\n\nWe love seeing framework authors relentlessly polish the SSR experience. Micro-optimizations like pushing asset hints down via headers make a tangible difference in real-world loading performance.\n\nOriginal Link: https://github.com/solidjs/solid/releases/tag/%40solidjs%2Fweb%402.0.5",
+            "url": "https://digestweb.dev/articles/2026-12-06/solid-js-web-2-0-5-released",
+            "title": "SolidJS Web v2.0.5 Released",
+            "summary": "A patch release for SolidJS web featuring early hint link headers for server rendering and improved error fallback handling.",
+            "image": "https://opengraph.githubassets.com/f9a54ce5084cc15566e25553fd9d64dc4d75d2461e511aed0488c3c9d61e6b00/solidjs/solid/releases/tag/%40solidjs/web%402.0.5",
+            "date_modified": "2026-12-06T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-05/angled-tag-five-ways-css",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores multiple techniques for creating angled tag shapes.\n- Compares legacy clip-path methods with modern CSS properties like `border-shape`.\n- Weighs the pros and cons of each implementation strategy.\n\n## Our Commentary\n\nWe have wanted better primitive shape properties in CSS for a decade. Watching the tooling catch up to weird visual design quirks is deeply satisfying.\n\nOriginal Link: https://blog.master.dev/an-angled-tag-five-ways/",
+            "url": "https://digestweb.dev/articles/2026-12-05/angled-tag-five-ways-css",
+            "title": "An Angled Tag, Five Ways in CSS",
+            "summary": "A breakdown of different approaches to building angled UI tags in CSS, highlighting modern standards like border-shape.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12206",
+            "date_modified": "2026-12-05T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-05/datasette-agent-ai-assistant-sqlite",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces Datasette Agent for exploring databases via conversational AI.\n- Demonstrates integration with Datasette Charts for automated data annotation.\n- Available for public testing on preview instances.\n\n## Our Commentary\n\nI love seeing local-first, data-centric tooling get these conversational wrappers. Querying databases without writing SQL queries might actually stick this time.\n\nOriginal Link: https://simonwillison.net/2026/Dec/5/datasette-agent/",
+            "url": "https://digestweb.dev/articles/2026-12-05/datasette-agent-ai-assistant-sqlite",
+            "title": "Datasette Agent: AI Assistant for SQLite",
+            "summary": "Simon Willison showcases Datasette Agent, an AI-powered assistant for exploring and analyzing SQLite data.",
+            "image": "https://img.youtube.com/vi/K3cf-0cBg9A/maxresdefault.jpg",
+            "date_modified": "2026-12-05T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-05/datasette-llm-v0-2a0-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds a native `datasette llm` sub-command.\n- Simplifies API key configuration for tool installations.\n\n## Our Commentary\n\nSmall quality-of-life updates like this make local AI workflows much less frustrating to maintain.\n\nOriginal Link: https://simonwillison.net/2026/Dec/5/datasette-llm/",
+            "url": "https://digestweb.dev/articles/2026-12-05/datasette-llm-v0-2a0-released",
+            "title": "Datasette LLM v0.2a0 Released",
+            "summary": "Updates to datasette-llm streamline command-line configuration for AI keys within Datasette environments.",
+            "image": "https://picsum.photos/id/310/800/450",
+            "date_modified": "2026-12-05T00:00:00.000Z",
             "author": {
                 "name": "Simon Willison"
             }
@@ -38,6 +98,27 @@
             "title": "Lawrence Lessig on the Hypocrisy of AI-Shaming",
             "summary": "Simon Willison highlights Lawrence Lessig's argument equating the use of AI by ordinary people to the use of human staff by the powerful.",
             "image": "https://picsum.photos/id/971/800/450",
+            "date_modified": "2026-12-05T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-05/nick-de-jardine-grafik-solo-practice",
+            "content_html": "## Summary & Key Takeaways\n\n- Chronicles a 14-year solo design and build practice.\n- Traces roots back to early web tech and Commodore 64 experiences.\n\n## Our Commentary\n\nSolo practices have a unique grit to them. Longevity in this industry is no small feat when you wear every single hat.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/05/grafik/",
+            "url": "https://digestweb.dev/articles/2026-12-05/nick-de-jardine-grafik-solo-practice",
+            "title": "Nick de Jardine on Running Grafik Solo",
+            "summary": "A reflection on fourteen years of running a one-person design and development practice.",
+            "image": "https://picsum.photos/id/644/800/450",
+            "date_modified": "2026-12-05T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-05/openai-anthropic-joint-warning-cryptography",
+            "content_html": "## Summary & Key Takeaways\n\n- Researchers discovered foundational mathematical weaknesses in current internet cryptography.\n- Issues are unrelated to NIST post-quantum standards or recent lattice cryptography papers.\n- Both labs urge faster migration to post-quantum cryptography standards.\n\n## Our Commentary\n\nWhen competing frontier labs team up to drop a joint cryptography warning, you pay attention. It feels like a stark reminder that underlying digital infrastructure is more fragile than we care to admit.\n\nOriginal Link: https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+            "url": "https://digestweb.dev/articles/2026-12-05/openai-anthropic-joint-warning-cryptography",
+            "title": "OpenAI and Anthropic Issue Joint Warning on Cryptography",
+            "summary": "Researchers at OpenAI and Anthropic uncover foundational math weaknesses in existing internet cryptography.",
+            "image": "https://picsum.photos/id/133/800/450",
             "date_modified": "2026-12-05T00:00:00.000Z",
             "author": {
                 "name": "Simon Willison"
