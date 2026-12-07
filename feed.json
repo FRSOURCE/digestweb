@@ -515,6 +515,15 @@
             "date_modified": "2026-11-30T00:00:00.000Z"
         },
         {
+            "id": "https://digestweb.dev/articles/2026-11-30/edge-ai-in-wonderland-hugging-face",
+            "content_html": "## Summary & Key Takeaways\n\n- The article delves into the concept of Edge AI, where machine learning models operate directly on local devices.\n- It likely discusses the benefits of Edge AI, such as reduced latency, enhanced privacy, and lower bandwidth usage.\n- Challenges like model optimization for constrained hardware and efficient deployment are probably addressed.\n- Hugging Face's role in facilitating Edge AI development and deployment is a probable focus.\n- Potential applications across various industries, from consumer electronics to industrial IoT, are often explored.\n\n## Our Commentary\n\nEdge AI is one of those areas that feels like it's always \"just around the corner.\" I'm genuinely curious about the practical advancements here. Running powerful models locally, without constant cloud roundtrips, feels like a necessary step for privacy and responsiveness. We've been talking about this for years, but the hardware and software are finally catching up. It's a tough problem, though, balancing model size with performance on limited resources.\n\nOriginal Link: https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+            "url": "https://digestweb.dev/articles/2026-11-30/edge-ai-in-wonderland-hugging-face",
+            "title": "Edge AI in Wonderland: Exploring On-Device Machine Learning",
+            "summary": "Hugging Face explores the fascinating world of Edge AI, discussing the challenges and opportunities of running machine learning models directly on devices.",
+            "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
+            "date_modified": "2026-11-30T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-11-30/github-copilot-code-review-multi-agent-ai",
             "content_html": "## Summary & Key Takeaways\n\n- GitHub Copilot's code review now uses multiple independent AI agents.\n- This multi-agent approach aims to find more bugs.\n- The system is designed to reduce noise in code review suggestions.\n- The article explains the internal workings of this advanced AI feature.\n\n## Our Commentary\n\nWe've been watching Copilot evolve, and this multi-agent approach for code review is fascinating. I wonder about the overhead of coordinating multiple agents versus a single, more powerful one. It feels like a step towards more sophisticated AI assistance, but also, how much 'noise' is truly eliminated? I'm always a bit skeptical of claims about 'less noise' when it comes to AI suggestions.\n\nOriginal Link: https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
             "url": "https://digestweb.dev/articles/2026-11-30/github-copilot-code-review-multi-agent-ai",
@@ -612,6 +621,27 @@
             "summary": "Vitest's latest beta brings new features like AsyncLocalStorage for task tracking, improved fake timers with `tickMode`, and experimental options for seeding random values in tests.",
             "image": "https://opengraph.githubassets.com/0010c5b27700c71f9968969b7b75c0bc93ac962cca3d87601cdceb6dcd990441/vitest-dev/vitest/releases/tag/v5.2.0-beta.1",
             "date_modified": "2026-11-30T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-11-29/pnpm-12-25-rust-crate-integration-enhanced-package-management",
+            "content_html": "## Summary & Key Takeaways\n\n- pnpm now allows global installation and execution of Rust crates using `pnpm add -g crate:<name>` and `pnx crate:<name>`.\n- A dedicated `rustup` instance is installed by pnpm for managing Rust toolchains, keeping `~/.rustup` clean.\n- The `pnpm pack` command now supports various package specifications, including registry packages, Git repos, and tarball URLs.\n- Security fixes are included, such as refusing dependencies with invalid `package.json` names.\n- `pnpm config set` now accepts dotted keys for granular YAML configuration updates.\n- `pnpm patch-commit` can now record changes to binary files.\n\n## Our Commentary\n\nThis is a fascinating direction for pnpm. Integrating Rust crates directly into a JavaScript package manager? I'm not sure how I feel about the scope creep, but it's undeniably powerful. We've seen Bun try to be an all-in-one runtime; pnpm seems to be pushing for an all-in-one package manager. The `pnpm pack` improvements are solid, though. That's just good DX. But the Rust stuff... it's a lot to take in.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v12.25.0",
+            "url": "https://digestweb.dev/articles/2026-11-29/pnpm-12-25-rust-crate-integration-enhanced-package-management",
+            "title": "pnpm 12.25: Rust Crate Integration & Enhanced Package Management",
+            "summary": "pnpm 12.25 introduces direct support for building and running Rust crates globally. It also expands `pnpm pack` to accept various package specs and adds dotted key support for configuration.",
+            "image": "https://opengraph.githubassets.com/511666e8ae4edc82931e070b4bfb033cecaa139cca5ed314a06dba973334c0ba/pnpm/pnpm/releases/tag/v12.25.0",
+            "date_modified": "2026-11-29T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-11-29/simon-willison-ai-coding-solved-podcast",
+            "content_html": "## Summary & Key Takeaways\n\n- Simon Willison discusses the rapid changes in software engineering due to widespread AI coding agent adoption.\n- He argues that while code generation is fading, core engineering skills like understanding trade-offs and ensuring performance remain crucial.\n- Experienced engineers are still essential for operating AI tools effectively and building robust software.\n- The conversation touches on topics like AI mania, the \"game that got fun overnight,\" and the \"million fridges problem.\"\n- Willison suggests the engineering job is shifting towards management and higher-level problem-solving.\n- The podcast explores whether any career has been upended as quickly as software engineering by AI.\n\n## Our Commentary\n\n\"Coding is solved\" is a hell of a title, isn't it? I've been wrestling with this idea for months. Simon Willison's perspective here feels incredibly grounded. It's not about _if_ AI changes things, but _how_ we adapt. The idea that the \"typing out code\" part is fading, but the architectural, performance, and security concerns remain, resonates deeply. It's a scary thought for some, but also an exciting one for those who love the problem-solving more than the syntax. We need to lean into those higher-level skills.\n\nOriginal Link: https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+            "url": "https://digestweb.dev/articles/2026-11-29/simon-willison-ai-coding-solved-podcast",
+            "title": "Simon Willison on AI & Coding: Is Software Engineering \"Solved\"?",
+            "summary": "Simon Willison discusses the profound impact of AI coding agents on software engineering with Lenny Rachitsky. He explores the evolving role of engineers beyond just typing code and the enduring need for deep technical skills.",
+            "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg",
+            "date_modified": "2026-11-29T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
         },
         {
             "id": "https://digestweb.dev/articles/2026-11-26/ai-de-individualization-jack-despain-zhou",
