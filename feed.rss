@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Mon, 07 Dec 2026 12:08:25 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 11:41:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,161 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Creating Dynamic Shapes with Modern CSS random()]]></title>
+            <link>https://digestweb.dev/articles/2026-12-07/creating-random-css-shapes</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-07/creating-random-css-shapes</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A practical tutorial diving into the potential of native random functions in CSS to generate organic visual shapes.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores the practical application of native random behavior in stylesheets.
+- Demonstrates how to build fluid, non-repetitive layout elements without heavy JavaScript.
+
+## Our Commentary
+
+We are getting dangerously close to doing actual procedural generation natively in the browser without leaning on heavy client-side scripting. The styling possibilities here are wild.
+
+Original Link: https://css-tricks.com/random-css-shapes/]]></content:encoded>
+            <enclosure url="https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[datasette-llm 0.3a0 Adds Model Management UI]]></title>
+            <link>https://digestweb.dev/articles/2026-12-07/datasette-llm-0-3-alpha-release</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-07/datasette-llm-0-3-alpha-release</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A new alpha release for datasette-llm introduces dynamic model routing and permission management directly inside the dashboard.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Introduces a management interface at `/-/llm` for controlling model availability.
+- Tracks change history and permission scopes for multi-user setups.
+
+## Our Commentary
+
+Adding centralized permission controls to local multi-tenant data tooling makes self-hosted AI stacks infinitely more practical for small teams.
+
+Original Link: https://simonwillison.net/2026/Dec/7/datasette-llm-2/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://static.simonwillison.net/static/2026/datasette-llm-ui.webp" length="0" type="image/webp"/>
+        </item>
+        <item>
+            <title><![CDATA[GitHub Announces Copilot Fusion Coding Agent]]></title>
+            <link>https://digestweb.dev/articles/2026-12-07/github-copilot-fusion-coding-agent</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-07/github-copilot-fusion-coding-agent</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GitHub highlights Copilot Fusion, showcasing dynamic model selection and reasoning workflows that rank high on coding benchmarks.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Claims top ranking on the Artificial Analysis Coding Agent Index.
+- Dynamically selects models, workflows, and reasoning effort per turn.
+- Built to deliver high performance at a fraction of standard operational costs.
+
+## Our Commentary
+
+The race to build the ultimate orchestrator for developer tasks is accelerating wildly. Automated routing between specialized models is quickly becoming the standard playbook for keeping API bills manageable.
+
+Original Link: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/]]></content:encoded>
+            <enclosure url="https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Building a Live Transcription Web App with Cohere Transcribe 2]]></title>
+            <link>https://digestweb.dev/articles/2026-12-07/live-transcription-cohere-transcribe-2</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-07/live-transcription-cohere-transcribe-2</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison demonstrates using Claude Code via remote control to build a real-time speech-to-text app powered by Cohere Transcribe 2.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Utilizes Cohere's newly released Apache 2.0 licensed Transcribe 2 models.
+- Implements live transcription in the UI by processing incremental audio pauses.
+- Built remotely using Claude Code interactions executed from a mobile device.
+
+## Our Commentary
+
+Vibe coding applications entirely from a phone while walking around via remote agent sessions feels straight out of a cyberpunk novel. Watching UI words actively self-correct as longer audio contexts resolve is mesmerizing.
+
+Original Link: https://simonwillison.net/2026/Dec/7/transcribe-2/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/Zru_YHvgCFM/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[LLM CLI Tool Gains Native Reasoning and OpenAI Endpoints]]></title>
+            <link>https://digestweb.dev/articles/2026-12-07/llm-cli-tool-reasoning-openai-endpoints</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-07/llm-cli-tool-reasoning-openai-endpoints</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison showcases reasoning token support and versatile OpenAI-compatible endpoint integration in the LLM CLI utility.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Supports streaming reasoning tokens as grey text in standard error.
+- Provides a single-command interface for any OpenAI-compatible API endpoint.
+- Leverages `uvx` for zero-install execution workflows.
+- Integrates tightly with Datasette and related ecosystem plugins.
+
+## Our Commentary
+
+The sheer utility of Simon's CLI tool chain for hacking on local models with `uvx` is unmatched. Being able to pipe local weights straight into a quick prompt without messing with virtual environments is absolute bliss.
+
+Original Link: https://simonwillison.net/2026/Dec/7/llm/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[pnpm 12.28 Released with Global Tooling and Security Fix]]></title>
+            <link>https://digestweb.dev/articles/2026-12-07/pnpm-12-28-released</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-07/pnpm-12-28-released</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The latest pnpm release includes global tool installations via aqua, enhanced peer dependency progress output, and a critical JSON stack overflow fix.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Adds global tool installation support using `aqua:` and `gh-release:` prefixes.
+- Fixes a critical stack overflow vulnerability in JSON parsing (RUSTSEC-2026-0650).
+- Introduces deprecation warnings for multiple configuration settings ahead of pnpm 13.
+- Displays clearer progress output during peer dependency resolution in large workspaces.
+- Adds the `versioning.publishedPrivatePackages` setting for changelog management.
+
+## Our Commentary
+
+We love seeing package managers lean into direct ecosystem linking, and dropping `aqua` right into global installs feels like a massive win for workflow ergonomics. Plus, getting a stack overflow patch just reminds us why keeping our tooling updated is a non-negotiable chore.
+
+Original Link: https://github.com/pnpm/pnpm/releases/tag/v12.28.0]]></content:encoded>
+            <enclosure url="https://opengraph.githubassets.com/dae9174054f2a767c4108f205e7a85e076ef698dd78094c70581e9bef8d2fa04/pnpm/pnpm/releases/tag/v12.28.0" length="0" type="image/0"/>
+        </item>
+        <item>
+            <title><![CDATA[Building Practical AI Software Maintenance Loops]]></title>
+            <link>https://digestweb.dev/articles/2026-12-07/practical-ai-software-maintenance-loops</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-07/practical-ai-software-maintenance-loops</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A straightforward walkthrough on setting up automated loops to catch error alerts, generate pull requests, and handle deployments.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Frames software factories as continuous loops linking error monitoring to pull requests.
+- Outlines strategies for determining which tasks require human review gates.
+
+## Our Commentary
+
+Closing the loop between error reporting systems and automated patch generators is the pragmatic entry point to agentic workflows. We are moving past chat interfaces straight into automated background maintenance.
+
+Original Link: https://blog.master.dev/an-easy-practical-way-to-get-a-software-factory-going/]]></content:encoded>
+            <enclosure url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12232" length="0" type="image//wp-json/social-image-generator/v1/image/12232"/>
+        </item>
+        <item>
+            <title><![CDATA[Exploring the Human Factors in AI Research]]></title>
+            <link>https://digestweb.dev/articles/2026-12-07/rsi-human-factors-ai-industry</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-07/rsi-human-factors-ai-industry</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An analytical look at how human emotions, contributions, and organizational structures are overlooked within the AI industry.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Examines the gap between technical scaling and the human elements of engineering.
+- Highlights how organizational structures influence AI development trajectories.
+
+## Our Commentary
+
+We spend so much time benchmarking loss curves that we completely ignore the chaotic human machinery keeping the lights on. It is a refreshing perspective on an industry obsessed with raw compute.
+
+Original Link: https://www.interconnects.ai/p/rsis-human-factors]]></content:encoded>
+            <author>Nathan Lambert</author>
+            <enclosure url="https://substackcdn.com/image/fetch/$s_!nV0-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Anton Sokolov on 3D Journaling and Building Custom Tools]]></title>
             <link>https://digestweb.dev/articles/2026-12-06/anton-sokolov-3d-journaling-and-tools</link>

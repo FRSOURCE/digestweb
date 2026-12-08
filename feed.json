@@ -11,6 +11,90 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-07/creating-random-css-shapes",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the practical application of native random behavior in stylesheets.\n- Demonstrates how to build fluid, non-repetitive layout elements without heavy JavaScript.\n\n## Our Commentary\n\nWe are getting dangerously close to doing actual procedural generation natively in the browser without leaning on heavy client-side scripting. The styling possibilities here are wild.\n\nOriginal Link: https://css-tricks.com/random-css-shapes/",
+            "url": "https://digestweb.dev/articles/2026-12-07/creating-random-css-shapes",
+            "title": "Creating Dynamic Shapes with Modern CSS random()",
+            "summary": "A practical tutorial diving into the potential of native random functions in CSS to generate organic visual shapes.",
+            "image": "https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png",
+            "date_modified": "2026-12-07T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-07/datasette-llm-0-3-alpha-release",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces a management interface at `/-/llm` for controlling model availability.\n- Tracks change history and permission scopes for multi-user setups.\n\n## Our Commentary\n\nAdding centralized permission controls to local multi-tenant data tooling makes self-hosted AI stacks infinitely more practical for small teams.\n\nOriginal Link: https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+            "url": "https://digestweb.dev/articles/2026-12-07/datasette-llm-0-3-alpha-release",
+            "title": "datasette-llm 0.3a0 Adds Model Management UI",
+            "summary": "A new alpha release for datasette-llm introduces dynamic model routing and permission management directly inside the dashboard.",
+            "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp",
+            "date_modified": "2026-12-07T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-07/github-copilot-fusion-coding-agent",
+            "content_html": "## Summary & Key Takeaways\n\n- Claims top ranking on the Artificial Analysis Coding Agent Index.\n- Dynamically selects models, workflows, and reasoning effort per turn.\n- Built to deliver high performance at a fraction of standard operational costs.\n\n## Our Commentary\n\nThe race to build the ultimate orchestrator for developer tasks is accelerating wildly. Automated routing between specialized models is quickly becoming the standard playbook for keeping API bills manageable.\n\nOriginal Link: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+            "url": "https://digestweb.dev/articles/2026-12-07/github-copilot-fusion-coding-agent",
+            "title": "GitHub Announces Copilot Fusion Coding Agent",
+            "summary": "GitHub highlights Copilot Fusion, showcasing dynamic model selection and reasoning workflows that rank high on coding benchmarks.",
+            "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+            "date_modified": "2026-12-07T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-07/live-transcription-cohere-transcribe-2",
+            "content_html": "## Summary & Key Takeaways\n\n- Utilizes Cohere's newly released Apache 2.0 licensed Transcribe 2 models.\n- Implements live transcription in the UI by processing incremental audio pauses.\n- Built remotely using Claude Code interactions executed from a mobile device.\n\n## Our Commentary\n\nVibe coding applications entirely from a phone while walking around via remote agent sessions feels straight out of a cyberpunk novel. Watching UI words actively self-correct as longer audio contexts resolve is mesmerizing.\n\nOriginal Link: https://simonwillison.net/2026/Dec/7/transcribe-2/",
+            "url": "https://digestweb.dev/articles/2026-12-07/live-transcription-cohere-transcribe-2",
+            "title": "Building a Live Transcription Web App with Cohere Transcribe 2",
+            "summary": "Simon Willison demonstrates using Claude Code via remote control to build a real-time speech-to-text app powered by Cohere Transcribe 2.",
+            "image": "https://img.youtube.com/vi/Zru_YHvgCFM/maxresdefault.jpg",
+            "date_modified": "2026-12-07T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-07/llm-cli-tool-reasoning-openai-endpoints",
+            "content_html": "## Summary & Key Takeaways\n\n- Supports streaming reasoning tokens as grey text in standard error.\n- Provides a single-command interface for any OpenAI-compatible API endpoint.\n- Leverages `uvx` for zero-install execution workflows.\n- Integrates tightly with Datasette and related ecosystem plugins.\n\n## Our Commentary\n\nThe sheer utility of Simon's CLI tool chain for hacking on local models with `uvx` is unmatched. Being able to pipe local weights straight into a quick prompt without messing with virtual environments is absolute bliss.\n\nOriginal Link: https://simonwillison.net/2026/Dec/7/llm/",
+            "url": "https://digestweb.dev/articles/2026-12-07/llm-cli-tool-reasoning-openai-endpoints",
+            "title": "LLM CLI Tool Gains Native Reasoning and OpenAI Endpoints",
+            "summary": "Simon Willison showcases reasoning token support and versatile OpenAI-compatible endpoint integration in the LLM CLI utility.",
+            "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
+            "date_modified": "2026-12-07T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-07/pnpm-12-28-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds global tool installation support using `aqua:` and `gh-release:` prefixes.\n- Fixes a critical stack overflow vulnerability in JSON parsing (RUSTSEC-2026-0650).\n- Introduces deprecation warnings for multiple configuration settings ahead of pnpm 13.\n- Displays clearer progress output during peer dependency resolution in large workspaces.\n- Adds the `versioning.publishedPrivatePackages` setting for changelog management.\n\n## Our Commentary\n\nWe love seeing package managers lean into direct ecosystem linking, and dropping `aqua` right into global installs feels like a massive win for workflow ergonomics. Plus, getting a stack overflow patch just reminds us why keeping our tooling updated is a non-negotiable chore.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
+            "url": "https://digestweb.dev/articles/2026-12-07/pnpm-12-28-released",
+            "title": "pnpm 12.28 Released with Global Tooling and Security Fix",
+            "summary": "The latest pnpm release includes global tool installations via aqua, enhanced peer dependency progress output, and a critical JSON stack overflow fix.",
+            "image": "https://opengraph.githubassets.com/dae9174054f2a767c4108f205e7a85e076ef698dd78094c70581e9bef8d2fa04/pnpm/pnpm/releases/tag/v12.28.0",
+            "date_modified": "2026-12-07T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-07/practical-ai-software-maintenance-loops",
+            "content_html": "## Summary & Key Takeaways\n\n- Frames software factories as continuous loops linking error monitoring to pull requests.\n- Outlines strategies for determining which tasks require human review gates.\n\n## Our Commentary\n\nClosing the loop between error reporting systems and automated patch generators is the pragmatic entry point to agentic workflows. We are moving past chat interfaces straight into automated background maintenance.\n\nOriginal Link: https://blog.master.dev/an-easy-practical-way-to-get-a-software-factory-going/",
+            "url": "https://digestweb.dev/articles/2026-12-07/practical-ai-software-maintenance-loops",
+            "title": "Building Practical AI Software Maintenance Loops",
+            "summary": "A straightforward walkthrough on setting up automated loops to catch error alerts, generate pull requests, and handle deployments.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12232",
+            "date_modified": "2026-12-07T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-07/rsi-human-factors-ai-industry",
+            "content_html": "## Summary & Key Takeaways\n\n- Examines the gap between technical scaling and the human elements of engineering.\n- Highlights how organizational structures influence AI development trajectories.\n\n## Our Commentary\n\nWe spend so much time benchmarking loss curves that we completely ignore the chaotic human machinery keeping the lights on. It is a refreshing perspective on an industry obsessed with raw compute.\n\nOriginal Link: https://www.interconnects.ai/p/rsis-human-factors",
+            "url": "https://digestweb.dev/articles/2026-12-07/rsi-human-factors-ai-industry",
+            "title": "Exploring the Human Factors in AI Research",
+            "summary": "An analytical look at how human emotions, contributions, and organizational structures are overlooked within the AI industry.",
+            "image": "https://substackcdn.com/image/fetch/$s_!nV0-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png",
+            "date_modified": "2026-12-07T00:00:00.000Z",
+            "author": {
+                "name": "Nathan Lambert"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-06/anton-sokolov-3d-journaling-and-tools",
             "content_html": "## Summary & Key Takeaways\n\n- Discusses keeping a journal in 3D environments.\n- Explores the process of building bespoke design tools.\n- Reflects on rebuilding digital spaces inspired by Tokyo.\n\n## Our Commentary\n\nThere is something endlessly inspiring about designers who just build their own strange little digital worlds from scratch.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
             "url": "https://digestweb.dev/articles/2026-12-06/anton-sokolov-3d-journaling-and-tools",
