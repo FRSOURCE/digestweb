@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Tue, 08 Dec 2026 11:41:02 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 12:22:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,261 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[CSS Wrapped 2026: A Look Back at Web Platform Wins]]></title>
+            <link>https://digestweb.dev/articles/2026-12-09/css-wrapped-2026</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-09/css-wrapped-2026</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An overview of the best web technologies released in 2026 by the Chrome team, featuring focusgroup and other standout features.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Highlights major web platform releases from the Chrome team over the past year.
+- Showcases practical demos for new CSS and layout capabilities.
+- Features the new native `focusgroup` HTML capability as a standout usability addition.
+
+## Our Commentary
+
+Getting native HTML primitives like `focusgroup` alongside modern CSS superpowers makes looking back at the yearly browser progression genuinely exciting.
+
+Original Link: https://blog.master.dev/css-wrapped-2026/]]></content:encoded>
+            <enclosure url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12420" length="0" type="image//wp-json/social-image-generator/v1/image/12420"/>
+        </item>
+        <item>
+            <title><![CDATA[Hosting SQLite Databases on Bluesky's AT Protocol]]></title>
+            <link>https://digestweb.dev/articles/2026-12-09/hosting-sqlite-databases-on-bluesky-at-protocol</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-09/hosting-sqlite-databases-on-bluesky-at-protocol</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Alex Garcia's dbshare.town lets users share SQLite files directly on Personal Data Servers via AT Protocol with CORS support.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- `dbshare.town` allows publishing public and private SQLite databases via Bluesky's AT Protocol.
+- Utilizes Personal Data Server (PDS) file hosting capabilities beyond standard social posts.
+- Leverages open CORS headers on PDS blobs to enable direct client-side querying via Datasette Lite.
+- Relies on stable content-hash URLs for persistent database referencing.
+
+## Our Commentary
+
+I love weird uses of decentralized infrastructure. Storing flat SQLite files inside a social network's PDS layer just because the specs allow it? That's classic indie web hacking.
+
+Original Link: https://simonwillison.net/2026/Dec/9/dbshare-town/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://static.simonwillison.net/static/2026/dbshare-squirrels.webp" length="0" type="image/webp"/>
+        </item>
+        <item>
+            <title><![CDATA[How AI Undermines Traditional Problem-Solving Research]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/ai-undermines-traditional-problem-solving-research</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/ai-undermines-traditional-problem-solving-research</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A look at how established research from biology, art, and industrial design challenges our current obsession with AI problem generation.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Contrasts current AI trajectory with decades of cognitive and design research.
+- Explores how problem-finding differs fundamentally from automated problem-solving.
+- Draws on cross-disciplinary insights from biology and industrial design.
+
+## Our Commentary
+
+We spend so much time marveling at models spitting out answers that we rarely stop to ask if we're forgetting how to frame the actual questions. This one hits different.
+
+Original Link: https://www.fast.ai/posts/2026-12-09-problem-finding/]]></content:encoded>
+            <author>Jeremy Howard</author>
+            <enclosure url="https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic Updates Policy to Restrict Cryptanalysis AI Research]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/anthropic-policy-restricts-cryptanalysis-ai</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/anthropic-policy-restricts-cryptanalysis-ai</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Anthropic's updated usage policy bans using Claude to develop novel methods for breaking widely used cryptography or solving related math problems.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Prohibits using Claude to build novel methods for breaking standard cryptography.
+- Restricts solving underlying security-critical mathematical problems.
+- Highlights proactive safety guardrails around cyber threats and generative AI models.
+
+## Our Commentary
+
+The line between defensive security research and offensive capability keeps blurring. It's a tricky tightrope for labs to walk without slamming the brakes on legitimate auditing.
+
+Original Link: https://simonwillison.net/2026/Dec/8/anthropic/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/870/800/450" length="0" type="image//id/870/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[Building Test Automation Systems with Cypress Cloud]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/building-test-automation-systems-cypress-cloud</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/building-test-automation-systems-cypress-cloud</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Explore practical architectures for programmatic test runs and flaky test management using Cypress Cloud APIs.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Highlights ways to programmatically orchestrate test runs.
+- Demonstrates selective re-running of failed tests.
+- Provides workflow diagrams and documentation references for eight automation patterns.
+
+## Our Commentary
+
+Leans a bit heavy on the product marketing side, but the architectural examples for handling failed test loops are genuinely handy if you live inside their ecosystem.
+
+Original Link: https://www.cypress.io/blog/build-effective-systems-with-cypress-cloud/]]></content:encoded>
+            <enclosure url="https://www.cypress.io/og/blog/post/build-effective-systems-with-cypress-cloud.png?v=590d8785" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[CSS-Tricks Newsletter #23: Vibe Coding and Front-End Paths]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/css-tricks-newsletter-23-vibe-coding</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/css-tricks-newsletter-23-vibe-coding</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Kevin Powell discusses 'vibe coding' as a modern entry point to programming in the latest issue of CSS-Tricks.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Features commentary on 'vibe coding' as a viable learning pathway.
+- Compares modern AI-assisted entry points to historical web learning methods like Myspace.
+- Highlights curated front-end tutorials and community resources.
+
+## Our Commentary
+
+It's refreshing to see someone admit that building things with messy AI prompts isn't the end of real programming, but just another weird entry ramp—much like copy-pasting MySpace HTML back in the day.
+
+Original Link: https://css-tricks.com/newsletter/whats-important-23/]]></content:encoded>
+            <enclosure url="https://css-tricks.com/wp-content/uploads/2026/12/native-1200x600@2x-css-tricks-2-1024x512.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Exploring the Datasette 1.0 Alpha JSON API]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/exploring-datasette-1-alpha-json-api</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/exploring-datasette-1-alpha-json-api</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A video walkthrough covering data reading, modification, and new API key permissions in Datasette 1.0 alpha.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Demonstrates reading and modifying data via the new Datasette 1.0 alpha JSON API.
+- Introduces interface flows for generating scoped API keys.
+- Explores permission management for automated data actions.
+
+## Our Commentary
+
+Simon Willison's Advent series keeps delivering practical looks at data tooling. If you're building lightweight data dashboards, this API breakdown is worth a watch.
+
+Original Link: https://simonwillison.net/2026/Dec/8/the-datasette-json-api/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/bCYrY5N1Rzo/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[How to Make Your Design System Documentation AI-Ready]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/make-design-system-documentation-ai-ready</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/make-design-system-documentation-ai-ready</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Based on analysis of 1,000 AI agent runs, Luke Murphy shares tactical ways to structure design docs so coding assistants don't break.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Analyzes patterns from around 1,000 AI agent interaction runs with design documentation.
+- Identifies common failure points where automated tools misinterpret component guidelines.
+- Recommends concrete structural formatting changes to improve agent comprehension.
+
+## Our Commentary
+
+We are now writing documentation for both humans and machines, which feels equal parts absurd and completely inevitable. If agents keep guessing your button tokens wrong, this is worth a read.
+
+Original Link: https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/]]></content:encoded>
+            <enclosure url="https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[OpenAI on Using Codex for Vulnerability Response]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/openai-codex-vulnerability-response</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/openai-codex-vulnerability-response</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[An overview of how OpenAI utilizes Codex to coordinate vulnerability responses and assess risks across codebases.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Details internal use of Codex for vulnerability coordination.
+- Focuses on risk assessment across software products.
+- Explores pre-patch defense testing workflows.
+
+## Our Commentary
+
+It's always fascinating to see how companies dogfood their own code tools for security, even if the post reads like a high-level case study.
+
+Original Link: https://openai.com/index/vulnerability-response-with-ai]]></content:encoded>
+            <enclosure url="https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Rollup v4.70.1 Released]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/rollup-v4-70-1</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/rollup-v4-70-1</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Rollup v4.70.1 fixes an issue preserving inferred names of anonymous functions and classes in SystemJS exports.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Ensures exported anonymous functions keep their inferred names from declarations.
+- Fixes SystemJS export binding behavior.
+- Updates documentation for CLI and JS API statements.
+
+## Our Commentary
+
+A tiny fix for a very specific module format edge case. If you aren't wrestling with SystemJS bindings today, you can safely skip this update.
+
+Original Link: https://github.com/rollup/rollup/releases/tag/v4.70.1]]></content:encoded>
+            <enclosure url="https://opengraph.githubassets.com/2a50feb68cd43c165de0a0f7f79f698aaa0c27eb0155895acf7875f5906fa726/rollup/rollup/releases/tag/v4.70.1" length="0" type="image/1"/>
+        </item>
+        <item>
+            <title><![CDATA[Running Real-Time Speech-to-Text in Mobile Safari]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/running-real-time-speech-to-text-in-mobile-safari</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/running-real-time-speech-to-text-in-mobile-safari</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[By porting a Whisper/Cohere model to ONNX and quantizing to 4 bits, developers got real-time transcription running smoothly inside iOS Mobile Safari.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Ported a heavy speech model to ONNX format.
+- Quantized the model down to roughly 290MB to fit web constraints.
+- Achieved real-time local transcription running inside Mobile Safari via Hugging Face Spaces.
+- Proves heavy LLMs and audio models are creeping closer to native browser execution without cloud roundtrips.
+
+## Our Commentary
+
+Watching a ~300MB model hum along inside mobile Safari for real-time speech translation makes you realize how fast client-side AI capabilities are shifting. We are way past needing heavy server wrappers for basic audio tasks.
+
+Original Link: https://simonwillison.net/2026/Dec/8/earshot/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/879/800/450" length="0" type="image//id/879/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[Secure Your Repos with 'gh secure']]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/secure-repos-with-gh-secure</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/secure-repos-with-gh-secure</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GitHub introduces a new CLI extension to automatically configure core security settings for public repositories in seconds.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Introduced `gh secure`, a new command line extension.
+- Automatically enables core security settings for public repositories in a single pass.
+- Aims to reduce configuration friction for maintainers.
+
+## Our Commentary
+
+Anything that cuts down security boilerplate with a single command gets a nod from us. It's about time setting up basic repo safety was this friction-free.
+
+Original Link: https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/]]></content:encoded>
+            <enclosure url="https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/header.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Vite 8.4.2 Released]]></title>
+            <link>https://digestweb.dev/articles/2026-12-08/vite-8-4-2</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-08/vite-8-4-2</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Vite 8.4.2 brings support for @vitejs/devtools 0.9, improved Svelte #snippet scanning, and several minor bug fixes.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Adds peer dependency support for `@vitejs/devtools` 0.9.
+- Improves CLI startup error messages with plugin names.
+- Updates rolldown-related dependencies and scanner logic for Svelte components with `#snippet`.
+- Skips native transform sourcemaps when `build.sourcemap` is false for better performance.
+
+## Our Commentary
+
+Just another routine patch drop keeping the wheels turning. Nothing to drop everything for, but good to know the Svelte snippet scanning got some love.
+
+Original Link: https://github.com/vitejs/vite/releases/tag/v8.4.2]]></content:encoded>
+            <enclosure url="https://opengraph.githubassets.com/cef691f278fc385459663ada4301bfa002db5a99f8f0a53a761420b305c99e1b/vitejs/vite/releases/tag/v8.4.2" length="0" type="image/2"/>
+        </item>
         <item>
             <title><![CDATA[Creating Dynamic Shapes with Modern CSS random()]]></title>
             <link>https://digestweb.dev/articles/2026-12-07/creating-random-css-shapes</link>
