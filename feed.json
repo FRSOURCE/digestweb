@@ -197,6 +197,18 @@
             }
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-07/llm-ui-smells-and-how-to-avoid-them",
+            "content_html": "## Summary & Key Takeaways\n\n- Highlights recurring design quirks and visual cliches introduced by LLM-assisted UI generation.\n- Identifies monospace 'eyebrows' and awkward tactical furniture headings as classic Claude tells.\n- Points out context leakage in copy, such as aggressively reassuring users about local file processing.\n- Calls out card inception and fingernail cards featuring prominent top-border accents.\n- Highlights overly aggressive, insecure startup-style copy on simple functional screens.\n- Shares a practical Gist designed to be pasted into AI agents to audit codebases for these specific patterns.\n\n## Our Commentary\n\nI spot these exact Claude UI smells in half the side projects launched this week. There is a very specific flavor of bland, over-engineered corporate Memphis aesthetic creeping into everything. Running an audit prompt to strip out the robot furniture is going to become a mandatory build step.\n\nOriginal Link: https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+            "url": "https://digestweb.dev/articles/2026-12-07/llm-ui-smells-and-how-to-avoid-them",
+            "title": "LLM UI Smells & How to Avoid Them",
+            "summary": "Simon Willison breaks down the visual and copy tells of LLM-generated UIs and how to spot them in your own projects.",
+            "image": "https://picsum.photos/id/659/800/450",
+            "date_modified": "2026-12-07T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-07/pnpm-12-28-released",
             "content_html": "## Summary & Key Takeaways\n\n- Adds global tool installation support using `aqua:` and `gh-release:` prefixes.\n- Fixes a critical stack overflow vulnerability in JSON parsing (RUSTSEC-2026-0650).\n- Introduces deprecation warnings for multiple configuration settings ahead of pnpm 13.\n- Displays clearer progress output during peer dependency resolution in large workspaces.\n- Adds the `versioning.publishedPrivatePackages` setting for changelog management.\n\n## Our Commentary\n\nWe love seeing package managers lean into direct ecosystem linking, and dropping `aqua` right into global installs feels like a massive win for workflow ergonomics. Plus, getting a stack overflow patch just reminds us why keeping our tooling updated is a non-negotiable chore.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
             "url": "https://digestweb.dev/articles/2026-12-07/pnpm-12-28-released",

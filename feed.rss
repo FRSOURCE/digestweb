@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Wed, 09 Dec 2026 12:22:36 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 15:04:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -366,6 +366,29 @@ The sheer utility of Simon's CLI tool chain for hacking on local models with `uv
 Original Link: https://simonwillison.net/2026/Dec/7/llm/]]></content:encoded>
             <author>Simon Willison</author>
             <enclosure url="https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[LLM UI Smells & How to Avoid Them]]></title>
+            <link>https://digestweb.dev/articles/2026-12-07/llm-ui-smells-and-how-to-avoid-them</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-07/llm-ui-smells-and-how-to-avoid-them</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison breaks down the visual and copy tells of LLM-generated UIs and how to spot them in your own projects.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Highlights recurring design quirks and visual cliches introduced by LLM-assisted UI generation.
+- Identifies monospace 'eyebrows' and awkward tactical furniture headings as classic Claude tells.
+- Points out context leakage in copy, such as aggressively reassuring users about local file processing.
+- Calls out card inception and fingernail cards featuring prominent top-border accents.
+- Highlights overly aggressive, insecure startup-style copy on simple functional screens.
+- Shares a practical Gist designed to be pasted into AI agents to audit codebases for these specific patterns.
+
+## Our Commentary
+
+I spot these exact Claude UI smells in half the side projects launched this week. There is a very specific flavor of bland, over-engineered corporate Memphis aesthetic creeping into everything. Running an audit prompt to strip out the robot furniture is going to become a mandatory build step.
+
+Original Link: https://simonwillison.net/2026/Dec/7/llm-ui-smells/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/659/800/450" length="0" type="image//id/659/800/450"/>
         </item>
         <item>
             <title><![CDATA[pnpm 12.28 Released with Global Tooling and Security Fix]]></title>
