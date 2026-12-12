@@ -11,6 +11,135 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-12/solid-js-1-9-21-npm-trusted-publishing",
+            "content_html": "## Summary & Key Takeaways\n\n- SolidJS v1.9.21 brings minor patch changes under the hood.\n- Implements publishing from CI using npm trusted publishing.\n- Adds provenance attestation to secure the supply chain.\n- Ensures smooth installation under strict package manager policies.\n\n## Our Commentary\n\nSupply chain security updates might not sound glamorous, but getting proper provenance into the mix is a quiet win for everyone downstream.\n\nOriginal Link: https://github.com/solidjs/solid/releases/tag/solid-js%401.9.21",
+            "url": "https://digestweb.dev/articles/2026-12-12/solid-js-1-9-21-npm-trusted-publishing",
+            "title": "SolidJS 1.9.21 Adds NPM Trusted Publishing & Provenance",
+            "summary": "SolidJS 1.9.21 arrives with CI provenance attestations and npm trusted publishing support.",
+            "image": "https://opengraph.githubassets.com/ba2661a565766f96b62e39b6267271d2123c0ee5bddf18da94eccecb790f9e97/solidjs/solid/releases/tag/solid-js%401.9.21",
+            "date_modified": "2026-12-12T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/adding-graphql-and-ai-agent-querying-datasette",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds a GraphQL endpoint to Datasette for querying SQLite databases.\n- Integrates with Datasette Agent to help construct and test complex queries.\n- Demonstrates real-world AI debugging workflows for messy, denormalized data schemas.\n\n## Our Commentary\n\nSimon Willison keeps building these cozy little local-first data loops that make you want to spend a weekend hacking on SQLite databases.\n\nOriginal Link: https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+            "url": "https://digestweb.dev/articles/2026-12-11/adding-graphql-and-ai-agent-querying-datasette",
+            "title": "Adding GraphQL and AI Agent Querying to Datasette",
+            "summary": "Explore how the datasette-graphql plugin integrates with Datasette Agent to build and test queries using natural language.",
+            "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg",
+            "date_modified": "2026-12-11T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/angular-year-in-review-signal-first-mastery",
+            "content_html": "## Summary & Key Takeaways\n\n- Angular reflects on its year with a deep dive into signal-first mastery and resource snapshots.\n- Highlights architectural shifts toward fine-grained reactivity.\n- Showcases modern tooling and ecosystem growth across recent releases.\n- Emphasizes developer experience improvements for building reactive applications.\n\n## Our Commentary\n\nIt's wild watching Angular completely shed its old enterprise skin and lean into signals like it's nobody's business. Years ago, nobody would have pegged them for this kind of reactive renaissance.\n\nOriginal Link: https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+            "url": "https://digestweb.dev/articles/2026-12-11/angular-year-in-review-signal-first-mastery",
+            "title": "Angular Year in Review: Signal-First Mastery & Resource Snapshots",
+            "summary": "Catch up on the latest Angular ecosystem highlights, focusing on signal-first patterns and resource management updates.",
+            "image": "https://picsum.photos/id/972/800/450",
+            "date_modified": "2026-12-11T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/breaking-down-gpt-6-3-astra-benchmarks-costs",
+            "content_html": "## Summary & Key Takeaways\n\n- Analyzes OpenAI's final flagship model drop of the year and its benchmark positioning.\n- Highlights a 3x usage increase for ChatGPT Plus and Business tiers.\n- Examines the mechanics of the new client-side video_read_call tool and frame streaming.\n- Details the JSON configuration required to leverage experimental 24-hour persistent reasoning tasks.\n\n## Our Commentary\n\nGetting 3x more usage on a frontier model feels like a massive relief when you are constantly bumping into rate limits during heavy refactoring sprints.\n\nOriginal Link: https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+            "url": "https://digestweb.dev/articles/2026-12-11/breaking-down-gpt-6-3-astra-benchmarks-costs",
+            "title": "Breaking Down GPT-6.3 Astra: Benchmarks, Costs, and Video APIs",
+            "summary": "A deep dive into GPT-6.3 Astra's performance, 3x usage bumps, and new client-side video frame streaming tools.",
+            "image": "https://picsum.photos/id/646/800/450",
+            "date_modified": "2026-12-11T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/building-swipeable-cards-step-by-step",
+            "content_html": "## Summary & Key Takeaways\n\n- Starts with a robust scrolling, snap-based card row that works anywhere.\n- Layers on extra functionality progressively as browser support allows.\n- Focuses on resilient design patterns that don't break on older viewports.\n\n## Our Commentary\n\nBuilding UI components with progressive enhancement instead of heavy JavaScript wrappers is a breath of fresh air.\n\nOriginal Link: https://blog.master.dev/swipeable-cards-step-by-step/",
+            "url": "https://digestweb.dev/articles/2026-12-11/building-swipeable-cards-step-by-step",
+            "title": "Building Swipeable Cards Step by Step with Progressive Enhancement",
+            "summary": "Learn how to build scroll-snapping card rows that gracefully layer on advanced interactive features.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12450",
+            "date_modified": "2026-12-11T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/datasette-graphql-3-2a0-adds-agent-support",
+            "content_html": "## Summary & Key Takeaways\n\n- Releases datasette-graphql version 3.2a0 to the community.\n- Introduces optional integration hooks for Datasette Agent.\n- Empowers AI workflows to compose and test GraphQL endpoints on SQLite.\n\n## Our Commentary\n\nSmall plugin updates that wire AI tools directly into niche databases are becoming a staple of modern indie dev workflows.\n\nOriginal Link: https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+            "url": "https://digestweb.dev/articles/2026-12-11/datasette-graphql-3-2a0-adds-agent-support",
+            "title": "datasette-graphql 3.2a0 Adds Agent Support",
+            "summary": "Release of datasette-graphql 3.2a0 featuring optional integration with Datasette Agent.",
+            "image": "https://picsum.photos/id/971/800/450",
+            "date_modified": "2026-12-11T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/deepmind-canos-models-ease-power-grid-congestion",
+            "content_html": "## Summary & Key Takeaways\n\n- DeepMind details CANOS-PST and CANOS-Switch algorithms for power grid management.\n- Designed to help grid operators resolve congestion issues in milliseconds.\n- Demonstrates real-world optimization capabilities outside of text and chat workloads.\n\n## Our Commentary\n\nApplying fast optimization models to physical infrastructure is where AI starts feeling genuinely impactful beyond digital fluff.\n\nOriginal Link: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+            "url": "https://digestweb.dev/articles/2026-12-11/deepmind-canos-models-ease-power-grid-congestion",
+            "title": "DeepMind's CANOS Models Ease Power Grid Congestion",
+            "summary": "Google DeepMind introduces CANOS-PST and CANOS-Switch to help operators relieve power grid congestion instantly.",
+            "image": "https://picsum.photos/id/306/800/450",
+            "date_modified": "2026-12-11T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/openai-introduces-gpt-6-3-astra",
+            "content_html": "## Summary & Key Takeaways\n\n- GPT-6.3 Astra arrives as OpenAI's new flagship model for complex tasks.\n- Outperforms competitors on terminal and coding benchmarks at a fraction of the cost.\n- Introduces video understanding tools and native audio inputs.\n- Adds an experimental persistent reasoning mode supporting deadlines up to 24 hours.\n\n## Our Commentary\n\nThere is something genuinely dizzying about models that can chew on a problem for an entire day across autonomous tool calls. We are stepping right past chat interfaces and straight into background labor.\n\nOriginal Link: https://openai.com/index/introducing-gpt-6-3-astra",
+            "url": "https://digestweb.dev/articles/2026-12-11/openai-introduces-gpt-6-3-astra",
+            "title": "OpenAI Introduces GPT-6.3 Astra with 24-Hour Persistent Reasoning",
+            "summary": "OpenAI drops GPT-6.3 Astra, featuring massive usage boosts, multimodal capabilities, and persistent reasoning tools.",
+            "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+            "date_modified": "2026-12-11T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/pnpm-13-alpha-global-virtual-store",
+            "content_html": "## Summary & Key Takeaways\n\n- The first pnpm 13 prerelease shifts virtualStoreType to global by default.\n- Introduces the new v13 lockfile format and automatically converts older versions.\n- Drops the separate @pnpm/exe package in favor of standard native shims.\n- Restricts peer dependencies to project-level or explicit workspace roots.\n\n## Our Commentary\n\nChanging how lockfiles and virtual stores behave is always going to break someone's CI pipeline on a Tuesday. Still, cleaning up old execution scripts feels overdue.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0",
+            "url": "https://digestweb.dev/articles/2026-12-11/pnpm-13-alpha-global-virtual-store",
+            "title": "pnpm 13 Alpha Drops Native Shims & New Lockfile Format",
+            "summary": "pnpm 13 alpha introduces a global virtual store, v13 lockfile format, and drops separate executable distribution.",
+            "image": "https://opengraph.githubassets.com/5269661119e23a1c9629f5e44196505908407d15e00f1e3c6d473a2a2f833d7a/pnpm/pnpm/releases/tag/v13.0.0-alpha.0",
+            "date_modified": "2026-12-11T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/postcss-8-5-35-fixes-escaping-parser-bugs",
+            "content_html": "## Summary & Key Takeaways\n\n- Fixes edge cases with style tag escaping without plugins.\n- Resolves parsing issues with important flags containing spaces and comments.\n- Patches whitespace handling after hex escapes in the tokenizer.\n- Improves CommonJS type definitions for LazyResult.\n\n## Our Commentary\n\nJust another routine maintenance drop keeping the massive CSS parsing ecosystem chugging along nicely.\n\nOriginal Link: https://github.com/postcss/postcss/releases/tag/8.5.35",
+            "url": "https://digestweb.dev/articles/2026-12-11/postcss-8-5-35-fixes-escaping-parser-bugs",
+            "title": "PostCSS 8.5.35 Fixes Escaping and Parser Bugs",
+            "summary": "PostCSS 8.5.35 patches various tokenizer quirks, style tag escaping, and important comment parsing.",
+            "image": "https://opengraph.githubassets.com/f506fd1e8d63b52a51189c2f5e76606433337e9729ed8d22a0468fe0653c0b20/postcss/postcss/releases/tag/8.5.35",
+            "date_modified": "2026-12-11T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/practical-advice-for-newcomers-entering-ml",
+            "content_html": "## Summary & Key Takeaways\n\n- Shares lessons learned from speaking at the New in ML workshop at NeurIPS 2026.\n- Addresses common hurdles faced by developers transitioning into machine learning.\n- Highlights the importance of foundational understanding amidst rapid tool proliferation.\n\n## Our Commentary\n\nThe ML gold rush has created this weird dynamic where everyone wants in, but figuring out where to actually start is harder than ever.\n\nOriginal Link: https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+            "url": "https://digestweb.dev/articles/2026-12-11/practical-advice-for-newcomers-entering-ml",
+            "title": "Practical Advice for Newcomers Entering the ML Field",
+            "summary": "Insights and guidance for newcomers navigating the machine learning landscape from NeurIPS 2026.",
+            "image": "https://substackcdn.com/image/fetch/$s_!KqKB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a5fb258-1c3e-401e-a072-5353219cb9c5_3182x1790.png",
+            "date_modified": "2026-12-11T00:00:00.000Z",
+            "author": {
+                "name": "Nathan Lambert"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/six-core-proficiencies-for-integrating-ai-into-ux",
+            "content_html": "## Summary & Key Takeaways\n\n- Outlines six core proficiencies for leveraging AI effectively in UX design.\n- Emphasizes that frequent AI use does not automatically equate to skilled use.\n- Provides a framework for evaluating and improving practical AI competency.\n\n## Our Commentary\n\nEveryone is tossing AI prompts at their design tools right now, but having a framework to actually measure proficiency separates the signal from the noise.\n\nOriginal Link: https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+            "url": "https://digestweb.dev/articles/2026-12-11/six-core-proficiencies-for-integrating-ai-into-ux",
+            "title": "Six Core Proficiencies for Integrating AI into UX Workflows",
+            "summary": "Discover the essential skills required to move beyond casual AI usage and gain real value in UX design.",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/AI_for_UX__Getting_Started_with_6_Core_Proficiencies.png",
+            "date_modified": "2026-12-11T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-11/styling-audio-and-video-with-css",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the notoriously tricky terrain of styling native media elements with CSS.\n- Examines workarounds for browser-default audio and video controls.\n- Shares layout and design strategies for custom player skins.\n\n## Our Commentary\n\nTrying to style native media elements has been a rite of passage for front-end devs for over a decade. Any guide that makes it less painful is worth a bookmark.\n\nOriginal Link: https://css-tricks.com/styling-audio-video-css/",
+            "url": "https://digestweb.dev/articles/2026-12-11/styling-audio-and-video-with-css",
+            "title": "Navigating the Complexities of Styling Audio and Video with CSS",
+            "summary": "A practical walkthrough on how to approach styling native HTML5 audio and video elements using modern CSS.",
+            "image": "https://css-tricks.com/wp-content/uploads/2026/11/styling_audio_and_video_with_CSS.png",
+            "date_modified": "2026-12-11T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-09/css-wrapped-2026",
             "content_html": "## Summary & Key Takeaways\n\n- Highlights major web platform releases from the Chrome team over the past year.\n- Showcases practical demos for new CSS and layout capabilities.\n- Features the new native `focusgroup` HTML capability as a standout usability addition.\n\n## Our Commentary\n\nGetting native HTML primitives like `focusgroup` alongside modern CSS superpowers makes looking back at the yearly browser progression genuinely exciting.\n\nOriginal Link: https://blog.master.dev/css-wrapped-2026/",
             "url": "https://digestweb.dev/articles/2026-12-09/css-wrapped-2026",

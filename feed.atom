@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-10T15:04:59.915Z</updated>
+    <updated>2026-12-12T15:23:15.783Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,271 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[SolidJS 1.9.21 Adds NPM Trusted Publishing & Provenance]]></title>
+        <id>https://digestweb.dev/articles/2026-12-12/solid-js-1-9-21-npm-trusted-publishing</id>
+        <link href="https://digestweb.dev/articles/2026-12-12/solid-js-1-9-21-npm-trusted-publishing"/>
+        <link rel="enclosure" href="https://opengraph.githubassets.com/ba2661a565766f96b62e39b6267271d2123c0ee5bddf18da94eccecb790f9e97/solidjs/solid/releases/tag/solid-js%401.9.21" type="image/21"/>
+        <updated>2026-12-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[SolidJS 1.9.21 arrives with CI provenance attestations and npm trusted publishing support.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- SolidJS v1.9.21 brings minor patch changes under the hood.
+- Implements publishing from CI using npm trusted publishing.
+- Adds provenance attestation to secure the supply chain.
+- Ensures smooth installation under strict package manager policies.
+
+## Our Commentary
+
+Supply chain security updates might not sound glamorous, but getting proper provenance into the mix is a quiet win for everyone downstream.
+
+Original Link: https://github.com/solidjs/solid/releases/tag/solid-js%401.9.21]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adding GraphQL and AI Agent Querying to Datasette]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/adding-graphql-and-ai-agent-querying-datasette</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/adding-graphql-and-ai-agent-querying-datasette"/>
+        <link rel="enclosure" href="https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg" type="image/jpg"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Explore how the datasette-graphql plugin integrates with Datasette Agent to build and test queries using natural language.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Adds a GraphQL endpoint to Datasette for querying SQLite databases.
+- Integrates with Datasette Agent to help construct and test complex queries.
+- Demonstrates real-world AI debugging workflows for messy, denormalized data schemas.
+
+## Our Commentary
+
+Simon Willison keeps building these cozy little local-first data loops that make you want to spend a weekend hacking on SQLite databases.
+
+Original Link: https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Angular Year in Review: Signal-First Mastery & Resource Snapshots]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/angular-year-in-review-signal-first-mastery</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/angular-year-in-review-signal-first-mastery"/>
+        <link rel="enclosure" href="https://picsum.photos/id/972/800/450" type="image//id/972/800/450"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Catch up on the latest Angular ecosystem highlights, focusing on signal-first patterns and resource management updates.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Angular reflects on its year with a deep dive into signal-first mastery and resource snapshots.
+- Highlights architectural shifts toward fine-grained reactivity.
+- Showcases modern tooling and ecosystem growth across recent releases.
+- Emphasizes developer experience improvements for building reactive applications.
+
+## Our Commentary
+
+It's wild watching Angular completely shed its old enterprise skin and lean into signals like it's nobody's business. Years ago, nobody would have pegged them for this kind of reactive renaissance.
+
+Original Link: https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Breaking Down GPT-6.3 Astra: Benchmarks, Costs, and Video APIs]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/breaking-down-gpt-6-3-astra-benchmarks-costs</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/breaking-down-gpt-6-3-astra-benchmarks-costs"/>
+        <link rel="enclosure" href="https://picsum.photos/id/646/800/450" type="image//id/646/800/450"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A deep dive into GPT-6.3 Astra's performance, 3x usage bumps, and new client-side video frame streaming tools.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Analyzes OpenAI's final flagship model drop of the year and its benchmark positioning.
+- Highlights a 3x usage increase for ChatGPT Plus and Business tiers.
+- Examines the mechanics of the new client-side video_read_call tool and frame streaming.
+- Details the JSON configuration required to leverage experimental 24-hour persistent reasoning tasks.
+
+## Our Commentary
+
+Getting 3x more usage on a frontier model feels like a massive relief when you are constantly bumping into rate limits during heavy refactoring sprints.
+
+Original Link: https://simonwillison.net/2026/Dec/11/gpt-63-astra/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building Swipeable Cards Step by Step with Progressive Enhancement]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/building-swipeable-cards-step-by-step</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/building-swipeable-cards-step-by-step"/>
+        <link rel="enclosure" href="https://blog.master.dev/wp-json/social-image-generator/v1/image/12450" type="image//wp-json/social-image-generator/v1/image/12450"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Learn how to build scroll-snapping card rows that gracefully layer on advanced interactive features.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Starts with a robust scrolling, snap-based card row that works anywhere.
+- Layers on extra functionality progressively as browser support allows.
+- Focuses on resilient design patterns that don't break on older viewports.
+
+## Our Commentary
+
+Building UI components with progressive enhancement instead of heavy JavaScript wrappers is a breath of fresh air.
+
+Original Link: https://blog.master.dev/swipeable-cards-step-by-step/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-graphql 3.2a0 Adds Agent Support]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/datasette-graphql-3-2a0-adds-agent-support</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/datasette-graphql-3-2a0-adds-agent-support"/>
+        <link rel="enclosure" href="https://picsum.photos/id/971/800/450" type="image//id/971/800/450"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Release of datasette-graphql 3.2a0 featuring optional integration with Datasette Agent.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Releases datasette-graphql version 3.2a0 to the community.
+- Introduces optional integration hooks for Datasette Agent.
+- Empowers AI workflows to compose and test GraphQL endpoints on SQLite.
+
+## Our Commentary
+
+Small plugin updates that wire AI tools directly into niche databases are becoming a staple of modern indie dev workflows.
+
+Original Link: https://simonwillison.net/2026/Dec/11/datasette-graphql/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepMind's CANOS Models Ease Power Grid Congestion]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/deepmind-canos-models-ease-power-grid-congestion</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/deepmind-canos-models-ease-power-grid-congestion"/>
+        <link rel="enclosure" href="https://picsum.photos/id/306/800/450" type="image//id/306/800/450"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Google DeepMind introduces CANOS-PST and CANOS-Switch to help operators relieve power grid congestion instantly.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- DeepMind details CANOS-PST and CANOS-Switch algorithms for power grid management.
+- Designed to help grid operators resolve congestion issues in milliseconds.
+- Demonstrates real-world optimization capabilities outside of text and chat workloads.
+
+## Our Commentary
+
+Applying fast optimization models to physical infrastructure is where AI starts feeling genuinely impactful beyond digital fluff.
+
+Original Link: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Introduces GPT-6.3 Astra with 24-Hour Persistent Reasoning]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/openai-introduces-gpt-6-3-astra</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/openai-introduces-gpt-6-3-astra"/>
+        <link rel="enclosure" href="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg" type="image/jpg"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI drops GPT-6.3 Astra, featuring massive usage boosts, multimodal capabilities, and persistent reasoning tools.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- GPT-6.3 Astra arrives as OpenAI's new flagship model for complex tasks.
+- Outperforms competitors on terminal and coding benchmarks at a fraction of the cost.
+- Introduces video understanding tools and native audio inputs.
+- Adds an experimental persistent reasoning mode supporting deadlines up to 24 hours.
+
+## Our Commentary
+
+There is something genuinely dizzying about models that can chew on a problem for an entire day across autonomous tool calls. We are stepping right past chat interfaces and straight into background labor.
+
+Original Link: https://openai.com/index/introducing-gpt-6-3-astra]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[pnpm 13 Alpha Drops Native Shims & New Lockfile Format]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/pnpm-13-alpha-global-virtual-store</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/pnpm-13-alpha-global-virtual-store"/>
+        <link rel="enclosure" href="https://opengraph.githubassets.com/5269661119e23a1c9629f5e44196505908407d15e00f1e3c6d473a2a2f833d7a/pnpm/pnpm/releases/tag/v13.0.0-alpha.0" type="image/0"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[pnpm 13 alpha introduces a global virtual store, v13 lockfile format, and drops separate executable distribution.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- The first pnpm 13 prerelease shifts virtualStoreType to global by default.
+- Introduces the new v13 lockfile format and automatically converts older versions.
+- Drops the separate @pnpm/exe package in favor of standard native shims.
+- Restricts peer dependencies to project-level or explicit workspace roots.
+
+## Our Commentary
+
+Changing how lockfiles and virtual stores behave is always going to break someone's CI pipeline on a Tuesday. Still, cleaning up old execution scripts feels overdue.
+
+Original Link: https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PostCSS 8.5.35 Fixes Escaping and Parser Bugs]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/postcss-8-5-35-fixes-escaping-parser-bugs</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/postcss-8-5-35-fixes-escaping-parser-bugs"/>
+        <link rel="enclosure" href="https://opengraph.githubassets.com/f506fd1e8d63b52a51189c2f5e76606433337e9729ed8d22a0468fe0653c0b20/postcss/postcss/releases/tag/8.5.35" type="image/35"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[PostCSS 8.5.35 patches various tokenizer quirks, style tag escaping, and important comment parsing.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Fixes edge cases with style tag escaping without plugins.
+- Resolves parsing issues with important flags containing spaces and comments.
+- Patches whitespace handling after hex escapes in the tokenizer.
+- Improves CommonJS type definitions for LazyResult.
+
+## Our Commentary
+
+Just another routine maintenance drop keeping the massive CSS parsing ecosystem chugging along nicely.
+
+Original Link: https://github.com/postcss/postcss/releases/tag/8.5.35]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Practical Advice for Newcomers Entering the ML Field]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/practical-advice-for-newcomers-entering-ml</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/practical-advice-for-newcomers-entering-ml"/>
+        <link rel="enclosure" href="https://substackcdn.com/image/fetch/$s_!KqKB!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a5fb258-1c3e-401e-a072-5353219cb9c5_3182x1790.png" type="image/png"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Insights and guidance for newcomers navigating the machine learning landscape from NeurIPS 2026.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Shares lessons learned from speaking at the New in ML workshop at NeurIPS 2026.
+- Addresses common hurdles faced by developers transitioning into machine learning.
+- Highlights the importance of foundational understanding amidst rapid tool proliferation.
+
+## Our Commentary
+
+The ML gold rush has created this weird dynamic where everyone wants in, but figuring out where to actually start is harder than ever.
+
+Original Link: https://www.interconnects.ai/p/advice-for-new-people-in-ml]]></content>
+        <author>
+            <name>Nathan Lambert</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Six Core Proficiencies for Integrating AI into UX Workflows]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/six-core-proficiencies-for-integrating-ai-into-ux</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/six-core-proficiencies-for-integrating-ai-into-ux"/>
+        <link rel="enclosure" href="https://media.nngroup.com/media/articles/opengraph_images/AI_for_UX__Getting_Started_with_6_Core_Proficiencies.png" type="image/png"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Discover the essential skills required to move beyond casual AI usage and gain real value in UX design.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Outlines six core proficiencies for leveraging AI effectively in UX design.
+- Emphasizes that frequent AI use does not automatically equate to skilled use.
+- Provides a framework for evaluating and improving practical AI competency.
+
+## Our Commentary
+
+Everyone is tossing AI prompts at their design tools right now, but having a framework to actually measure proficiency separates the signal from the noise.
+
+Original Link: https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Navigating the Complexities of Styling Audio and Video with CSS]]></title>
+        <id>https://digestweb.dev/articles/2026-12-11/styling-audio-and-video-with-css</id>
+        <link href="https://digestweb.dev/articles/2026-12-11/styling-audio-and-video-with-css"/>
+        <link rel="enclosure" href="https://css-tricks.com/wp-content/uploads/2026/11/styling_audio_and_video_with_CSS.png" type="image/png"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A practical walkthrough on how to approach styling native HTML5 audio and video elements using modern CSS.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Explores the notoriously tricky terrain of styling native media elements with CSS.
+- Examines workarounds for browser-default audio and video controls.
+- Shares layout and design strategies for custom player skins.
+
+## Our Commentary
+
+Trying to style native media elements has been a rite of passage for front-end devs for over a decade. Any guide that makes it less painful is worth a bookmark.
+
+Original Link: https://css-tricks.com/styling-audio-video-css/]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[CSS Wrapped 2026: A Look Back at Web Platform Wins]]></title>
         <id>https://digestweb.dev/articles/2026-12-09/css-wrapped-2026</id>
