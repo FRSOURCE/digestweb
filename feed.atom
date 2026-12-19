@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-18T13:41:19.983Z</updated>
+    <updated>2026-12-19T12:59:43.596Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -34,6 +34,149 @@ Prompt tuning for audio models is endlessly fascinating and deeply exhausting. E
 Original Link: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Building the Emotion Agency Website as a Single WebGL World]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/building-emotion-agency-website-single-world</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/building-emotion-agency-website-single-world"/>
+        <link rel="enclosure" href="https://picsum.photos/id/472/800/450" type="image//id/472/800/450"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A deep dive into transforming a multi-page studio website into an immersive, continuous WebGL single-world experience.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Explores turning a standard studio website into an interconnected WebGL environment.
+- Details techniques for seamless page transitions within a unified spatial world.
+- Balances high-end creative direction with interactive web performance challenges.
+
+## Our Commentary
+
+I have a love-hate relationship with these monolithic WebGL sites. They are absolute visual eye candy when they work, but they usually destroy mobile battery life and accessibility standards. Still, you have to respect the sheer craft poured into making a browser feel like an open-world video game.
+
+Original Link: https://tympanus.net/codrops/2026/12/18/emotion-agency/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bun 1.5 Ships with Native AOT Compilation and Built-in Tooling]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/bun-1-5-aot-compilation-native-tooling</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/bun-1-5-aot-compilation-native-tooling"/>
+        <link rel="enclosure" href="https://bun.com/og/blog/bun-v1.5.png" type="image/png"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Bun 1.5 arrives with ahead-of-time compilation to machine code, a built-in type checker, linter, formatter, and native Vitest test running.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Bun 1.5 introduces ahead-of-time (AOT) compilation of TypeScript and JavaScript straight to machine code.
+- Includes an integrated type checker to speed up development workflows without external overhead.
+- Ships with a built-in linter and formatter to standardize code style natively.
+- Adds native support for running Vitest test suites out of the box.
+
+## Our Commentary
+
+Bun continues its relentless march of bundling everything under the sun into a single binary. AOT compilation to machine code feels like a massive leap for a runtime that started out just trying to be a fast package manager and bundler. I love seeing the ecosystem move toward reducing the toolchain bloat, though part of me wonders how hard debugging compiled output will get when things inevitably break at 2am.
+
+Original Link: https://bun.com/blog/bun-v1.5]]></content>
+        <author>
+            <name>Jarred Sumner</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS Spatial Layout Module Level 1 Enters First Working Draft]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/css-spatial-layout-level-1-first-working-draft</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/css-spatial-layout-level-1-first-working-draft"/>
+        <link rel="enclosure" href="https://picsum.photos/id/702/800/450" type="image//id/702/800/450"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The W3C publishes the first working draft for CSS Spatial Layout, bringing a third dimension, front/back contexts, and true 3D transforms to the web.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Introduces front and back spatial contexts to the core CSS rendering model.
+- Expands absolute, relative, and anchor positioning directly onto the z-axis.
+- Enables true 3D rendering capabilities for standard CSS transforms.
+- Published as a First Public Working Draft by the CSS Working Group.
+
+## Our Commentary
+
+We are finally bringing true 3D depth into native layout calculations instead of just hacking 3D matrix transforms together and praying for the best. The web is inching closer to a spatial-first medium, and watching layout engines adapt to the z-axis beyond simple z-index layering is wild.
+
+Original Link: https://www.w3.org/blog/CSS/2026/12/18/css-spatial-fpwd/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adding Custom CodeQL Queries to GitHub Code Scanning]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/custom-codeql-queries-github-code-scanning</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/custom-codeql-queries-github-code-scanning"/>
+        <link rel="enclosure" href="https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png" type="image/png"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Learn how to configure advanced setup options and write custom CodeQL queries for GitHub Code Scanning.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Guide covers configuring advanced setup options for GitHub Code Scanning.
+- Explains how to integrate custom CodeQL queries into security workflows.
+
+## Our Commentary
+
+Security tooling guides are always handy, though this sits firmly in the DevOps bucket. If you are trying to lock down your repository against custom internal vulnerability patterns, this is worth a quick bookmark.
+
+Original Link: https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-import-from-url 0.1a1 Released]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/datasette-import-from-url-0-1a1-release</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/datasette-import-from-url-0-1a1-release"/>
+        <link rel="enclosure" href="https://picsum.photos/id/186/800/450" type="image//id/186/800/450"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A new Datasette plugin providing a UI to import remote CSV, TSV, and JSON files into local database tables.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Released version 0.1a1 of `datasette-import-from-url`.
+- Provides a user interface for pasting remote data URLs to populate tables.
+
+## Our Commentary
+
+A neat micro-utility release that simplifies loading remote datasets on the fly.
+
+Original Link: https://simonwillison.net/2026/Dec/18/datasette-import-from-url/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-open-data-search 0.1a0 Released]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/datasette-open-data-search-0-1a0-release</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/datasette-open-data-search-0-1a0-release"/>
+        <link rel="enclosure" href="https://picsum.photos/id/386/800/450" type="image//id/386/800/450"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An early release plugin for searching Socrata open data portals and piping URLs straight into Datasette.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Released version 0.1a0 of `datasette-open-data-search`.
+- Integrates public open data portal searches directly into data workflows.
+
+## Our Commentary
+
+Another great building block for quick data exploration workflows.
+
+Original Link: https://simonwillison.net/2026/Dec/18/datasette-open-data-search/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-unsafe-root-for-all 0.1a0 Released]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/datasette-unsafe-root-for-all-0-1a0-release</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/datasette-unsafe-root-for-all-0-1a0-release"/>
+        <link rel="enclosure" href="https://picsum.photos/id/185/800/450" type="image//id/185/800/450"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A tiny Datasette plugin that grants root session access to all incoming requests for local testing convenience.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Implements an actor hook that returns a root user for every request.
+- Designed strictly for local development and testing new plugins without auth friction.
+
+## Our Commentary
+
+A classic developer convenience hack. Never let this anywhere near production, but for locally spinning up and testing plugins without clicking login buttons, it saves precious seconds.
+
+Original Link: https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Designers as Deconstructors in the Age of AI]]></title>
         <id>https://digestweb.dev/articles/2026-12-18/designers-as-deconstructors-ai-tools</id>
         <link href="https://digestweb.dev/articles/2026-12-18/designers-as-deconstructors-ai-tools"/>
@@ -52,6 +195,28 @@ Original Link: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-pro
 I genuinely don't know how to feel about this inversion. We spent decades learning how to scaffold products from scratch, and now the skill is learning how to brutally slaughter a massive ocean of generated garbage.
 
 Original Link: https://simonwillison.net/2026/Dec/18/hang-xu/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ijson-pyodide Brings Streaming JSON Parsing to WebAssembly]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/ijson-pyodide-streaming-json-parsing-webassembly</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/ijson-pyodide-streaming-json-parsing-webassembly"/>
+        <link rel="enclosure" href="https://picsum.photos/id/171/800/450" type="image//id/171/800/450"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A new Pyodide wheel for the ijson Python library enables streaming JSON parsing inside WebAssembly and Datasette Lite.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Publishes a Pyodide-compatible wheel for the ijson streaming parser.
+- Bridges compatibility gaps for running Python data tools inside WebAssembly environments.
+- Useful for dependency management configurations targeting browser-based Python runtimes like Datasette Lite.
+
+## Our Commentary
+
+The sheer amount of glue code required to make traditional Python packages run happily inside WebAssembly browsers is staggering. Hats off to folks building these wheels so client-side Python data apps can actually function without throwing obscure import errors.
+
+Original Link: https://simonwillison.net/2026/Dec/18/ijson-pyodide/]]></content>
         <author>
             <name>Simon Willison</name>
         </author>
@@ -103,6 +268,43 @@ Original Link: https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/]]></c
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Measuring Human Oversight of Agent-Mediated AI Research]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/measuring-human-oversight-agent-mediated-ai-research</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/measuring-human-oversight-agent-mediated-ai-research"/>
+        <link rel="enclosure" href="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" type="image/png"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI investigates how Codex makes experimental design choices and evaluates how effectively researchers can maintain oversight.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Examines human oversight metrics in autonomous AI-driven research workflows.
+- Tracks specific decisions made by Codex when designing automated experiments.
+- Evaluates the ability of human researchers to audit and catch subtle errors in agent decisions.
+
+## Our Commentary
+
+There is something unsettling about autonomous agents quietly spinning up experiments while humans scramble to audit the logic. We are building systems that outpace our capacity to comfortably review every single line of automated output. It is fascinating and terrifying in equal measure.
+
+Original Link: https://openai.com/index/human-oversight-of-ai-research]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NNGroup's Top 10 UX Articles of 2026]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/nngroup-top-10-ux-articles-2026</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/nngroup-top-10-ux-articles-2026"/>
+        <link rel="enclosure" href="https://media.nngroup.com/media/articles/opengraph_images/articlesopengraph_imagesTop_10_Articles_2026.png" type="image/png"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A compilation of the most popular user experience research and articles published by NNGroup over the past year.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Recaps the most-read user experience design and research pieces of 2026.
+- Covers foundational usability heuristics and interface patterns.
+
+## Our Commentary
+
+A reliable year-end roundup for brushing up on fundamental human-computer interaction principles before diving into a new development cycle.
+
+Original Link: https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Playwright v1.66.1 Updates Browser Binaries]]></title>
         <id>https://digestweb.dev/articles/2026-12-18/playwright-v1-66-1-released</id>
         <link href="https://digestweb.dev/articles/2026-12-18/playwright-v1-66-1-released"/>
@@ -135,6 +337,66 @@ Covers top additions in the Safari 27.3 release cycle.,Highlights user controls 
 Forcing dark mode on websites that don't support it is an aggressive user-power move, and honestly, we are completely here for it.
 
 Original Link: https://blog.master.dev/safari-27-3/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Search Open Data Portals and Import Data into Datasette]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/search-open-data-portals-import-into-datasette</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/search-open-data-portals-import-into-datasette"/>
+        <link rel="enclosure" href="https://img.youtube.com/vi/oFLKMW2BvLA/maxresdefault.jpg" type="image/jpg"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Explore new Datasette plugins for pulling CSV, TSV, and JSON data directly from government portals into local tables.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Introduces the `datasette-import-from-url` plugin for instant file ingestion.
+- Showcases `datasette-open-data-search` for querying Socrata government data portals.
+- Demonstrates direct in-browser execution using Datasette Lite.
+
+## Our Commentary
+
+Simon Willison's Advent calendar format is an absolute goldmine of pragmatic developer tools. Being able to pull messy government data sets right into an in-browser SQLite instance with zero configuration makes data journalism feel like magic.
+
+Original Link: https://simonwillison.net/2026/Dec/18/search-open-data-portals/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Versioning SQLite Schemas in Cloudflare Durable Objects]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/versioning-sqlite-schemas-cloudflare-durable-objects</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/versioning-sqlite-schemas-cloudflare-durable-objects"/>
+        <link rel="enclosure" href="https://blog.master.dev/wp-json/social-image-generator/v1/image/12493" type="image//wp-json/social-image-generator/v1/image/12493"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Learn how to safely track schema versions and apply missing database migrations for hibernating Cloudflare Durable Objects.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Addresses the challenge of waking up hibernating Durable Objects that are behind on schema versions.
+- Uses strongly consistent key-value storage to track active database versions.
+- Executes missing migrations inside transactionally safe blocks upon wake-up.
+
+## Our Commentary
+
+Stateful serverless computing brings fascinating edge cases, especially when edge instances wake up from hibernation in an archaic state. Managing transactional migrations on the fly without locking up requests is a fun puzzle to solve.
+
+Original Link: https://blog.master.dev/versioning-sqlite-schemas-in-cloudflare-durable-objects/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WebKit Introduces ❮img controls❯ for Spatial Photos and Panoramas]]></title>
+        <id>https://digestweb.dev/articles/2026-12-18/webkit-img-controls-spatial-photos-panoramas</id>
+        <link href="https://digestweb.dev/articles/2026-12-18/webkit-img-controls-spatial-photos-panoramas"/>
+        <link rel="enclosure" href="https://webkit.org/wp-content/uploads/avp-panoramic-image-1024x576.png" type="image/png"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[WebKit adds native support for spatial photos and immersive panoramas on visionOS with new image controls.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Adds native browser capabilities for displaying spatial photos and panoramas.
+- Streamlines immersive media delivery on visionOS 27.
+- Relies on HTML-native attributes to handle complex media viewing controls.
+
+## Our Commentary
+
+Spatial media on the web has felt super fragmented, so standardizing controls directly on the humble img tag is a brilliant move. It keeps the web open and declarative instead of locking immersive experiences behind proprietary native apps.
+
+Original Link: https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[The Accessibility Debt of Vibe Coding]]></title>

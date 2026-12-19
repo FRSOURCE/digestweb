@@ -20,12 +20,99 @@
             "date_modified": "2026-12-18T00:00:00.000Z"
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-18/building-emotion-agency-website-single-world",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores turning a standard studio website into an interconnected WebGL environment.\n- Details techniques for seamless page transitions within a unified spatial world.\n- Balances high-end creative direction with interactive web performance challenges.\n\n## Our Commentary\n\nI have a love-hate relationship with these monolithic WebGL sites. They are absolute visual eye candy when they work, but they usually destroy mobile battery life and accessibility standards. Still, you have to respect the sheer craft poured into making a browser feel like an open-world video game.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/18/emotion-agency/",
+            "url": "https://digestweb.dev/articles/2026-12-18/building-emotion-agency-website-single-world",
+            "title": "Building the Emotion Agency Website as a Single WebGL World",
+            "summary": "A deep dive into transforming a multi-page studio website into an immersive, continuous WebGL single-world experience.",
+            "image": "https://picsum.photos/id/472/800/450",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/bun-1-5-aot-compilation-native-tooling",
+            "content_html": "## Summary & Key Takeaways\n\n- Bun 1.5 introduces ahead-of-time (AOT) compilation of TypeScript and JavaScript straight to machine code.\n- Includes an integrated type checker to speed up development workflows without external overhead.\n- Ships with a built-in linter and formatter to standardize code style natively.\n- Adds native support for running Vitest test suites out of the box.\n\n## Our Commentary\n\nBun continues its relentless march of bundling everything under the sun into a single binary. AOT compilation to machine code feels like a massive leap for a runtime that started out just trying to be a fast package manager and bundler. I love seeing the ecosystem move toward reducing the toolchain bloat, though part of me wonders how hard debugging compiled output will get when things inevitably break at 2am.\n\nOriginal Link: https://bun.com/blog/bun-v1.5",
+            "url": "https://digestweb.dev/articles/2026-12-18/bun-1-5-aot-compilation-native-tooling",
+            "title": "Bun 1.5 Ships with Native AOT Compilation and Built-in Tooling",
+            "summary": "Bun 1.5 arrives with ahead-of-time compilation to machine code, a built-in type checker, linter, formatter, and native Vitest test running.",
+            "image": "https://bun.com/og/blog/bun-v1.5.png",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "author": {
+                "name": "Jarred Sumner"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/css-spatial-layout-level-1-first-working-draft",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces front and back spatial contexts to the core CSS rendering model.\n- Expands absolute, relative, and anchor positioning directly onto the z-axis.\n- Enables true 3D rendering capabilities for standard CSS transforms.\n- Published as a First Public Working Draft by the CSS Working Group.\n\n## Our Commentary\n\nWe are finally bringing true 3D depth into native layout calculations instead of just hacking 3D matrix transforms together and praying for the best. The web is inching closer to a spatial-first medium, and watching layout engines adapt to the z-axis beyond simple z-index layering is wild.\n\nOriginal Link: https://www.w3.org/blog/CSS/2026/12/18/css-spatial-fpwd/",
+            "url": "https://digestweb.dev/articles/2026-12-18/css-spatial-layout-level-1-first-working-draft",
+            "title": "CSS Spatial Layout Module Level 1 Enters First Working Draft",
+            "summary": "The W3C publishes the first working draft for CSS Spatial Layout, bringing a third dimension, front/back contexts, and true 3D transforms to the web.",
+            "image": "https://picsum.photos/id/702/800/450",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/custom-codeql-queries-github-code-scanning",
+            "content_html": "## Summary & Key Takeaways\n\n- Guide covers configuring advanced setup options for GitHub Code Scanning.\n- Explains how to integrate custom CodeQL queries into security workflows.\n\n## Our Commentary\n\nSecurity tooling guides are always handy, though this sits firmly in the DevOps bucket. If you are trying to lock down your repository against custom internal vulnerability patterns, this is worth a quick bookmark.\n\nOriginal Link: https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+            "url": "https://digestweb.dev/articles/2026-12-18/custom-codeql-queries-github-code-scanning",
+            "title": "Adding Custom CodeQL Queries to GitHub Code Scanning",
+            "summary": "Learn how to configure advanced setup options and write custom CodeQL queries for GitHub Code Scanning.",
+            "image": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/datasette-import-from-url-0-1a1-release",
+            "content_html": "## Summary & Key Takeaways\n\n- Released version 0.1a1 of `datasette-import-from-url`.\n- Provides a user interface for pasting remote data URLs to populate tables.\n\n## Our Commentary\n\nA neat micro-utility release that simplifies loading remote datasets on the fly.\n\nOriginal Link: https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+            "url": "https://digestweb.dev/articles/2026-12-18/datasette-import-from-url-0-1a1-release",
+            "title": "datasette-import-from-url 0.1a1 Released",
+            "summary": "A new Datasette plugin providing a UI to import remote CSV, TSV, and JSON files into local database tables.",
+            "image": "https://picsum.photos/id/186/800/450",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/datasette-open-data-search-0-1a0-release",
+            "content_html": "## Summary & Key Takeaways\n\n- Released version 0.1a0 of `datasette-open-data-search`.\n- Integrates public open data portal searches directly into data workflows.\n\n## Our Commentary\n\nAnother great building block for quick data exploration workflows.\n\nOriginal Link: https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+            "url": "https://digestweb.dev/articles/2026-12-18/datasette-open-data-search-0-1a0-release",
+            "title": "datasette-open-data-search 0.1a0 Released",
+            "summary": "An early release plugin for searching Socrata open data portals and piping URLs straight into Datasette.",
+            "image": "https://picsum.photos/id/386/800/450",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/datasette-unsafe-root-for-all-0-1a0-release",
+            "content_html": "## Summary & Key Takeaways\n\n- Implements an actor hook that returns a root user for every request.\n- Designed strictly for local development and testing new plugins without auth friction.\n\n## Our Commentary\n\nA classic developer convenience hack. Never let this anywhere near production, but for locally spinning up and testing plugins without clicking login buttons, it saves precious seconds.\n\nOriginal Link: https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+            "url": "https://digestweb.dev/articles/2026-12-18/datasette-unsafe-root-for-all-0-1a0-release",
+            "title": "datasette-unsafe-root-for-all 0.1a0 Released",
+            "summary": "A tiny Datasette plugin that grants root session access to all incoming requests for local testing convenience.",
+            "image": "https://picsum.photos/id/185/800/450",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-18/designers-as-deconstructors-ai-tools",
             "content_html": "## Summary & Key Takeaways\n\n- Traditional product design starts small and scales up.\n- AI design tools generate sprawling, complex outputs immediately.\n- Designers now spend their time pruning and removing features.\n- The core role flips from builder to deconstructor.\n\n## Our Commentary\n\nI genuinely don't know how to feel about this inversion. We spent decades learning how to scaffold products from scratch, and now the skill is learning how to brutally slaughter a massive ocean of generated garbage.\n\nOriginal Link: https://simonwillison.net/2026/Dec/18/hang-xu/",
             "url": "https://digestweb.dev/articles/2026-12-18/designers-as-deconstructors-ai-tools",
             "title": "Designers as Deconstructors in the Age of AI",
             "summary": "Hang Xu on how AI design tools force creators to start broad and complex, shifting the designer's role to pruning.",
             "image": "https://picsum.photos/id/864/800/450",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/ijson-pyodide-streaming-json-parsing-webassembly",
+            "content_html": "## Summary & Key Takeaways\n\n- Publishes a Pyodide-compatible wheel for the ijson streaming parser.\n- Bridges compatibility gaps for running Python data tools inside WebAssembly environments.\n- Useful for dependency management configurations targeting browser-based Python runtimes like Datasette Lite.\n\n## Our Commentary\n\nThe sheer amount of glue code required to make traditional Python packages run happily inside WebAssembly browsers is staggering. Hats off to folks building these wheels so client-side Python data apps can actually function without throwing obscure import errors.\n\nOriginal Link: https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+            "url": "https://digestweb.dev/articles/2026-12-18/ijson-pyodide-streaming-json-parsing-webassembly",
+            "title": "ijson-pyodide Brings Streaming JSON Parsing to WebAssembly",
+            "summary": "A new Pyodide wheel for the ijson Python library enables streaming JSON parsing inside WebAssembly and Datasette Lite.",
+            "image": "https://picsum.photos/id/171/800/450",
             "date_modified": "2026-12-18T00:00:00.000Z",
             "author": {
                 "name": "Simon Willison"
@@ -56,6 +143,24 @@
             }
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-18/measuring-human-oversight-agent-mediated-ai-research",
+            "content_html": "## Summary & Key Takeaways\n\n- Examines human oversight metrics in autonomous AI-driven research workflows.\n- Tracks specific decisions made by Codex when designing automated experiments.\n- Evaluates the ability of human researchers to audit and catch subtle errors in agent decisions.\n\n## Our Commentary\n\nThere is something unsettling about autonomous agents quietly spinning up experiments while humans scramble to audit the logic. We are building systems that outpace our capacity to comfortably review every single line of automated output. It is fascinating and terrifying in equal measure.\n\nOriginal Link: https://openai.com/index/human-oversight-of-ai-research",
+            "url": "https://digestweb.dev/articles/2026-12-18/measuring-human-oversight-agent-mediated-ai-research",
+            "title": "Measuring Human Oversight of Agent-Mediated AI Research",
+            "summary": "OpenAI investigates how Codex makes experimental design choices and evaluates how effectively researchers can maintain oversight.",
+            "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/nngroup-top-10-ux-articles-2026",
+            "content_html": "## Summary & Key Takeaways\n\n- Recaps the most-read user experience design and research pieces of 2026.\n- Covers foundational usability heuristics and interface patterns.\n\n## Our Commentary\n\nA reliable year-end roundup for brushing up on fundamental human-computer interaction principles before diving into a new development cycle.\n\nOriginal Link: https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+            "url": "https://digestweb.dev/articles/2026-12-18/nngroup-top-10-ux-articles-2026",
+            "title": "NNGroup's Top 10 UX Articles of 2026",
+            "summary": "A compilation of the most popular user experience research and articles published by NNGroup over the past year.",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/articlesopengraph_imagesTop_10_Articles_2026.png",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-18/playwright-v1-66-1-released",
             "content_html": "## Summary & Key Takeaways\n\nUpdates Chromium, Firefox, and WebKit to newer upstream builds.,Fixes WebKit locale matching issues on macOS.,Removes legacy Firefox utility escape hatches.\n\n## Our Commentary\n\nKeeping end-to-end testing environments fresh before everyone logs off for the holidays.\n\nOriginal Link: https://github.com/microsoft/playwright/releases/tag/v1.66.1",
             "url": "https://digestweb.dev/articles/2026-12-18/playwright-v1-66-1-released",
@@ -71,6 +176,36 @@
             "title": "Safari 27.3 Ships Forced Dark Mode and Engine Upgrades",
             "summary": "Frontend Masters highlights standout features in Safari 27.3, including user-controlled forced dark mode for unstyled websites.",
             "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12527",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/search-open-data-portals-import-into-datasette",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces the `datasette-import-from-url` plugin for instant file ingestion.\n- Showcases `datasette-open-data-search` for querying Socrata government data portals.\n- Demonstrates direct in-browser execution using Datasette Lite.\n\n## Our Commentary\n\nSimon Willison's Advent calendar format is an absolute goldmine of pragmatic developer tools. Being able to pull messy government data sets right into an in-browser SQLite instance with zero configuration makes data journalism feel like magic.\n\nOriginal Link: https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+            "url": "https://digestweb.dev/articles/2026-12-18/search-open-data-portals-import-into-datasette",
+            "title": "Search Open Data Portals and Import Data into Datasette",
+            "summary": "Explore new Datasette plugins for pulling CSV, TSV, and JSON data directly from government portals into local tables.",
+            "image": "https://img.youtube.com/vi/oFLKMW2BvLA/maxresdefault.jpg",
+            "date_modified": "2026-12-18T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/versioning-sqlite-schemas-cloudflare-durable-objects",
+            "content_html": "## Summary & Key Takeaways\n\n- Addresses the challenge of waking up hibernating Durable Objects that are behind on schema versions.\n- Uses strongly consistent key-value storage to track active database versions.\n- Executes missing migrations inside transactionally safe blocks upon wake-up.\n\n## Our Commentary\n\nStateful serverless computing brings fascinating edge cases, especially when edge instances wake up from hibernation in an archaic state. Managing transactional migrations on the fly without locking up requests is a fun puzzle to solve.\n\nOriginal Link: https://blog.master.dev/versioning-sqlite-schemas-in-cloudflare-durable-objects/",
+            "url": "https://digestweb.dev/articles/2026-12-18/versioning-sqlite-schemas-cloudflare-durable-objects",
+            "title": "Versioning SQLite Schemas in Cloudflare Durable Objects",
+            "summary": "Learn how to safely track schema versions and apply missing database migrations for hibernating Cloudflare Durable Objects.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12493",
+            "date_modified": "2026-12-18T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-18/webkit-img-controls-spatial-photos-panoramas",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds native browser capabilities for displaying spatial photos and panoramas.\n- Streamlines immersive media delivery on visionOS 27.\n- Relies on HTML-native attributes to handle complex media viewing controls.\n\n## Our Commentary\n\nSpatial media on the web has felt super fragmented, so standardizing controls directly on the humble img tag is a brilliant move. It keeps the web open and declarative instead of locking immersive experiences behind proprietary native apps.\n\nOriginal Link: https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/",
+            "url": "https://digestweb.dev/articles/2026-12-18/webkit-img-controls-spatial-photos-panoramas",
+            "title": "WebKit Introduces ❮img controls❯ for Spatial Photos and Panoramas",
+            "summary": "WebKit adds native support for spatial photos and immersive panoramas on visionOS with new image controls.",
+            "image": "https://webkit.org/wp-content/uploads/avp-panoramic-image-1024x576.png",
             "date_modified": "2026-12-18T00:00:00.000Z"
         },
         {
