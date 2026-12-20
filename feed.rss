@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Sat, 19 Dec 2026 12:59:43 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 05:57:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,88 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Anthropic’s Guardrails and AI Risk]]></title>
+            <link>https://digestweb.dev/articles/2026-12-19/anthropics-guardrails-and-ai-risk</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-19/anthropics-guardrails-and-ai-risk</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Nathan Lambert argues that Anthropic's restrictions against open science might actually heighten AI risk rather than mitigate it.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Argues that centralizing safety guardrails inside a single lab fails to protect the broader ecosystem.
+- Suggests withholding open science under the guise of safety creates false security.
+- Emphasizes that safety is an industry-wide problem requiring collective openness.
+
+## Our Commentary
+
+There's a quiet arrogance in labs deciding they are the sole custodians of safe knowledge. I find myself agreeing with Nathan here. Locking everything down in the name of safety often just concentrates power while blinding the rest of the research community.
+
+Original Link: https://www.interconnects.ai/p/anthropics-guardrails-against-open]]></content:encoded>
+            <author>Nathan Lambert</author>
+            <enclosure url="https://substackcdn.com/image/fetch/$s_!v59Q!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[The Code-Versus-Text AI Divide]]></title>
+            <link>https://digestweb.dev/articles/2026-12-19/code-versus-text-ai-divide</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-19/code-versus-text-ai-divide</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Maciej Cegłowski highlights the stark perceptual gap between people who use AI for coding and those who only see its text outputs.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Notes a sharp divide between people using AI for coding versus those interacting purely with text.
+- Programmers tend to view AI as profoundly transformative due to hands-on utility.
+- Humanities and social sciences participants often dismiss it as overhyped plagiarism engines.
+- Points out the communication friction in bridging this gap without sounding evangelistic.
+
+## Our Commentary
+
+I felt this quote in my bones. Trying to explain the utility of an agent to someone who has only watched ChatGPT hallucinate an essay is exhausting. You end up sounding like a tech zealot, even though you're just reacting to a massive shift in your daily workflow.
+
+Original Link: https://simonwillison.net/2026/Dec/19/maciej-ceglowski/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/94/800/450" length="0" type="image//id/94/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[December 2026 LLM Research Roundup]]></title>
+            <link>https://digestweb.dev/articles/2026-12-19/december-2026-llm-research-roundup</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-19/december-2026-llm-research-roundup</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Sebastian Raschka's latest roundup covers looped transformers, Qwen4 hardware tests, and the widening open-weight gap.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores recent developments in looped transformer architectures.
+- Tests Qwen4 performance on specific hardware setups.
+- Analyzes the ongoing dynamics of the open-weight AI model gap.
+
+## Our Commentary
+
+Sebastian's roundups are always worth bookmarking when you want to catch up on architectural papers without drowning in arXiv preprints. Looped transformers continue to be a fascinating direction for squeezing more reasoning out of fixed parameter counts.
+
+Original Link: https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4]]></content:encoded>
+            <author>Sebastian Raschka</author>
+            <enclosure url="https://substackcdn.com/image/fetch/$s_!lb_1!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Rollup v5.1.0 Released]]></title>
+            <link>https://digestweb.dev/articles/2026-12-19/rollup-v5-1-0</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-19/rollup-v5-1-0</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Rollup v5.1.0 is out, bringing CLI options for watched files and various bug fixes.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Adds a new `--watch.logFileEvents` CLI option to show watched file changes.
+- Fixes default export naming for anonymous classes.
+- Adds support for directory names starting with two dots.
+- Resolves invalid concatenated code issues during tree-shaking with nonstandard line separators.
+- Ensures independent validation when passing multiple watch configurations.
+
+## Our Commentary
+
+Just a standard minor release for Rollup. It's nice to see watch mode getting slightly better visibility into file changes, but there's nothing earth-shattering here. The ecosystem chugs along.
+
+Original Link: https://github.com/rollup/rollup/releases/tag/v5.1.0]]></content:encoded>
+            <enclosure url="https://opengraph.githubassets.com/8ccf9aa036e4ee58948003a21cce562a19a528399585beb403ac26394c96fa49/rollup/rollup/releases/tag/v5.1.0" length="0" type="image/0"/>
+        </item>
         <item>
             <title><![CDATA[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe]]></title>
             <link>https://digestweb.dev/articles/2026-12-18/arabic-asr-nvidia-nemotron-35</link>
