@@ -47,6 +47,18 @@
             }
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-19/how-datasette-io-is-built-on-top-of-datasette",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the infrastructure behind datasette.io and its recent advent calendar.\n- Details the baked data architectural pattern used for static site generation.\n- Shows how video transcripts are generated using MacWhisper.\n- Highlights the use of Claude Code to assist in building features.\n\n## Our Commentary\n\nI love a good dogfooding story, and watching Simon build his own ecosystem out in public never gets old. There's something deeply satisfying about baking data straight into static SQLite files instead of spinning up heavy database servers for simple content sites.\n\nOriginal Link: https://simonwillison.net/2026/Dec/19/datasette-io/",
+            "url": "https://digestweb.dev/articles/2026-12-19/how-datasette-io-is-built-on-top-of-datasette",
+            "title": "How datasette.io is built on top of Datasette",
+            "summary": "A peek into the architecture powering datasette.io, the advent calendar, and video transcript generation.",
+            "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
+            "date_modified": "2026-12-19T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-19/rollup-v5-1-0",
             "content_html": "## Summary & Key Takeaways\n\n- Adds a new `--watch.logFileEvents` CLI option to show watched file changes.\n- Fixes default export naming for anonymous classes.\n- Adds support for directory names starting with two dots.\n- Resolves invalid concatenated code issues during tree-shaking with nonstandard line separators.\n- Ensures independent validation when passing multiple watch configurations.\n\n## Our Commentary\n\nJust a standard minor release for Rollup. It's nice to see watch mode getting slightly better visibility into file changes, but there's nothing earth-shattering here. The ecosystem chugs along.\n\nOriginal Link: https://github.com/rollup/rollup/releases/tag/v5.1.0",
             "url": "https://digestweb.dev/articles/2026-12-19/rollup-v5-1-0",

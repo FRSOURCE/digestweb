@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-20T05:57:05.225Z</updated>
+    <updated>2026-12-20T13:04:49.597Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -79,6 +79,29 @@ Sebastian's roundups are always worth bookmarking when you want to catch up on a
 Original Link: https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4]]></content>
         <author>
             <name>Sebastian Raschka</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How datasette.io is built on top of Datasette]]></title>
+        <id>https://digestweb.dev/articles/2026-12-19/how-datasette-io-is-built-on-top-of-datasette</id>
+        <link href="https://digestweb.dev/articles/2026-12-19/how-datasette-io-is-built-on-top-of-datasette"/>
+        <link rel="enclosure" href="https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg" type="image/jpg"/>
+        <updated>2026-12-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A peek into the architecture powering datasette.io, the advent calendar, and video transcript generation.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Explores the infrastructure behind datasette.io and its recent advent calendar.
+- Details the baked data architectural pattern used for static site generation.
+- Shows how video transcripts are generated using MacWhisper.
+- Highlights the use of Claude Code to assist in building features.
+
+## Our Commentary
+
+I love a good dogfooding story, and watching Simon build his own ecosystem out in public never gets old. There's something deeply satisfying about baking data straight into static SQLite files instead of spinning up heavy database servers for simple content sites.
+
+Original Link: https://simonwillison.net/2026/Dec/19/datasette-io/]]></content>
+        <author>
+            <name>Simon Willison</name>
         </author>
     </entry>
     <entry>
