@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-21T07:07:59.811Z</updated>
+    <updated>2026-12-21T16:41:17.520Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,67 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Giving AI Agents a $200k Post-Training Budget]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/ai-agents-post-training-budget</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/ai-agents-post-training-budget"/>
+        <link rel="enclosure" href="https://cdn.prod.website-files.com/68dcd2ceb173c46fa029931c/6b287b617575d97dfc690138_imagination.jpeg" type="image/jpeg"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Surge AI tested five autonomous agents with a massive budget to see if they could successfully post-train a smaller language model.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Tested five AI agents with over $100k in actual compute spend.
+- Investigated whether autonomous systems can handle complex post-training workflows.
+- Explored self-improvement loops where an agent optimizes its own model.
+- Provided empirical data on autonomous AI capabilities beyond standard coding benchmarks.
+
+## Our Commentary
+
+There's something deeply unnerving about throwing six figures at autonomous loops to see if a model can soup itself up. I genuinely don't know how to feel about watching agents burn cash at midnight trying to recursive-improve. We are inching closer to machines doing our R&D while we just watch the AWS bills.
+
+Original Link: https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[create-vite v9.4.2 Released]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/create-vite-v9-4-2</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/create-vite-v9-4-2"/>
+        <link rel="enclosure" href="https://opengraph.githubassets.com/cf8b4c8a029ad8f695f8d5212ef61a6ca50459b7258a991cd080ea67a4aa0e02/vitejs/vite/releases/tag/create-vite%409.4.2" type="image/2"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[create-vite v9.4.2 is out with TypeScript 7.1 updates and underlying dependency maintenance.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Updates internal scaffolding templates to TypeScript 7.1.
+- Pulls in updated rolldown-related dependencies.
+- Includes routine non-major dependency bumps.
+
+## Our Commentary
+
+A tiny bump keeping the scaffolding fresh. Nothing to drop everything for, but good to know TS 7.1 is rolling into defaults.
+
+Original Link: https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vite v8.4.5 Released]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/vite-v8-4-5</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/vite-v8-4-5"/>
+        <link rel="enclosure" href="https://opengraph.githubassets.com/fc5a50318da9f59dd42159d80a9cd48364a852af7bae77317d0ae710de190ae6/vitejs/vite/releases/tag/v8.4.5" type="image/5"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Vite v8.4.5 arrives with lightningcss ES2026 build target support, rolldown dependency updates, and various bug fixes.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Adds ES2026 build target support for lightningcss.
+- Fixes file watching error handling during builds.
+- Updates rolldown-related dependencies and non-major packages.
+- Improves Windows file scanning behavior for entries.
+- Resolves browser field false exclusions.
+- Optimizes build chunk lookups to avoid quadratic overhead.
+
+## Our Commentary
+
+Just another routine drop from the Vite team keeping the wheels spinning. Honestly, watching rolldown creep deeper into the ecosystem is the real story here, even if it's hiding in the changelog churn.
+
+Original Link: https://github.com/vitejs/vite/releases/tag/v8.4.5]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Embed Datasette Anywhere with the New datasette-lite Web Component]]></title>
         <id>https://digestweb.dev/articles/2026-12-20/datasette-lite-web-component</id>

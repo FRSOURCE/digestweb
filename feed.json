@@ -11,6 +11,33 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-21/ai-agents-post-training-budget",
+            "content_html": "## Summary & Key Takeaways\n\n- Tested five AI agents with over $100k in actual compute spend.\n- Investigated whether autonomous systems can handle complex post-training workflows.\n- Explored self-improvement loops where an agent optimizes its own model.\n- Provided empirical data on autonomous AI capabilities beyond standard coding benchmarks.\n\n## Our Commentary\n\nThere's something deeply unnerving about throwing six figures at autonomous loops to see if a model can soup itself up. I genuinely don't know how to feel about watching agents burn cash at midnight trying to recursive-improve. We are inching closer to machines doing our R&D while we just watch the AWS bills.\n\nOriginal Link: https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training",
+            "url": "https://digestweb.dev/articles/2026-12-21/ai-agents-post-training-budget",
+            "title": "Giving AI Agents a $200k Post-Training Budget",
+            "summary": "Surge AI tested five autonomous agents with a massive budget to see if they could successfully post-train a smaller language model.",
+            "image": "https://cdn.prod.website-files.com/68dcd2ceb173c46fa029931c/6b287b617575d97dfc690138_imagination.jpeg",
+            "date_modified": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-21/create-vite-v9-4-2",
+            "content_html": "## Summary & Key Takeaways\n\n- Updates internal scaffolding templates to TypeScript 7.1.\n- Pulls in updated rolldown-related dependencies.\n- Includes routine non-major dependency bumps.\n\n## Our Commentary\n\nA tiny bump keeping the scaffolding fresh. Nothing to drop everything for, but good to know TS 7.1 is rolling into defaults.\n\nOriginal Link: https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
+            "url": "https://digestweb.dev/articles/2026-12-21/create-vite-v9-4-2",
+            "title": "create-vite v9.4.2 Released",
+            "summary": "create-vite v9.4.2 is out with TypeScript 7.1 updates and underlying dependency maintenance.",
+            "image": "https://opengraph.githubassets.com/cf8b4c8a029ad8f695f8d5212ef61a6ca50459b7258a991cd080ea67a4aa0e02/vitejs/vite/releases/tag/create-vite%409.4.2",
+            "date_modified": "2026-12-21T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-21/vite-v8-4-5",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds ES2026 build target support for lightningcss.\n- Fixes file watching error handling during builds.\n- Updates rolldown-related dependencies and non-major packages.\n- Improves Windows file scanning behavior for entries.\n- Resolves browser field false exclusions.\n- Optimizes build chunk lookups to avoid quadratic overhead.\n\n## Our Commentary\n\nJust another routine drop from the Vite team keeping the wheels spinning. Honestly, watching rolldown creep deeper into the ecosystem is the real story here, even if it's hiding in the changelog churn.\n\nOriginal Link: https://github.com/vitejs/vite/releases/tag/v8.4.5",
+            "url": "https://digestweb.dev/articles/2026-12-21/vite-v8-4-5",
+            "title": "Vite v8.4.5 Released",
+            "summary": "Vite v8.4.5 arrives with lightningcss ES2026 build target support, rolldown dependency updates, and various bug fixes.",
+            "image": "https://opengraph.githubassets.com/fc5a50318da9f59dd42159d80a9cd48364a852af7bae77317d0ae710de190ae6/vitejs/vite/releases/tag/v8.4.5",
+            "date_modified": "2026-12-21T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-20/datasette-lite-web-component",
             "content_html": "## Summary & Key Takeaways\n\n- Turns Datasette Lite into a reusable Web Component via an npm package or CDN.\n- Runs entirely inside the browser using Pyodide and WebAssembly.\n- Includes a configuration UI tool to generate drop-in HTML snippets.\n- Simplifies self-hosting SQLite databases without complex setup.\n\n## Our Commentary\n\nI love seeing Python-heavy tools like Datasette find clean bridges into the browser through WebAssembly. Packing an entire SQL database and UI into a single custom element feels like pure magic. There is something delightfully rebellious about running server-grade data tools completely client-side.\n\nOriginal Link: https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
             "url": "https://digestweb.dev/articles/2026-12-20/datasette-lite-web-component",
