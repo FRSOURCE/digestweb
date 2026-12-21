@@ -184,7 +184,7 @@ importers:
         version: 4.14.1(playwright-core@1.64.1)
       '@frsource/eslint-config':
         specifier: ^1.73.0
-        version: 1.86.7(eslint@10.13.0(jiti@2.7.0))(typescript@5.9.3)
+        version: 1.86.8(eslint@10.13.0(jiti@2.7.0))(typescript@5.9.3)
       '@frsource/prettier-config':
         specifier: ^1.41.0
         version: 1.48.4(prettier@3.9.10)
@@ -977,8 +977,8 @@ packages:
   '@frsource/autoresize-textarea@2.0.244':
     resolution: {integrity: sha512-zn0LmtWbEz4Bu2Oz97/PNJIlbl0KkRbzRT3i3ZgmZyAjbfm0i0lwKwcV3NxtG/7Gsf1l4frKWv+vD8My4m8Y1Q==}
 
-  '@frsource/eslint-config@1.86.7':
-    resolution: {integrity: sha512-cRyPepRkCtDuL0BcLqmbpOimWkacMDaoDX8mg5ZSDmU4btpiYxB5gDDlmRaTbsZIZ6OTq1eHARRXPLLLhGyDFw==}
+  '@frsource/eslint-config@1.86.8':
+    resolution: {integrity: sha512-5T1WyfKIrfN1k7SzY2KxxTCz70quXIysE6h1qpi2/9jooheRRo60YSs9E8E82amvsvfRwCuFqRbAP0LVQFVW+A==}
     peerDependencies:
       eslint: '>= 10'
       typescript: '>= 5.0.0'
@@ -2206,8 +2206,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-prettier@10.1.8:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  eslint-config-prettier@10.1.9:
+    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -4332,13 +4332,13 @@ snapshots:
 
   '@frsource/autoresize-textarea@2.0.244': {}
 
-  '@frsource/eslint-config@1.86.7(eslint@10.13.0(jiti@2.7.0))(typescript@5.9.3)':
+  '@frsource/eslint-config@1.86.8(eslint@10.13.0(jiti@2.7.0))(typescript@5.9.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.13.0(jiti@2.7.0))
       '@typescript-eslint/eslint-plugin': 8.73.0(@typescript-eslint/parser@8.73.0(eslint@10.13.0(jiti@2.7.0))(typescript@5.9.3))(eslint@10.13.0(jiti@2.7.0))(typescript@5.9.3)
       '@typescript-eslint/parser': 8.73.0(eslint@10.13.0(jiti@2.7.0))(typescript@5.9.3)
       eslint: 10.13.0(jiti@2.7.0)
-      eslint-config-prettier: 10.1.8(eslint@10.13.0(jiti@2.7.0))
+      eslint-config-prettier: 10.1.9(eslint@10.13.0(jiti@2.7.0))
       globals: 17.13.0
       typescript: 5.9.3
       typescript-eslint: 8.73.0(eslint@10.13.0(jiti@2.7.0))(typescript@5.9.3)
@@ -5494,7 +5494,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-prettier@10.1.8(eslint@10.13.0(jiti@2.7.0)):
+  eslint-config-prettier@10.1.9(eslint@10.13.0(jiti@2.7.0)):
     dependencies:
       eslint: 10.13.0(jiti@2.7.0)
 
