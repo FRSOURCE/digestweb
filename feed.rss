@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Sun, 20 Dec 2026 13:04:49 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 06:55:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,27 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Embed Datasette Anywhere with the New datasette-lite Web Component]]></title>
+            <link>https://digestweb.dev/articles/2026-12-20/datasette-lite-web-component</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-20/datasette-lite-web-component</guid>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison released a new npm package that turns Datasette Lite into a reusable Web Component powered by Pyodide and WebAssembly.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Turns Datasette Lite into a reusable Web Component via an npm package or CDN.
+- Runs entirely inside the browser using Pyodide and WebAssembly.
+- Includes a configuration UI tool to generate drop-in HTML snippets.
+- Simplifies self-hosting SQLite databases without complex setup.
+
+## Our Commentary
+
+I love seeing Python-heavy tools like Datasette find clean bridges into the browser through WebAssembly. Packing an entire SQL database and UI into a single custom element feels like pure magic. There is something delightfully rebellious about running server-grade data tools completely client-side.
+
+Original Link: https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Anthropic’s Guardrails and AI Risk]]></title>
             <link>https://digestweb.dev/articles/2026-12-19/anthropics-guardrails-and-ai-risk</link>

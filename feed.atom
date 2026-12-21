@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-20T13:04:49.597Z</updated>
+    <updated>2026-12-21T06:55:24.304Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,29 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Embed Datasette Anywhere with the New datasette-lite Web Component]]></title>
+        <id>https://digestweb.dev/articles/2026-12-20/datasette-lite-web-component</id>
+        <link href="https://digestweb.dev/articles/2026-12-20/datasette-lite-web-component"/>
+        <link rel="enclosure" href="https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg" type="image/jpg"/>
+        <updated>2026-12-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Simon Willison released a new npm package that turns Datasette Lite into a reusable Web Component powered by Pyodide and WebAssembly.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Turns Datasette Lite into a reusable Web Component via an npm package or CDN.
+- Runs entirely inside the browser using Pyodide and WebAssembly.
+- Includes a configuration UI tool to generate drop-in HTML snippets.
+- Simplifies self-hosting SQLite databases without complex setup.
+
+## Our Commentary
+
+I love seeing Python-heavy tools like Datasette find clean bridges into the browser through WebAssembly. Packing an entire SQL database and UI into a single custom element feels like pure magic. There is something delightfully rebellious about running server-grade data tools completely client-side.
+
+Original Link: https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Anthropic’s Guardrails and AI Risk]]></title>
         <id>https://digestweb.dev/articles/2026-12-19/anthropics-guardrails-and-ai-risk</id>
