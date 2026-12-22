@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-21T16:41:17.520Z</updated>
+    <updated>2026-12-22T07:20:56.524Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,24 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/agentic-control-microduck-isaac-sim-jetson</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/agentic-control-microduck-isaac-sim-jetson"/>
+        <link rel="enclosure" href="https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png" type="image/png"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A technical walkthrough on connecting natural language prompts to robotic actions in Nvidia environments.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Demonstrates prompt-based agent control over simulated robotics hardware.
+- Integrates Nvidia Isaac Sim with Jetson Orin Nano pipelines.
+
+## Our Commentary
+
+Simulated robot ducks controlled by language models sounds like a cyberpunk Saturday morning cartoon, but here we are.
+
+Original Link: https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Giving AI Agents a $200k Post-Training Budget]]></title>
         <id>https://digestweb.dev/articles/2026-12-21/ai-agents-post-training-budget</id>
@@ -35,6 +53,86 @@ There's something deeply unnerving about throwing six figures at autonomous loop
 Original Link: https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Building Games from Scratch with GPT-Ada]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/building-games-from-scratch-with-gpt-ada</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/building-games-from-scratch-with-gpt-ada"/>
+        <link rel="enclosure" href="https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" type="image/png"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI builds CRITTERZ and Bite Size Town in two weeks using GPT-Ada.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Utilizes GPT-Ada to construct complete mini-games in short timeframes.
+- Adapts existing projects like CRITTERZ alongside original prototypes.
+
+## Our Commentary
+
+Prototyping games in a couple of weeks is impressive speed, even if the real test is seeing how these codebases scale past the initial spark.
+
+Original Link: https://openai.com/index/next-generation-game-development]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic Drops Claude 5.6 Sonnet and Opus Amid Policy Backlash]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/claude-5-6-released-policy-controversy</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/claude-5-6-released-policy-controversy"/>
+        <link rel="enclosure" href="https://static.simonwillison.net/static/2026/alex-pelican.jpeg" type="image/jpeg"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Anthropic releases Claude 5.6 models with major capability jumps, alongside restrictive pretraining safeguards that spark community friction.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Anthropic releases Claude Sonnet 5.6 and Claude Opus 5.6 with increased capabilities and doubled usage limits.
+- Introduces strict bans on using models for AI pretraining research to prevent dangerous compute multipliers.
+- Triggers community pushback and satirical license workarounds (like MITNC-1.0) over perceived gatekeeping.
+
+## Our Commentary
+
+There is a massive tension here. Anthropic frames blocking pretraining research as a safety measure against recursive self-improvement, but to the open-source community, it looks awfully like pulling up the ladder. It's messy, political, and sets up a tense battleground for AI development.
+
+Original Link: https://simonwillison.net/2026/Dec/21/claude-5-6/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Opus 5.6 Tops the Artificial Analysis Intelligence Index]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/claude-opus-5-6-tops-artificial-analysis</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/claude-opus-5-6-tops-artificial-analysis"/>
+        <link rel="enclosure" href="https://picsum.photos/id/320/800/450" type="image//id/320/800/450"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Anthropic's newly released Claude Opus 5.6 claims the top benchmark spot at reduced operational costs.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Claude Opus 5.6 takes the number one spot on the Artificial Analysis Intelligence Index.
+- Achieves higher capability scores at less than half the cost per task of previous market leaders.
+
+## Our Commentary
+
+The benchmarking treadmill is moving so fast it's hard to keep track. Cheaper and smarter is nice, but the real story is what's happening around the governance of these models.
+
+Original Link: https://simonwillison.net/2026/Dec/21/artificial-analysis/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CodePen Releases a Model Context Protocol Server]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/codepen-mcp-server-release</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/codepen-mcp-server-release"/>
+        <link rel="enclosure" href="https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJDb2RlUGVuIiwidGVtcGxhdGUiOiJoaWdod2F5IiwiZm9udCI6IiIsImJsb2dfaWQiOjY3NDE2NDI2fQ.clku8qpZ2_01G0Gomh4as8CkCE6OSZex6n-9dqRybpgMQ" type="image//_si/"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CodePen rolls out a hosted Model Context Protocol (MCP) server for easy integration with your favorite AI agent tools.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- CodePen launches a hosted Model Context Protocol (MCP) server.
+- Enables seamless integration of CodePen assets and sandboxes into external AI agent environments.
+- Streamlines developer workflows when querying snippets via coding assistants.
+
+## Our Commentary
+
+MCP is quietly becoming the plumbing for everything. Hooking CodePen directly into your agent workflow makes tossing quick frontend experiments back and forth shockingly smooth.
+
+Original Link: https://blog.codepen.io/2026/12/21/chris-corner-codepens-2026/]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[create-vite v9.4.2 Released]]></title>
         <id>https://digestweb.dev/articles/2026-12-21/create-vite-v9-4-2</id>
         <link href="https://digestweb.dev/articles/2026-12-21/create-vite-v9-4-2"/>
@@ -52,6 +150,242 @@ Original Link: https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-train
 A tiny bump keeping the scaffolding fresh. Nothing to drop everything for, but good to know TS 7.1 is rolling into defaults.
 
 Original Link: https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cypress Test Replay Supports Native Popovers and Modals]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/cypress-test-replay-native-popovers-modals</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/cypress-test-replay-native-popovers-modals"/>
+        <link rel="enclosure" href="https://www.cypress.io/og/blog/post/test-replay-now-shows-native-popovers-and-modal-dialogs-as-your-browser-does.png?v=c6c28389" type="image/png"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Cypress Test Replay now accurately renders native popovers and modal dialogs in the correct stacking order.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Test Replay accurately layers native popovers and modal dialogs matching browser rendering.
+- Accessibility and UI coverage tools inherit the exact visual state.
+- Eliminates reporting discrepancies between tests and real user experiences.
+
+## Our Commentary
+
+Testing native browser primitives like `<dialog>` and popovers has always been slightly clunky. Glad to see tooling catch up to modern HTML specs so our replays actually match reality.
+
+Original Link: https://www.cypress.io/blog/test-replay-now-shows-native-popovers-and-modal-dialogs-as-your-browser-does/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasette Files Adds Integrated Storage to Datasette]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/datasette-files-plugin</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/datasette-files-plugin"/>
+        <link rel="enclosure" href="https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg" type="image/jpg"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The new datasette-files plugin brings robust file management, database BLOB storage, and S3 support to Datasette.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Adds file storage and management capabilities to Datasette instances.
+- Supports storing file contents in database BLOB tables, local filesystems, or object storage via S3 plugins.
+- Allows attaching files to existing rows or auto-populating tables from uploaded batches.
+- Fully previewable directly in the browser using Datasette Lite.
+
+## Our Commentary
+
+Datasette continues to be a gold standard for lightweight data tooling. Adding pluggable file management makes local data wrangling that much sweeter.
+
+Original Link: https://simonwillison.net/2026/Dec/21/datasette-files/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing for Memory: 197 Historias Ilustradas on the Web]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/designing-for-memory-197-historias-ilustradas</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/designing-for-memory-197-historias-ilustradas"/>
+        <link rel="enclosure" href="https://picsum.photos/id/399/800/450" type="image//id/399/800/450"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An interactive web transformation of a historical book documenting Uruguay’s forcibly disappeared.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Adapts a physical book detailing historical atrocities into a digital web experience.
+- Focuses on digital preservation and immersive storytelling for newer generations.
+
+## Our Commentary
+
+A hauntingly beautiful piece of digital design. Web technology at its best when preserving human stories.
+
+Original Link: https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Up to 4.5x Faster LFM3 on Laptops with DFlash2 Drafters]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/faster-lfm3-laptops-dflash2-drafters</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/faster-lfm3-laptops-dflash2-drafters"/>
+        <link rel="enclosure" href="https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif" type="image/gif"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[LiquidAI's LFM3 models see substantial speedups on local hardware using DFlash2 drafters.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Achieves up to 4.5x faster inference speeds for LFM3 models on consumer hardware.
+- Implements DFlash2 drafters to optimize performance on mobile and laptop architectures.
+
+## Our Commentary
+
+Local inference speedups are always welcome. Making smaller models scream on consumer hardware is how edge AI actually becomes viable.
+
+Original Link: https://huggingface.co/blog/LiquidAI/lfm3-dflash2]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-Ada Applied to Complex Physics and Cosmological Modeling]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/gpt-ada-applied-to-complex-physics</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/gpt-ada-applied-to-complex-physics"/>
+        <link rel="enclosure" href="https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&amp;amp;h=900&amp;amp;fit=fill" type="image/jpg"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Physicists use GPT-Ada preprints to model an accelerating universe and simulate the Standard Model.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Researchers deploy GPT-Ada to model cosmic acceleration.
+- Aims to accelerate real-time simulations of the Standard Model in physics.
+
+## Our Commentary
+
+Watching LLMs transition into legitimate tools for theoretical physics is wild. We are moving past chat interfaces into heavy scientific compute assistants.
+
+Original Link: https://openai.com/index/gpt-ada-physics]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hanging Holiday Lights with CSS offset-path]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/hanging-holiday-lights-css-offset-path</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/hanging-holiday-lights-css-offset-path"/>
+        <link rel="enclosure" href="https://allthingssmitty.com/img/posts/sunset-home-office-min.jpg" type="image/jpg"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Use CSS offset-path, custom properties, and trigonometric functions to drape holiday lights effortlessly.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Eliminates complex positioning math for sagging layouts by leveraging CSS `offset-path`.
+- Combines custom properties with CSS trig functions for natural curves.
+- Showcases creative, practical applications of modern CSS geometry features.
+
+## Our Commentary
+
+I love seeing layout tricks that completely bypass heavy JavaScript math. CSS has quietly become an absolute powerhouse for geometry.
+
+Original Link: https://allthingssmitty.com/2026/12/21/hanging-holiday-lights-with-css-offset-path/]]></content>
+        <author>
+            <name>Matt Smith</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Highlights from Git 2.98]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/highlights-from-git-2-98</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/highlights-from-git-2-98"/>
+        <link rel="enclosure" href="https://blog.github.com/media/blog/highlights-from-git-2-98/header.png" type="image/png"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Git 2.98 speeds up pushes into massive codebases and preps the groundwork for Git 3.0.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Optimizes push performance for large repositories.
+- Improves efficiency when sharing objects through alternates.
+- Lays structural groundwork ahead of the upcoming Git 3.0 release.
+
+## Our Commentary
+
+Better push speeds for massive repos are always welcome. Git keeps quietly grinding away toward 3.0.
+
+Original Link: https://blog.github.com/open-source/git/highlights-from-git-2-98/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How GitHub Employees Use Copilot Skills]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/how-github-employees-use-copilot-skills</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/how-github-employees-use-copilot-skills"/>
+        <link rel="enclosure" href="https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png" type="image/png"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A look at what internal GitHub teams automate using custom Copilot skills in their daily routines.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Explores everyday Copilot automation habits among GitHub staff.
+- Highlights custom workflows built for internal use cases.
+
+## Our Commentary
+
+It's always fun to peek behind the curtain, though corporate workflow posts tend to lean heavily into marketing territory.
+
+Original Link: https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reflecting on Rapid AI Acceleration with Claude 5.6]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/machines-i-built-in-my-sleep-ai-pace</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/machines-i-built-in-my-sleep-ai-pace"/>
+        <link rel="enclosure" href="https://substackcdn.com/image/fetch/$s_!5I6v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg" type="image/jpeg"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A reflective essay examining the dizzying pace of AI development led by models like Opus 5.6.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Explores the psychological and practical weight of sudden leaps in agentic capability.
+- Discusses how fast development cycles are altering daily programming workflows.
+
+## Our Commentary
+
+It's easy to get numb to the velocity of AI releases, but waking up to a world where software builds itself overnight still feels deeply surreal.
+
+Original Link: https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep]]></content>
+        <author>
+            <name>Ethan Mollick</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Population Serving: Continuous Learning from Inference Compute]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/population-serving-continuous-learning-inference</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/population-serving-continuous-learning-inference"/>
+        <link rel="enclosure" href="https://bair.berkeley.edu/static/blog/population-serving/card.png" type="image/png"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A novel paradigm that serves perturbed model populations to continuously learn from production traffic without backpropagation overhead.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Proposes population serving to replace static models with a diverse set of perturbed model variants.
+- Scores each model variant based on real-world user traffic performance.
+- Periodically merges top-performing perturbations to enable continuous learning during inference.
+- Reuses existing deployment compute cycles instead of relying on expensive backpropagation stacks.
+
+## Our Commentary
+
+This is a genuinely fascinating reframing of inference compute. Instead of letting all those production tokens go to waste, turn every user interaction into a live evolutionary fitness test.
+
+Original Link: https://bair.berkeley.edu/blog/2026/12/21/population-serving/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Projection Healing: Radiation-Hardened Neural Networks for Space]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/projection-healing-radiation-hardened-neural-networks</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/projection-healing-radiation-hardened-neural-networks"/>
+        <link rel="enclosure" href="https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg" type="image/jpg"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A new runtime defense mechanism automatically repairs corrupted neural network weights and activations caused by cosmic rays.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Proposes Projection Healing to defend model weights against high-energy particle radiation.
+- Repairs damaged weights and activations dynamically at inference time without redundant network copies.
+- Boosts survivability on commodity hardware by roughly 2x in high-radiation environments like reactors or space.
+
+## Our Commentary
+
+The idea that a stray cosmic ray can silently scramble a model's brain mid-flight is terrifying. A runtime self-healing mechanism that patches weights on the fly without keeping duplicate networks is brilliant engineering.
+
+Original Link: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rollup v5.2.0 Released]]></title>
+        <id>https://digestweb.dev/articles/2026-12-21/rollup-v5-2-0</id>
+        <link href="https://digestweb.dev/articles/2026-12-21/rollup-v5-2-0"/>
+        <link rel="enclosure" href="https://opengraph.githubassets.com/53f55b58c0834edfb77e91046fe249df6bb95c2656d87a5ca01cd0f63c5b06b5/rollup/rollup/releases/tag/v5.2.0" type="image/0"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Rollup v5.2.0 is out with default sanitizeFileName detection flags and non-ASCII IIFE bundle support.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Adds a flag to detect if the default `sanitizeFileName` implementation is used.
+- Resolves AST-related bugs when non-final transformers return an AST.
+- Ignores inherited properties in `output.paths` and `output.globals`.
+- Extends valid identifier checks to support non-ASCII letters in IIFE bundle names.
+- Clarifies watch mode behavior regarding the cache option.
+
+## Our Commentary
+
+Just a solid, quiet update to Rollup. Nothing earth-shattering here, but nice to see non-ASCII IIFE bundle names finally behaving properly.
+
+Original Link: https://github.com/rollup/rollup/releases/tag/v5.2.0]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Vite v8.4.5 Released]]></title>
