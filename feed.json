@@ -11,6 +11,87 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-22/asgi-gzip-0-4-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Imitates Starlette's updated gzip compression routines\n- Offloads compression tasks for large responses to background threads\n- Excludes threading optimizations when running under Pyodide\n\n## Our Commentary\n\nScraping another library's implementation details to keep your own utility in sync is a hilarious hack. Moving large compression workloads to background threads makes total sense for keeping event loops unblocked.\n\nOriginal Link: https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+            "url": "https://digestweb.dev/articles/2026-12-22/asgi-gzip-0-4-released",
+            "title": "asgi-gzip 0.4 Released",
+            "summary": "The asgi-gzip library catches up with Starlette's latest compression features, adding threaded handling.",
+            "image": "https://picsum.photos/id/949/800/450",
+            "date_modified": "2026-12-22T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-22/building-a-composable-particle-system-with-webgpu",
+            "content_html": "## Summary & Key Takeaways\n\n- Details the migration of a particle system to WebGPU compute shaders\n- Utilizes WebGPU Shading Language (TSL) for cleaner graphics code\n- Focuses on performance demands for rich interactive browser experiences\n\n## Our Commentary\n\nThere is something genuinely hypnotic about dropping deep into WebGPU compute shaders. Codrops always manages to make bleeding-edge browser graphics feel approachable, even when my math brain starts melting halfway through the article.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/22/the-spark/",
+            "url": "https://digestweb.dev/articles/2026-12-22/building-a-composable-particle-system-with-webgpu",
+            "title": "Building a Composable Particle System with WebGPU",
+            "summary": "Codrops explores rebuilding a particle system using WebGPU compute and TSL for high-performance browser visuals.",
+            "image": "https://picsum.photos/id/407/800/450",
+            "date_modified": "2026-12-22T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-22/datasette-export-database-patches-filename-vulnerability",
+            "content_html": "## Summary & Key Takeaways\n\n- Fixes a remote code execution bug tied to malicious export filenames\n- Vulnerability spotted by Claude Opus during a separate plugin integration workflow\n\n## Our Commentary\n\nFinding a code execution bug purely because you're hooking an LLM into your project workflow is wild. It's a weirdly compelling demonstration of AI assisting in code audits, even if the bug itself was terrifying.\n\nOriginal Link: https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+            "url": "https://digestweb.dev/articles/2026-12-22/datasette-export-database-patches-filename-vulnerability",
+            "title": "Datasette Export Database Patches Filename Vulnerability",
+            "summary": "Simon Willison fixes a code execution vulnerability in datasette-export-database discovered during AI integration.",
+            "image": "https://picsum.photos/id/352/800/450",
+            "date_modified": "2026-12-22T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-22/deno-v2-9-10-release",
+            "content_html": "## Summary & Key Takeaways\n\n- Integrates the JSR CLI directly into deno publish and deno pack\n- Fixes native HTTP response handle garbage collection ownership\n- Resolves module provenance tracking issues in the module map\n- Addresses stability concerns in node:vm and HTTP parser modules\n\n## Our Commentary\n\nDeno just keeps hammering away at Node compatibility and ecosystem integration. Tighter JSR integration makes publishing feel much smoother. It's wild how far this runtime has come in terms of dropping into existing workflows.\n\nOriginal Link: https://github.com/denoland/deno/releases/tag/v2.9.10",
+            "url": "https://digestweb.dev/articles/2026-12-22/deno-v2-9-10-release",
+            "title": "Deno v2.9.10 Release",
+            "summary": "Deno 2.9.10 ships with JSR CLI integration for publishing, along with multiple stability fixes.",
+            "image": "https://opengraph.githubassets.com/e35aee815748c3c5b0cce9ce1a2a3d37c3bc6c4e896396ad7e982710b86e3776/denoland/deno/releases/tag/v2.9.10",
+            "date_modified": "2026-12-22T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-22/designing-ai-recommendations-users-can-own",
+            "content_html": "## Summary & Key Takeaways\n\n- Introduces a five-question diagnostic framework for recommendation UI\n- Focuses on exposing evidence, assumptions, and impacts to users\n- Emphasizes user control and transparent rationales in interface design\n\n## Our Commentary\n\nMost AI recommendation UIs feel like black boxes throwing random guesses at you. Giving designers a concrete diagnostic to build actual user agency into these screens is a welcome antidote to lazy chatbot interfaces.\n\nOriginal Link: https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+            "url": "https://digestweb.dev/articles/2026-12-22/designing-ai-recommendations-users-can-own",
+            "title": "Designing AI Recommendations Users Can Own",
+            "summary": "Smashing Magazine outlines a five-question UX framework to help users evaluate and take ownership of AI recommendations.",
+            "image": "https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+            "date_modified": "2026-12-22T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-22/llm-anthropic-0-32-adds-new-claude-models",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds integration support for claude-opus-5.6 and claude-sonnet-5.6\n- Updates CLI helper mappings for Anthropic endpoints\n\n## Our Commentary\n\nQuick version bumps to keep the CLI in sync with newly dropped models are always appreciated. Simon's utility belt of AI CLI tools remains unmatched.\n\nOriginal Link: https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+            "url": "https://digestweb.dev/articles/2026-12-22/llm-anthropic-0-32-adds-new-claude-models",
+            "title": "llm-anthropic 0.32 Adds New Claude Models",
+            "summary": "The llm CLI plugin for Anthropic now supports the newest Claude Opus and Sonnet models.",
+            "image": "https://picsum.photos/id/684/800/450",
+            "date_modified": "2026-12-22T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-22/rollup-v5-2-1-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Fixes issues with line breaks in block comments altering tree-shaken expressions\n- Ensures entry chunks are returned in a deterministic input order\n- Resolves variable shadowing problems with SystemJS exports\n- Fully includes object properties accessed via destructuring\n- Keeps the correct semantics for simplified delete and typeof operands\n\n## Our Commentary\n\nRollup putting out solid maintenance releases always feels like watching someone meticulously oil a complex clockwork engine. Nothing flashy here, just raw engine tuning that keeps our production builds from silently exploding. I'm always amazed by the weird edge cases people manage to hit with tree-shaking.\n\nOriginal Link: https://github.com/rollup/rollup/releases/tag/v5.2.1",
+            "url": "https://digestweb.dev/articles/2026-12-22/rollup-v5-2-1-released",
+            "title": "Rollup v5.2.1 Released",
+            "summary": "The latest Rollup release fixes several bugs related to tree-shaking, destructuring property access, and chunk ordering.",
+            "image": "https://opengraph.githubassets.com/62e6a0fb86075b3b18249dbed8cd3836d9ab485c73070fd54ef12778807bc73b/rollup/rollup/releases/tag/v5.2.1",
+            "date_modified": "2026-12-22T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-22/webmcp-making-ai-agents-faster-and-cheaper",
+            "content_html": "## Summary & Key Takeaways\n\n- Allows developers to define direct programmatic tools for AI agents on web pages\n- Eliminates the need for agents to clumsily scrape and click through standard HTML user interfaces\n- Real-world tests at Mailchimp showed agents running 2–6x faster and 5–17x cheaper\n- Bridges the gap between browser DOM structure and agent execution loops\n\n## Our Commentary\n\nHaving AI agents blindly click around standard UI buttons has always felt like a clunky workaround. Giving them direct tool definitions right inside the web page changes the game entirely. The performance and cost drop numbers out of Mailchimp are impossible to ignore.\n\nOriginal Link: https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/",
+            "url": "https://digestweb.dev/articles/2026-12-22/webmcp-making-ai-agents-faster-and-cheaper",
+            "title": "WebMCP: Making AI Agents Faster and Cheaper",
+            "summary": "An exploration of WebMCP, allowing web developers to expose direct page tools to AI agents instead of brittle UI clicking.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12495",
+            "date_modified": "2026-12-22T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-21/agentic-control-microduck-isaac-sim-jetson",
             "content_html": "## Summary & Key Takeaways\n\n- Demonstrates prompt-based agent control over simulated robotics hardware.\n- Integrates Nvidia Isaac Sim with Jetson Orin Nano pipelines.\n\n## Our Commentary\n\nSimulated robot ducks controlled by language models sounds like a cyberpunk Saturday morning cartoon, but here we are.\n\nOriginal Link: https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
             "url": "https://digestweb.dev/articles/2026-12-21/agentic-control-microduck-isaac-sim-jetson",
