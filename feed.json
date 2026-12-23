@@ -11,6 +11,15 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-23/run-cypress-specs-in-parallel-with-workers-and-shards",
+            "content_html": "## Summary & Key Takeaways\n\n- Running test suites in parallel is crucial as projects scale and suites grow.\n- Developers previously relied on manual splitting or Cypress Cloud orchestration.\n- Sharding distributes spec execution evenly across distinct worker environments.\n- Combining workers and shards drastically cuts down CI pipeline wait times.\n- Proper parallelization prevents test bottlenecks from slowing down deployment.\n\n## Our Commentary\n\nCI waiting times are the bane of our existence. Watching a test suite drag on for twenty minutes just drains all momentum. Any native pattern that shaves minutes off the loop without forcing a paid cloud tier is a win in our book.\n\nOriginal Link: https://www.cypress.io/blog/run-cypress-specs-in-parallel-with-workers-and-shards/",
+            "url": "https://digestweb.dev/articles/2026-12-23/run-cypress-specs-in-parallel-with-workers-and-shards",
+            "title": "Running Cypress Specs in Parallel with Workers and Shards",
+            "summary": "Learn how to speed up large test suites by running Cypress specs in parallel using native workers and shards.",
+            "image": "https://www.cypress.io/og/blog/post/run-cypress-specs-in-parallel-with-workers-and-shards.png?v=0302f479",
+            "date_modified": "2026-12-23T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-22/asgi-gzip-0-4-released",
             "content_html": "## Summary & Key Takeaways\n\n- Imitates Starlette's updated gzip compression routines\n- Offloads compression tasks for large responses to background threads\n- Excludes threading optimizations when running under Pyodide\n\n## Our Commentary\n\nScraping another library's implementation details to keep your own utility in sync is a hilarious hack. Moving large compression workloads to background threads makes total sense for keeping event loops unblocked.\n\nOriginal Link: https://simonwillison.net/2026/Dec/22/asgi-gzip/",
             "url": "https://digestweb.dev/articles/2026-12-22/asgi-gzip-0-4-released",
@@ -81,6 +90,18 @@
             "summary": "The latest Rollup release fixes several bugs related to tree-shaking, destructuring property access, and chunk ordering.",
             "image": "https://opengraph.githubassets.com/62e6a0fb86075b3b18249dbed8cd3836d9ab485c73070fd54ef12778807bc73b/rollup/rollup/releases/tag/v5.2.1",
             "date_modified": "2026-12-22T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-22/using-opentelemetry-traces-in-datasette-to-fix-slow-sql",
+            "content_html": "## Summary & Key Takeaways\n\n- Alex Garcia added OpenTelemetry support to Datasette earlier this year.\n- A new video demonstrates tracking down a slow SQL query on a database of 7 million flights.\n- The debugging process uses the local `datasette-otel-viewer` plugin.\n- Traces can also be exported to JSON or Parquet via OTLP endpoints or file exporters.\n- Simple indexing ultimately resolves the performance bottleneck identified in the trace.\n\n## Our Commentary\n\nThere is something deeply satisfying about watching a trace instantly point right at a missing index. We love seeing OpenTelemetry creeping into smaller, local-first developer tools rather than just massive enterprise APM stacks.\n\nOriginal Link: https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+            "url": "https://digestweb.dev/articles/2026-12-22/using-opentelemetry-traces-in-datasette-to-fix-slow-sql",
+            "title": "Using OpenTelemetry Traces in Datasette to Fix Slow SQL",
+            "summary": "A practical look at tracking down performance bottlenecks in large datasets using OpenTelemetry and Datasette plugins.",
+            "image": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
+            "date_modified": "2026-12-22T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
         },
         {
             "id": "https://digestweb.dev/articles/2026-12-22/webmcp-making-ai-agents-faster-and-cheaper",

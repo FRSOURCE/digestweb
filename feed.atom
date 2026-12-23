@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-23T06:55:38.398Z</updated>
+    <updated>2026-12-23T14:42:17.123Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,27 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Running Cypress Specs in Parallel with Workers and Shards]]></title>
+        <id>https://digestweb.dev/articles/2026-12-23/run-cypress-specs-in-parallel-with-workers-and-shards</id>
+        <link href="https://digestweb.dev/articles/2026-12-23/run-cypress-specs-in-parallel-with-workers-and-shards"/>
+        <link rel="enclosure" href="https://www.cypress.io/og/blog/post/run-cypress-specs-in-parallel-with-workers-and-shards.png?v=0302f479" type="image/png"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Learn how to speed up large test suites by running Cypress specs in parallel using native workers and shards.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Running test suites in parallel is crucial as projects scale and suites grow.
+- Developers previously relied on manual splitting or Cypress Cloud orchestration.
+- Sharding distributes spec execution evenly across distinct worker environments.
+- Combining workers and shards drastically cuts down CI pipeline wait times.
+- Proper parallelization prevents test bottlenecks from slowing down deployment.
+
+## Our Commentary
+
+CI waiting times are the bane of our existence. Watching a test suite drag on for twenty minutes just drains all momentum. Any native pattern that shaves minutes off the loop without forcing a paid cloud tier is a win in our book.
+
+Original Link: https://www.cypress.io/blog/run-cypress-specs-in-parallel-with-workers-and-shards/]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[asgi-gzip 0.4 Released]]></title>
         <id>https://digestweb.dev/articles/2026-12-22/asgi-gzip-0-4-released</id>
@@ -156,6 +177,30 @@ Original Link: https://simonwillison.net/2026/Dec/22/llm-anthropic/]]></content>
 Rollup putting out solid maintenance releases always feels like watching someone meticulously oil a complex clockwork engine. Nothing flashy here, just raw engine tuning that keeps our production builds from silently exploding. I'm always amazed by the weird edge cases people manage to hit with tree-shaking.
 
 Original Link: https://github.com/rollup/rollup/releases/tag/v5.2.1]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Using OpenTelemetry Traces in Datasette to Fix Slow SQL]]></title>
+        <id>https://digestweb.dev/articles/2026-12-22/using-opentelemetry-traces-in-datasette-to-fix-slow-sql</id>
+        <link href="https://digestweb.dev/articles/2026-12-22/using-opentelemetry-traces-in-datasette-to-fix-slow-sql"/>
+        <link rel="enclosure" href="https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg" type="image/jpg"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A practical look at tracking down performance bottlenecks in large datasets using OpenTelemetry and Datasette plugins.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Alex Garcia added OpenTelemetry support to Datasette earlier this year.
+- A new video demonstrates tracking down a slow SQL query on a database of 7 million flights.
+- The debugging process uses the local `datasette-otel-viewer` plugin.
+- Traces can also be exported to JSON or Parquet via OTLP endpoints or file exporters.
+- Simple indexing ultimately resolves the performance bottleneck identified in the trace.
+
+## Our Commentary
+
+There is something deeply satisfying about watching a trace instantly point right at a missing index. We love seeing OpenTelemetry creeping into smaller, local-first developer tools rather than just massive enterprise APM stacks.
+
+Original Link: https://simonwillison.net/2026/Dec/22/opentelemetry-traces/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
     </entry>
     <entry>
         <title type="html"><![CDATA[WebMCP: Making AI Agents Faster and Cheaper]]></title>
