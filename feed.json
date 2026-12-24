@@ -11,12 +11,72 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-23/anthropics-claude-code-nears-100-percent",
+            "content_html": "## Summary & Key Takeaways\n\n- Claude code generation at Anthropic grew from low single digits to over 80% in 15 months.\n- Codebase is now reported as nearly 100% AI-generated.\n- Team members report writing virtually zero lines of code by hand for over a year.\n- Long-term six-month roadmaps were abandoned due to the accelerating pace of iteration.\n- Focus has entirely shifted to rapid process improvement and short-loop experimentation.\n\n## Our Commentary\n\nThere's something genuinely dizzying about abandoning six-month roadmaps because your software builds itself faster than you can plan. I don't know how anyone maintains a mental model of a system when humans stopped touching the source code.\n\nOriginal Link: https://simonwillison.net/2026/Dec/23/boris-cherny/",
+            "url": "https://digestweb.dev/articles/2026-12-23/anthropics-claude-code-nears-100-percent",
+            "title": "Anthropic's Claude Code Nears 100% AI-Generated Code",
+            "summary": "Boris Cherny shares how Anthropic's internal code generation shifted from single digits to nearly 100% in just over a year.",
+            "image": "https://picsum.photos/id/526/800/450",
+            "date_modified": "2026-12-23T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-23/blender-to-threejs-clipo",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the technical pipeline behind Clipo's 3D homepage.\n- Uses Blender's Geometry Nodes to generate complex visual scenes.\n- Exports custom geometry and animation data into lightweight JSON recipes.\n- Rebuilds and renders the scenes in real-time using Three.js.\n- Optimizes heavy 3D assets for smooth browser performance on a shared canvas.\n\n## Our Commentary\n\nTranslating Blender node trees into lightweight JSON payloads feels like black magic. Watching developers bridge offline DCC tools with real-time WebGL keeps getting wilder.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/23/clipo/",
+            "url": "https://digestweb.dev/articles/2026-12-23/blender-to-threejs-clipo",
+            "title": "Bringing Blender 3D Scenes into Three.js",
+            "summary": "A deep dive into how Clipo's homepage converts Blender Geometry Nodes into lightweight JSON recipes for Three.js.",
+            "image": "https://picsum.photos/id/549/800/450",
+            "date_modified": "2026-12-23T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-23/datasette-edit-browser-sqlite",
+            "content_html": "## Summary & Key Takeaways\n\n- Datasette Edit provides in-browser manipulation of SQLite database files.\n- Built on top of Datasette Lite using WebAssembly and Pyodide.\n- Operates entirely client-side for private file editing.\n- Integrates optional AI-powered data cleaning through a Datasette Agent backend.\n- Connects directly with user OpenRouter accounts for LLM interactions.\n\n## Our Commentary\n\nRunning a full database editor with Python and WASM inside a tab is already cool, but wiring it up to local agents via OpenRouter without spinning up a server backend is peak modern tooling.\n\nOriginal Link: https://simonwillison.net/2026/Dec/23/datasette-edit/",
+            "url": "https://digestweb.dev/articles/2026-12-23/datasette-edit-browser-sqlite",
+            "title": "Datasette Edit Runs Entirely in Your Browser",
+            "summary": "Datasette Edit brings private SQLite database manipulation and optional AI exploration entirely to the browser via WebAssembly.",
+            "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg",
+            "date_modified": "2026-12-23T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-23/nuxt-5-alpha-2-drops",
+            "content_html": "## Summary & Key Takeaways\n\n- Nuxt 5 pushes forward with its second alpha release for early adopters.\n- `useCookie` now reads and writes plain strings by default instead of attempting automatic JSON parsing.\n- Added a new `$cookie` utility for direct cookie reads and writes without creating a ref.\n- Requires Nitro v3 or explicit configuration to stay on Nitro v2.\n- Includes several breaking changes since alpha.0 to clean up legacy code.\n- The upgrade guide provides drop-in composables to handle previous JSON-stringified values.\n- Early testing is encouraged, though bugs and further breaking changes are expected.\n\n## Our Commentary\n\nBreaking cookie parsing feels overdue in theory, but I can already picture the panic upgrading apps where random strings suddenly have literal quotes wrapped around them. It's messy, but cleaning up the API surface now will save headaches later.\n\nOriginal Link: https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.1",
+            "url": "https://digestweb.dev/articles/2026-12-23/nuxt-5-alpha-2-drops",
+            "title": "Nuxt 5.0.0 Alpha 2 Drops",
+            "summary": "The second alpha of Nuxt 5 lands with string cookies by default, breaking changes, and internal cleanups.",
+            "image": "https://opengraph.githubassets.com/cdc962bb82a1714acbacb9ec041205ede56bd835f5b45a75e07c46bb7d609ee6/nuxt/nuxt/releases/tag/v5.0.0-alpha.1",
+            "date_modified": "2026-12-23T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-23/run-cypress-specs-in-parallel-with-workers-and-shards",
             "content_html": "## Summary & Key Takeaways\n\n- Running test suites in parallel is crucial as projects scale and suites grow.\n- Developers previously relied on manual splitting or Cypress Cloud orchestration.\n- Sharding distributes spec execution evenly across distinct worker environments.\n- Combining workers and shards drastically cuts down CI pipeline wait times.\n- Proper parallelization prevents test bottlenecks from slowing down deployment.\n\n## Our Commentary\n\nCI waiting times are the bane of our existence. Watching a test suite drag on for twenty minutes just drains all momentum. Any native pattern that shaves minutes off the loop without forcing a paid cloud tier is a win in our book.\n\nOriginal Link: https://www.cypress.io/blog/run-cypress-specs-in-parallel-with-workers-and-shards/",
             "url": "https://digestweb.dev/articles/2026-12-23/run-cypress-specs-in-parallel-with-workers-and-shards",
             "title": "Running Cypress Specs in Parallel with Workers and Shards",
             "summary": "Learn how to speed up large test suites by running Cypress specs in parallel using native workers and shards.",
             "image": "https://www.cypress.io/og/blog/post/run-cypress-specs-in-parallel-with-workers-and-shards.png?v=0302f479",
+            "date_modified": "2026-12-23T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-23/unpacking-the-html-dd-element",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the semantic usage of the HTML `<dd>` element.\n- Part of a series examining individual HTML tags with a critical eye.\n- Unpacks quirks of markup terminology with engaging prose.\n- Highlights proper structure for definition lists in modern documents.\n\n## Our Commentary\n\nReading Heydon dissect semantic tags always makes me realize how much of HTML we take for granted. It's a fun palette cleanser from heavy framework chatter.\n\nOriginal Link: https://blog.master.dev/the-dd-element/",
+            "url": "https://digestweb.dev/articles/2026-12-23/unpacking-the-html-dd-element",
+            "title": "Unpacking the HTML dd Element",
+            "summary": "A fun, brief look into the semantic purpose and quirky naming of the HTML description definition element.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12572",
+            "date_modified": "2026-12-23T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-23/webcam-kitesurfing-and-code-fonts",
+            "content_html": "## Summary & Key Takeaways\n\n- Highlights experimental web projects from the Discover entries.\n- Features a webcam kitesurfing interactive experience.\n- Showcases a unique font designed to highlight code natively.\n- Explores creative GitHub-themed browser tracks.\n- Demonstrates out-of-the-box browser capabilities and visual tricks.\n\n## Our Commentary\n\nI love getting lost in these weird little web experiments. Sometimes we get so bogged down in enterprise state management that we forget the browser is a giant playground.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/",
+            "url": "https://digestweb.dev/articles/2026-12-23/webcam-kitesurfing-and-code-fonts",
+            "title": "Webcam Kitesurfing and Code-Highlighting Fonts",
+            "summary": "Codrops rounds up recent creative web discoveries, including interactive webcam experiences and unique fonts.",
+            "image": "https://picsum.photos/id/495/800/450",
             "date_modified": "2026-12-23T00:00:00.000Z"
         },
         {

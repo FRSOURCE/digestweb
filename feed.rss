@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Wed, 23 Dec 2026 14:42:17 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 07:04:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,94 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Anthropic's Claude Code Nears 100% AI-Generated Code]]></title>
+            <link>https://digestweb.dev/articles/2026-12-23/anthropics-claude-code-nears-100-percent</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-23/anthropics-claude-code-nears-100-percent</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Boris Cherny shares how Anthropic's internal code generation shifted from single digits to nearly 100% in just over a year.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Claude code generation at Anthropic grew from low single digits to over 80% in 15 months.
+- Codebase is now reported as nearly 100% AI-generated.
+- Team members report writing virtually zero lines of code by hand for over a year.
+- Long-term six-month roadmaps were abandoned due to the accelerating pace of iteration.
+- Focus has entirely shifted to rapid process improvement and short-loop experimentation.
+
+## Our Commentary
+
+There's something genuinely dizzying about abandoning six-month roadmaps because your software builds itself faster than you can plan. I don't know how anyone maintains a mental model of a system when humans stopped touching the source code.
+
+Original Link: https://simonwillison.net/2026/Dec/23/boris-cherny/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://picsum.photos/id/526/800/450" length="0" type="image//id/526/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[Bringing Blender 3D Scenes into Three.js]]></title>
+            <link>https://digestweb.dev/articles/2026-12-23/blender-to-threejs-clipo</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-23/blender-to-threejs-clipo</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A deep dive into how Clipo's homepage converts Blender Geometry Nodes into lightweight JSON recipes for Three.js.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores the technical pipeline behind Clipo's 3D homepage.
+- Uses Blender's Geometry Nodes to generate complex visual scenes.
+- Exports custom geometry and animation data into lightweight JSON recipes.
+- Rebuilds and renders the scenes in real-time using Three.js.
+- Optimizes heavy 3D assets for smooth browser performance on a shared canvas.
+
+## Our Commentary
+
+Translating Blender node trees into lightweight JSON payloads feels like black magic. Watching developers bridge offline DCC tools with real-time WebGL keeps getting wilder.
+
+Original Link: https://tympanus.net/codrops/2026/12/23/clipo/]]></content:encoded>
+            <enclosure url="https://picsum.photos/id/549/800/450" length="0" type="image//id/549/800/450"/>
+        </item>
+        <item>
+            <title><![CDATA[Datasette Edit Runs Entirely in Your Browser]]></title>
+            <link>https://digestweb.dev/articles/2026-12-23/datasette-edit-browser-sqlite</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-23/datasette-edit-browser-sqlite</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Datasette Edit brings private SQLite database manipulation and optional AI exploration entirely to the browser via WebAssembly.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Datasette Edit provides in-browser manipulation of SQLite database files.
+- Built on top of Datasette Lite using WebAssembly and Pyodide.
+- Operates entirely client-side for private file editing.
+- Integrates optional AI-powered data cleaning through a Datasette Agent backend.
+- Connects directly with user OpenRouter accounts for LLM interactions.
+
+## Our Commentary
+
+Running a full database editor with Python and WASM inside a tab is already cool, but wiring it up to local agents via OpenRouter without spinning up a server backend is peak modern tooling.
+
+Original Link: https://simonwillison.net/2026/Dec/23/datasette-edit/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Nuxt 5.0.0 Alpha 2 Drops]]></title>
+            <link>https://digestweb.dev/articles/2026-12-23/nuxt-5-alpha-2-drops</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-23/nuxt-5-alpha-2-drops</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The second alpha of Nuxt 5 lands with string cookies by default, breaking changes, and internal cleanups.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Nuxt 5 pushes forward with its second alpha release for early adopters.
+- `useCookie` now reads and writes plain strings by default instead of attempting automatic JSON parsing.
+- Added a new `$cookie` utility for direct cookie reads and writes without creating a ref.
+- Requires Nitro v3 or explicit configuration to stay on Nitro v2.
+- Includes several breaking changes since alpha.0 to clean up legacy code.
+- The upgrade guide provides drop-in composables to handle previous JSON-stringified values.
+- Early testing is encouraged, though bugs and further breaking changes are expected.
+
+## Our Commentary
+
+Breaking cookie parsing feels overdue in theory, but I can already picture the panic upgrading apps where random strings suddenly have literal quotes wrapped around them. It's messy, but cleaning up the API surface now will save headaches later.
+
+Original Link: https://github.com/nuxt/nuxt/releases/tag/v5.0.0-alpha.1]]></content:encoded>
+            <enclosure url="https://opengraph.githubassets.com/cdc962bb82a1714acbacb9ec041205ede56bd835f5b45a75e07c46bb7d609ee6/nuxt/nuxt/releases/tag/v5.0.0-alpha.1" length="0" type="image/1"/>
+        </item>
         <item>
             <title><![CDATA[Running Cypress Specs in Parallel with Workers and Shards]]></title>
             <link>https://digestweb.dev/articles/2026-12-23/run-cypress-specs-in-parallel-with-workers-and-shards</link>
@@ -35,6 +123,47 @@ CI waiting times are the bane of our existence. Watching a test suite drag on fo
 
 Original Link: https://www.cypress.io/blog/run-cypress-specs-in-parallel-with-workers-and-shards/]]></content:encoded>
             <enclosure url="https://www.cypress.io/og/blog/post/run-cypress-specs-in-parallel-with-workers-and-shards.png?v=0302f479" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Unpacking the HTML dd Element]]></title>
+            <link>https://digestweb.dev/articles/2026-12-23/unpacking-the-html-dd-element</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-23/unpacking-the-html-dd-element</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A fun, brief look into the semantic purpose and quirky naming of the HTML description definition element.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores the semantic usage of the HTML `<dd>` element.
+- Part of a series examining individual HTML tags with a critical eye.
+- Unpacks quirks of markup terminology with engaging prose.
+- Highlights proper structure for definition lists in modern documents.
+
+## Our Commentary
+
+Reading Heydon dissect semantic tags always makes me realize how much of HTML we take for granted. It's a fun palette cleanser from heavy framework chatter.
+
+Original Link: https://blog.master.dev/the-dd-element/]]></content:encoded>
+            <enclosure url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12572" length="0" type="image//wp-json/social-image-generator/v1/image/12572"/>
+        </item>
+        <item>
+            <title><![CDATA[Webcam Kitesurfing and Code-Highlighting Fonts]]></title>
+            <link>https://digestweb.dev/articles/2026-12-23/webcam-kitesurfing-and-code-fonts</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-23/webcam-kitesurfing-and-code-fonts</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Codrops rounds up recent creative web discoveries, including interactive webcam experiences and unique fonts.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Highlights experimental web projects from the Discover entries.
+- Features a webcam kitesurfing interactive experience.
+- Showcases a unique font designed to highlight code natively.
+- Explores creative GitHub-themed browser tracks.
+- Demonstrates out-of-the-box browser capabilities and visual tricks.
+
+## Our Commentary
+
+I love getting lost in these weird little web experiments. Sometimes we get so bogged down in enterprise state management that we forget the browser is a giant playground.
+
+Original Link: https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/]]></content:encoded>
+            <enclosure url="https://picsum.photos/id/495/800/450" length="0" type="image//id/495/800/450"/>
         </item>
         <item>
             <title><![CDATA[asgi-gzip 0.4 Released]]></title>
