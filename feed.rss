@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Thu, 24 Dec 2026 07:04:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 07:25:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,66 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2026 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[Building Random Mosaic Grids with CSS]]></title>
+            <link>https://digestweb.dev/articles/2026-12-24/random-mosaic-grid-css</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-24/random-mosaic-grid-css</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Learn how to build puzzle-like mosaic image grids using native CSS random() and clip-path.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Uses native CSS `random()` now supported across all major browsers.
+- Combines clip-path or border-shape with overlapping elements to form puzzle layouts.
+- Creates organic mosaic-style image grids without heavy JavaScript logic.
+
+## Our Commentary
+
+We still aren't over the fact that `random()` is actually real and usable in stylesheets. Writing pure CSS that spits out chaotic, organic grids without a whisper of JavaScript feels like absolute magic. Go play with this.
+
+Original Link: https://blog.master.dev/random-mosaic-grid/]]></content:encoded>
+            <enclosure url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12568" length="0" type="image//wp-json/social-image-generator/v1/image/12568"/>
+        </item>
+        <item>
+            <title><![CDATA[Sharing SQLite Databases via AT Protocol on dbshare.town]]></title>
+            <link>https://digestweb.dev/articles/2026-12-24/sharing-sqlite-databases-on-dbshare-town</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-24/sharing-sqlite-databases-on-dbshare-town</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Explore how dbshare.town leverages the AT Protocol to let users publish SQLite databases without central hosting.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- dbshare.town allows publishing SQLite databases using the Bluesky AT Protocol.
+- Integrates tightly with Datasette Lite for instant browser-based exploration.
+- Uses AT Protocol architecture so the creator doesn't need to host the shared files directly.
+
+## Our Commentary
+
+I genuinely love seeing people bend the AT Protocol into weird new shapes that have nothing to do with social feeds. Using it to federate raw SQLite files feels wonderfully punk rock. Alex Garcia keeps building the most delightful tools.
+
+Original Link: https://simonwillison.net/2026/Dec/24/dbshare-town/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Vite 8.5.0-beta.0 Adds Experimental Import Attributes]]></title>
+            <link>https://digestweb.dev/articles/2026-12-24/vite-8-5-0-beta-0-release</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-24/vite-8-5-0-beta-0-release</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The latest Vite beta brings experimental import attributes, Sass v2 support, and several build optimizations.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Adds experimental import attributes support across builds, dev servers, and globs.
+- Introduces renderBundle hook support and implements renderBuiltUrl.
+- Adds support for Sass v2 dependencies.
+- Deprecates `.wasm?init` in favor of source phase imports.
+- Includes performance improvements for preloading lists and SSR pre-transformations.
+
+## Our Commentary
+
+We love watching Vite slowly chew through the bleeding edge of browser specs. Import attributes are finally clicking into place everywhere. Honestly, trying to keep track of how all these experimental flags interact with bundlers makes my head spin sometimes, but it's exciting to see it land.
+
+Original Link: https://github.com/vitejs/vite/releases/tag/v8.5.0-beta.0]]></content:encoded>
+            <enclosure url="https://opengraph.githubassets.com/559746a146e2ccffdd37cd44b12dfed33bef87096f44e30f1077c619e831ff71/vitejs/vite/releases/tag/v8.5.0-beta.0" length="0" type="image/0"/>
+        </item>
         <item>
             <title><![CDATA[Anthropic's Claude Code Nears 100% AI-Generated Code]]></title>
             <link>https://digestweb.dev/articles/2026-12-23/anthropics-claude-code-nears-100-percent</link>
