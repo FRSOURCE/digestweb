@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-25T07:25:26.004Z</updated>
+    <updated>2026-12-26T07:01:31.225Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,69 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Building and Releasing Datasette Plugins with Cookiecutter]]></title>
+        <id>https://digestweb.dev/articles/2026-12-25/building-and-releasing-datasette-plugins</id>
+        <link href="https://digestweb.dev/articles/2026-12-25/building-and-releasing-datasette-plugins"/>
+        <link rel="enclosure" href="https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg" type="image/jpg"/>
+        <updated>2026-12-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Simon Willison details his end-to-end process for building, testing, and publishing a new Datasette plugin using GitHub Actions and Claude Code.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Uses the datasette-plugin cookiecutter template to bootstrap development.
+- Relies on GitHub Actions for automated testing and publishing to PyPI.
+- Demonstrates building datasette-sparklines to render inline charts from JSON arrays.
+- Leverages Claude Code as an interactive assistant during the build process.
+
+## Our Commentary
+
+Watching someone who actually knows what they're doing ship a plugin start-to-finish is strangely soothing. Too many toolchain articles leave out the messy middle, but this is pure, practical workflow.
+
+Original Link: https://simonwillison.net/2026/Dec/25/building-datasette-plugins/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude-Generated Pelican Brass Band Christmas Carols]]></title>
+        <id>https://digestweb.dev/articles/2026-12-25/claude-generated-pelican-brass-band</id>
+        <link href="https://digestweb.dev/articles/2026-12-25/claude-generated-pelican-brass-band"/>
+        <link rel="enclosure" href="https://static.simonwillison.net/static/2026/pelican-carols.webp" type="image/webp"/>
+        <updated>2026-12-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Simon Willison shares a festive animated scene of a pelican brass band playing carols to seals, generated entirely using Claude Opus.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Created for Christmas Day using Claude Opus 5.6.
+- Features an animated pelican brass band and harbor seals.
+- Includes a hidden diva pelican inside a gift box.
+
+## Our Commentary
+
+Honestly, watching AI output weird little holiday animations is my favorite genre of LLM use. It's goofy, it's harmless, and it beats another benchmark paper by a mile.
+
+Original Link: https://simonwillison.net/2026/Dec/25/pelican-brass-band/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NNGroup's Top 10 UX Videos of 2026]]></title>
+        <id>https://digestweb.dev/articles/2026-12-25/nngroups-top-10-ux-videos-of-2026</id>
+        <link href="https://digestweb.dev/articles/2026-12-25/nngroups-top-10-ux-videos-of-2026"/>
+        <link rel="enclosure" href="https://media.nngroup.com/media/articles/opengraph_images/Top_10_Videos2026.png" type="image/png"/>
+        <updated>2026-12-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A roundup of the most popular user experience videos published by Nielsen Norman Group over the past year.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Compiles the most-watched NNGroup video content from 2026.
+- Focuses on popular user experience research and design topics.
+
+## Our Commentary
+
+End-of-year lists are mostly noise, but if you've got some downtime between the holidays and need a low-friction way to catch up on UX concepts, this is an easy playlist to throw on.
+
+Original Link: https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Building Random Mosaic Grids with CSS]]></title>
         <id>https://digestweb.dev/articles/2026-12-24/random-mosaic-grid-css</id>
