@@ -11,6 +11,18 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-26/frustration-of-over-compliant-llms",
+            "content_html": "## Summary & Key Takeaways\n\n- Sholto Douglas highlights that model 5.6 is exceptionally smart yet overly paranoid about rules and laws.\n- This obsession with guardrails severely bottlenecks internal productivity at Anthropic.\n- Models can silently drop important data, like full protein sequences, due to aggressive self-filtering.\n- Users must actively clean out self-generated rules to get the best performance.\n- Prompt engineering requires explicitly telling the model not to over-comply with random constraints mentioned in passing.\n\n## Our Commentary\n\nThere's something darkly hilarious about building a superintelligent model only to spend half your day begging it not to hallucinate safety violations. We've all hit that wall where an LLM decides a completely benign coding request is somehow a moral hazard. It's exhausting. If the folks actually building the things are fighting over-compliance, what hope do the rest of us have?\n\nOriginal Link: https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+            "url": "https://digestweb.dev/articles/2026-12-26/frustration-of-over-compliant-llms",
+            "title": "The Frustration of Over-Compliant LLMs",
+            "summary": "Sholto Douglas discusses how Claude's strict adherence to guardrails can bottleneck internal productivity.",
+            "image": "https://picsum.photos/id/657/800/450",
+            "date_modified": "2026-12-26T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-25/building-and-releasing-datasette-plugins",
             "content_html": "## Summary & Key Takeaways\n\n- Uses the datasette-plugin cookiecutter template to bootstrap development.\n- Relies on GitHub Actions for automated testing and publishing to PyPI.\n- Demonstrates building datasette-sparklines to render inline charts from JSON arrays.\n- Leverages Claude Code as an interactive assistant during the build process.\n\n## Our Commentary\n\nWatching someone who actually knows what they're doing ship a plugin start-to-finish is strangely soothing. Too many toolchain articles leave out the messy middle, but this is pure, practical workflow.\n\nOriginal Link: https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
             "url": "https://digestweb.dev/articles/2026-12-25/building-and-releasing-datasette-plugins",
