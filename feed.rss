@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Sat, 26 Dec 2026 14:04:38 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 06:53:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -768,6 +768,46 @@ It's always fun to peek behind the curtain, though corporate workflow posts tend
 
 Original Link: https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/]]></content:encoded>
             <enclosure url="https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Is It Still Worth Learning to Code in the Age of AI?]]></title>
+            <link>https://digestweb.dev/articles/2026-12-21/is-it-still-worth-learning-to-code-in-the-age-of-ai</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-21/is-it-still-worth-learning-to-code-in-the-age-of-ai</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Sebastian Raschka tackles the existential question facing new developers as AI coding assistants advance.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Examines the recurring question about the long-term value of programming skills amidst rapid AI advancement.
+- Draws on insights from discussions during a book club event for 'Build a Reasoning Model'.
+- Explores how coding education needs to shift from raw syntax memorization to system design and problem-solving.
+
+## Our Commentary
+
+We are so tired of this question, yet it keeps popping up everywhere. I appreciate Raschka tackling it head-on instead of offering cheap corporate optimism. Coding isn't dying, but the way we enter the industry has fundamentally mutated. If you're just gluing syntax together, yeah, you should be sweating.
+
+Original Link: https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42]]></content:encoded>
+            <author>Sebastian Raschka</author>
+            <enclosure url="https://substackcdn.com/image/fetch/$s_!eD8o!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F02e17e61-8963-4700-aea9-300efcfab49c_3000x1500.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Looped Transformers, Qwen4, and the Open-Weight Gap]]></title>
+            <link>https://digestweb.dev/articles/2026-12-21/looped-transformers-qwen4-open-weight-gap</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2026-12-21/looped-transformers-qwen4-open-weight-gap</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A look at looped transformer architectures, running Qwen4 on heavy hardware, and current open-weight model dynamics.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Discusses the mechanics and implications of looped transformer architectures.
+- Explores hardware deployment experiences with Qwen4 on DGX Spark systems.
+- Analyzes the widening capability gap within the open-weight model ecosystem.
+
+## Our Commentary
+
+A bit too academic for a quick morning skim, but looped transformers are genuinely weird pieces of math. I like watching hardware pushes like running hefty models on specialized setups. It feels like we're constantly duct-taping supercomputers together just to see what happens.
+
+Original Link: https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3]]></content:encoded>
+            <author>Sebastian Raschka</author>
+            <enclosure url="https://substackcdn.com/image/fetch/$s_!lG8P!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb26314e6-b42e-4170-bb28-c3ef7ad81855_3000x1500.png" length="0" type="image/png"/>
         </item>
         <item>
             <title><![CDATA[Reflecting on Rapid AI Acceleration with Claude 5.6]]></title>
