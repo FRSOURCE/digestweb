@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-28T07:00:04.565Z</updated>
+    <updated>2026-12-28T07:46:29.938Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,76 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Endings and Beginnings: Armin Ronacher on Agentic Engineering]]></title>
+        <id>https://digestweb.dev/articles/2026-12-27/armin-ronacher-endings-and-beginnings-agents</id>
+        <link href="https://digestweb.dev/articles/2026-12-27/armin-ronacher-endings-and-beginnings-agents"/>
+        <link rel="enclosure" href="https://picsum.photos/id/335/800/450" type="image//id/335/800/450"/>
+        <updated>2026-12-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Armin Ronacher reflects on the reality of coding agents, open source shifts, and the divide forming in developer communities.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Armin Ronacher reflects on the current state and future needs of agentic engineering.
+- Many veteran developers are opting out of the AI conversation entirely, creating a painful community divide.
+- Open source won the battle for liberal licenses, but faces a new landscape dominated by LLM training and closed ecosystems.
+- Generative tools threaten existing labor models while simultaneously aligning with core open values.
+- Ronacher urges experienced voices to stay engaged rather than retreating from the technological shift.
+
+## Our Commentary
+
+I really feel the heaviness in Armin's words here. It's painful watching smart developers I respect just completely check out because they're exhausted by the hype cycle. But he's right—if the veterans leave the room, the ones building the next iteration won't have anyone pushing back on the bad ideas.
+
+Original Link: https://simonwillison.net/2026/Dec/27/endings-and-beginnings/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Coding Agents Change Our Tolerance for Technical Debt]]></title>
+        <id>https://digestweb.dev/articles/2026-12-27/coding-agents-change-technical-debt-tolerance</id>
+        <link href="https://digestweb.dev/articles/2026-12-27/coding-agents-change-technical-debt-tolerance"/>
+        <link rel="enclosure" href="https://picsum.photos/id/291/800/450" type="image//id/291/800/450"/>
+        <updated>2026-12-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Simon Willison shares how coding agents have completely lowered his tolerance for messy code and technical debt.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Traditional technical debt was a calculated trade-off for short-term development speed.
+- Coding agents change the equation by turning major refactors into quick prompts.
+- Restructuring methods, updating tests, and fixing documentation can now happen as automated side quests.
+- Developer tolerance for lingering codebase mess is dropping fast as cleanup costs approach zero.
+
+## Our Commentary
+
+This is one of those shifts that creeps up on you. I used to just live with slightly annoying abstractions because the cost of fixing them wasn't worth the afternoon it would take. Now I just spin up an agent to sweep the mess while I grab coffee. Wild times.
+
+Original Link: https://simonwillison.net/2026/Dec/27/hn-51072289/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Publishing Git Repos with Static Site Generators]]></title>
+        <id>https://digestweb.dev/articles/2026-12-27/publishing-git-repos-static-site-generator</id>
+        <link href="https://digestweb.dev/articles/2026-12-27/publishing-git-repos-static-site-generator"/>
+        <link rel="enclosure" href="https://picsum.photos/id/464/800/450" type="image//id/464/800/450"/>
+        <updated>2026-12-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Explore how to migrate public projects away from GitHub to static hosting using Git's dumb protocol.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Alex Chan migrated public projects from GitHub to self-hosted static file servers.
+- The approach leverages Git's 'dumb protocol' to serve read-only repositories over standard HTTP.
+- It offers an independent alternative for hosting code without relying on proprietary forges.
+- Setup requires minimal configuration on a standard static file server.
+
+## Our Commentary
+
+There's something deeply satisfying about taking infrastructure back into your own hands. Relying entirely on giant code hosts feels a bit brittle lately, so seeing people lean back into raw static file servers for Git repos is a breath of fresh air.
+
+Original Link: https://simonwillison.net/2026/Dec/27/git-repos-static/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The Frustration of Over-Compliant LLMs]]></title>
         <id>https://digestweb.dev/articles/2026-12-26/frustration-of-over-compliant-llms</id>

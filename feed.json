@@ -11,6 +11,42 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-27/armin-ronacher-endings-and-beginnings-agents",
+            "content_html": "## Summary & Key Takeaways\n\n- Armin Ronacher reflects on the current state and future needs of agentic engineering.\n- Many veteran developers are opting out of the AI conversation entirely, creating a painful community divide.\n- Open source won the battle for liberal licenses, but faces a new landscape dominated by LLM training and closed ecosystems.\n- Generative tools threaten existing labor models while simultaneously aligning with core open values.\n- Ronacher urges experienced voices to stay engaged rather than retreating from the technological shift.\n\n## Our Commentary\n\nI really feel the heaviness in Armin's words here. It's painful watching smart developers I respect just completely check out because they're exhausted by the hype cycle. But he's right—if the veterans leave the room, the ones building the next iteration won't have anyone pushing back on the bad ideas.\n\nOriginal Link: https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+            "url": "https://digestweb.dev/articles/2026-12-27/armin-ronacher-endings-and-beginnings-agents",
+            "title": "Endings and Beginnings: Armin Ronacher on Agentic Engineering",
+            "summary": "Armin Ronacher reflects on the reality of coding agents, open source shifts, and the divide forming in developer communities.",
+            "image": "https://picsum.photos/id/335/800/450",
+            "date_modified": "2026-12-27T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-27/coding-agents-change-technical-debt-tolerance",
+            "content_html": "## Summary & Key Takeaways\n\n- Traditional technical debt was a calculated trade-off for short-term development speed.\n- Coding agents change the equation by turning major refactors into quick prompts.\n- Restructuring methods, updating tests, and fixing documentation can now happen as automated side quests.\n- Developer tolerance for lingering codebase mess is dropping fast as cleanup costs approach zero.\n\n## Our Commentary\n\nThis is one of those shifts that creeps up on you. I used to just live with slightly annoying abstractions because the cost of fixing them wasn't worth the afternoon it would take. Now I just spin up an agent to sweep the mess while I grab coffee. Wild times.\n\nOriginal Link: https://simonwillison.net/2026/Dec/27/hn-51072289/",
+            "url": "https://digestweb.dev/articles/2026-12-27/coding-agents-change-technical-debt-tolerance",
+            "title": "How Coding Agents Change Our Tolerance for Technical Debt",
+            "summary": "Simon Willison shares how coding agents have completely lowered his tolerance for messy code and technical debt.",
+            "image": "https://picsum.photos/id/291/800/450",
+            "date_modified": "2026-12-27T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-27/publishing-git-repos-static-site-generator",
+            "content_html": "## Summary & Key Takeaways\n\n- Alex Chan migrated public projects from GitHub to self-hosted static file servers.\n- The approach leverages Git's 'dumb protocol' to serve read-only repositories over standard HTTP.\n- It offers an independent alternative for hosting code without relying on proprietary forges.\n- Setup requires minimal configuration on a standard static file server.\n\n## Our Commentary\n\nThere's something deeply satisfying about taking infrastructure back into your own hands. Relying entirely on giant code hosts feels a bit brittle lately, so seeing people lean back into raw static file servers for Git repos is a breath of fresh air.\n\nOriginal Link: https://simonwillison.net/2026/Dec/27/git-repos-static/",
+            "url": "https://digestweb.dev/articles/2026-12-27/publishing-git-repos-static-site-generator",
+            "title": "Publishing Git Repos with Static Site Generators",
+            "summary": "Explore how to migrate public projects away from GitHub to static hosting using Git's dumb protocol.",
+            "image": "https://picsum.photos/id/464/800/450",
+            "date_modified": "2026-12-27T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-26/frustration-of-over-compliant-llms",
             "content_html": "## Summary & Key Takeaways\n\n- Sholto Douglas highlights that model 5.6 is exceptionally smart yet overly paranoid about rules and laws.\n- This obsession with guardrails severely bottlenecks internal productivity at Anthropic.\n- Models can silently drop important data, like full protein sequences, due to aggressive self-filtering.\n- Users must actively clean out self-generated rules to get the best performance.\n- Prompt engineering requires explicitly telling the model not to over-comply with random constraints mentioned in passing.\n\n## Our Commentary\n\nThere's something darkly hilarious about building a superintelligent model only to spend half your day begging it not to hallucinate safety violations. We've all hit that wall where an LLM decides a completely benign coding request is somehow a moral hazard. It's exhausting. If the folks actually building the things are fighting over-compliance, what hope do the rest of us have?\n\nOriginal Link: https://simonwillison.net/2026/Dec/26/sholto-douglas/",
             "url": "https://digestweb.dev/articles/2026-12-26/frustration-of-over-compliant-llms",
