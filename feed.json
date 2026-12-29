@@ -11,6 +11,33 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2026-12-28/cypress-16-6-0-adds-global-test-timeout",
+            "content_html": "## Summary & Key Takeaways\n\n- Cypress 16.6.0 introduces the `testTimeout` configuration option.\n- Automatically fails tests and their hooks when they exceed a chosen time limit.\n- Helps catch hanging tests and prevents CI pipelines from stalling indefinitely.\n- Hooks share the clock context during timeout calculations.\n- Simplifies debugging flaky or excessively slow end-to-end tests.\n\n## Our Commentary\n\nWe have all stared blankly at a CI run frozen for twenty minutes because a single Cypress test decided to hang. Having a native timeout option saves us from writing clumsy workarounds. It's a small change, but it makes dealing with flaky end-to-end tests just a tiny bit less painful.\n\nOriginal Link: https://www.cypress.io/blog/put-a-time-limit-on-every-cypress-test-with-testtimeout/",
+            "url": "https://digestweb.dev/articles/2026-12-28/cypress-16-6-0-adds-global-test-timeout",
+            "title": "Cypress 16.6.0 Adds Global testTimeout Configuration",
+            "summary": "Cypress introduces the testTimeout option to automatically fail tests that exceed a specified time limit.",
+            "image": "https://www.cypress.io/og/blog/post/put-a-time-limit-on-every-cypress-test-with-testtimeout.png?v=fdfd9275",
+            "date_modified": "2026-12-28T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-28/extraordinary-story-of-ffmpeg-and-fabrice-bellard",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the origins of FFmpeg started by Fabrice Bellard back in 2000.\n- Highlights how a single developer-driven utility became a foundational pillar of the internet.\n- Examines the community effort required to maintain such a massive and complex codebase.\n- Touches upon its pervasive use across web video streaming and tooling pipelines.\n\n## Our Commentary\n\nWe take FFmpeg completely for granted. Almost every video tag on the web, every compression pipeline, and every media conversion tool relies on code written by Fabrice Bellard and countless maintainers. It's wild to think how much of the modern web rests on open-source foundations built decades ago.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/28/ffmpeg-history/",
+            "url": "https://digestweb.dev/articles/2026-12-28/extraordinary-story-of-ffmpeg-and-fabrice-bellard",
+            "title": "The Extraordinary Story of FFmpeg and Fabrice Bellard",
+            "summary": "A look back at how FFmpeg grew from a 2000 project into the invisible backbone of modern digital media.",
+            "image": "https://picsum.photos/id/893/800/450",
+            "date_modified": "2026-12-28T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-28/why-rex-is-a-useful-terminal-app",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the features and appeal of the Rex terminal application.\n- Highlights its usefulness for developers working across multiple remote machines.\n- Discusses how it prepares users for modern terminal multiplexing workflows.\n\n## Our Commentary\n\nTerminal tools are deeply personal. We've tried switching setups a hundred times only to crawl back to tmux. If Rex actually makes multi-machine workflows smoother without breaking muscle memory, it might be worth a look.\n\nOriginal Link: https://blog.master.dev/why-rex-is-useful-popular/",
+            "url": "https://digestweb.dev/articles/2026-12-28/why-rex-is-a-useful-terminal-app",
+            "title": "Why Rex is a Useful Terminal App for Multi-Computer Work",
+            "summary": "An overview of Rex, a terminal application designed for multiplexing and cross-computer workflows.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12569",
+            "date_modified": "2026-12-28T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-27/armin-ronacher-endings-and-beginnings-agents",
             "content_html": "## Summary & Key Takeaways\n\n- Armin Ronacher reflects on the current state and future needs of agentic engineering.\n- Many veteran developers are opting out of the AI conversation entirely, creating a painful community divide.\n- Open source won the battle for liberal licenses, but faces a new landscape dominated by LLM training and closed ecosystems.\n- Generative tools threaten existing labor models while simultaneously aligning with core open values.\n- Ronacher urges experienced voices to stay engaged rather than retreating from the technological shift.\n\n## Our Commentary\n\nI really feel the heaviness in Armin's words here. It's painful watching smart developers I respect just completely check out because they're exhausted by the hype cycle. But he's right—if the veterans leave the room, the ones building the next iteration won't have anyone pushing back on the bad ideas.\n\nOriginal Link: https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
             "url": "https://digestweb.dev/articles/2026-12-27/armin-ronacher-endings-and-beginnings-agents",

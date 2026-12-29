@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-28T07:51:06.915Z</updated>
+    <updated>2026-12-29T07:55:45.986Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,66 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Cypress 16.6.0 Adds Global testTimeout Configuration]]></title>
+        <id>https://digestweb.dev/articles/2026-12-28/cypress-16-6-0-adds-global-test-timeout</id>
+        <link href="https://digestweb.dev/articles/2026-12-28/cypress-16-6-0-adds-global-test-timeout"/>
+        <link rel="enclosure" href="https://www.cypress.io/og/blog/post/put-a-time-limit-on-every-cypress-test-with-testtimeout.png?v=fdfd9275" type="image/png"/>
+        <updated>2026-12-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Cypress introduces the testTimeout option to automatically fail tests that exceed a specified time limit.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Cypress 16.6.0 introduces the `testTimeout` configuration option.
+- Automatically fails tests and their hooks when they exceed a chosen time limit.
+- Helps catch hanging tests and prevents CI pipelines from stalling indefinitely.
+- Hooks share the clock context during timeout calculations.
+- Simplifies debugging flaky or excessively slow end-to-end tests.
+
+## Our Commentary
+
+We have all stared blankly at a CI run frozen for twenty minutes because a single Cypress test decided to hang. Having a native timeout option saves us from writing clumsy workarounds. It's a small change, but it makes dealing with flaky end-to-end tests just a tiny bit less painful.
+
+Original Link: https://www.cypress.io/blog/put-a-time-limit-on-every-cypress-test-with-testtimeout/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Extraordinary Story of FFmpeg and Fabrice Bellard]]></title>
+        <id>https://digestweb.dev/articles/2026-12-28/extraordinary-story-of-ffmpeg-and-fabrice-bellard</id>
+        <link href="https://digestweb.dev/articles/2026-12-28/extraordinary-story-of-ffmpeg-and-fabrice-bellard"/>
+        <link rel="enclosure" href="https://picsum.photos/id/893/800/450" type="image//id/893/800/450"/>
+        <updated>2026-12-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A look back at how FFmpeg grew from a 2000 project into the invisible backbone of modern digital media.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Explores the origins of FFmpeg started by Fabrice Bellard back in 2000.
+- Highlights how a single developer-driven utility became a foundational pillar of the internet.
+- Examines the community effort required to maintain such a massive and complex codebase.
+- Touches upon its pervasive use across web video streaming and tooling pipelines.
+
+## Our Commentary
+
+We take FFmpeg completely for granted. Almost every video tag on the web, every compression pipeline, and every media conversion tool relies on code written by Fabrice Bellard and countless maintainers. It's wild to think how much of the modern web rests on open-source foundations built decades ago.
+
+Original Link: https://tympanus.net/codrops/2026/12/28/ffmpeg-history/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Rex is a Useful Terminal App for Multi-Computer Work]]></title>
+        <id>https://digestweb.dev/articles/2026-12-28/why-rex-is-a-useful-terminal-app</id>
+        <link href="https://digestweb.dev/articles/2026-12-28/why-rex-is-a-useful-terminal-app"/>
+        <link rel="enclosure" href="https://blog.master.dev/wp-json/social-image-generator/v1/image/12569" type="image//wp-json/social-image-generator/v1/image/12569"/>
+        <updated>2026-12-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An overview of Rex, a terminal application designed for multiplexing and cross-computer workflows.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Explores the features and appeal of the Rex terminal application.
+- Highlights its usefulness for developers working across multiple remote machines.
+- Discusses how it prepares users for modern terminal multiplexing workflows.
+
+## Our Commentary
+
+Terminal tools are deeply personal. We've tried switching setups a hundred times only to crawl back to tmux. If Rex actually makes multi-machine workflows smoother without breaking muscle memory, it might be worth a look.
+
+Original Link: https://blog.master.dev/why-rex-is-useful-popular/]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Endings and Beginnings: Armin Ronacher on Agentic Engineering]]></title>
         <id>https://digestweb.dev/articles/2026-12-27/armin-ronacher-endings-and-beginnings-agents</id>
