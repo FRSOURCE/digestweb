@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-29T07:55:45.986Z</updated>
+    <updated>2026-12-30T07:39:59.165Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -14,6 +14,151 @@
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
     <rights>Copyright 2026 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Amos Wenger on the Shift from Artisanal Coding to Invention]]></title>
+        <id>https://digestweb.dev/articles/2026-12-30/amos-wenger-artisanal-coding-invention</id>
+        <link href="https://digestweb.dev/articles/2026-12-30/amos-wenger-artisanal-coding-invention"/>
+        <link rel="enclosure" href="https://picsum.photos/id/9/800/450" type="image//id/9/800/450"/>
+        <updated>2026-12-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A reflection on letting go of manual code craftsmanship in favor of higher-level agentic agency.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Captures Amos Wenger's perspective on transitioning away from writing every line of code by hand.
+- Compares hand-coding arguments to youthful debates over zero-based indexing.
+- Frames LLM-assisted workflows as an upgrade toward pure software invention.
+
+## Our Commentary
+
+There's a grieving process for people who genuinely loved typing out brackets all night. But reading quotes like this makes me realize we're all just trying to convince ourselves that our new robot overlords are actually cool tools.
+
+Original Link: https://simonwillison.net/2026/Dec/30/amos-wenger/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Voice-Controlled 3D Printing with OpenAI Skydive]]></title>
+        <id>https://digestweb.dev/articles/2026-12-30/voice-controlled-3d-printing-openai-skydive</id>
+        <link href="https://digestweb.dev/articles/2026-12-30/voice-controlled-3d-printing-openai-skydive"/>
+        <link rel="enclosure" href="https://picsum.photos/id/288/800/450" type="image//id/288/800/450"/>
+        <updated>2026-12-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Simon Willison shares a futuristic workflow using voice commands to model and print 3D objects.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Demonstrates voice control of Bambu Studio using OpenAI's Skydive interface.
+- Describes a workflow from spoken prompt to generated 3D model and print execution.
+- Highlights the tangible, sci-fi feeling of modern multimodal AI tooling.
+
+## Our Commentary
+
+I want to dismiss this as a flashy gimmick, but talking to my computer and having a physical object drop onto a printer bed sounds too fun to ignore. We are living in a weird cartoon.
+
+Original Link: https://simonwillison.net/2026/Dec/30/jarvis/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasette Video Advent Calendar Retrospective]]></title>
+        <id>https://digestweb.dev/articles/2026-12-29/datasette-video-advent-calendar-retrospective</id>
+        <link href="https://digestweb.dev/articles/2026-12-29/datasette-video-advent-calendar-retrospective"/>
+        <link rel="enclosure" href="https://static.simonwillison.net/static/2026/datasette-advent-grid.webp" type="image/webp"/>
+        <updated>2026-12-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Simon Willison reflects on publishing 25 daily feature videos and using coding agents for video editing.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Details a month-long experiment shipping 25 daily videos for the Datasette ecosystem.
+- Highlights the challenge of balancing major software releases with content creation.
+- Discusses leveraging coding agents to streamline video editing and transcript generation.
+
+## Our Commentary
+
+Commitment issues with video creation are so real for developers. Forcing yourself to ship a daily video for a whole month sounds like psychological torture, but the workflow wins at the end are fascinating.
+
+Original Link: https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Elevating Web UX with View Transitions]]></title>
+        <id>https://digestweb.dev/articles/2026-12-29/elevating-web-ux-with-view-transitions</id>
+        <link href="https://digestweb.dev/articles/2026-12-29/elevating-web-ux-with-view-transitions"/>
+        <link rel="enclosure" href="https://blog.master.dev/wp-json/social-image-generator/v1/image/12653" type="image//wp-json/social-image-generator/v1/image/12653"/>
+        <updated>2026-12-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A quick reminder on how View Transitions bridge the gap between static pages and native app fluidity.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Spotlights View Transitions as a tiny change with a massive impact on perceived polish.
+- Explains how animating elements between page states makes web apps feel native.
+- Encourages developers to adopt browser-native transition APIs over heavy JS workarounds.
+
+## Our Commentary
+
+View Transitions are genuinely magical when implemented right. It's one of those rare platform additions that instantly tricks your brain into thinking a clunky web page is a buttery-smooth native app.
+
+Original Link: https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub Alternatives for the AI Era]]></title>
+        <id>https://digestweb.dev/articles/2026-12-29/github-alternatives-for-ai-era</id>
+        <link href="https://digestweb.dev/articles/2026-12-29/github-alternatives-for-ai-era"/>
+        <link rel="enclosure" href="https://picsum.photos/id/471/800/450" type="image//id/471/800/450"/>
+        <updated>2026-12-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An overview of emerging code hosting and version control platforms built to handle heavy agentic loads.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Examines how standard developer platforms struggle with massive automated agent traffic.
+- Highlights early AI-native alternatives like Entire, Anthropic's Scion, and OpenAI's Pando.
+- Questions whether traditional git workflows need a total overhaul for autonomous systems.
+
+## Our Commentary
+
+It makes total sense that GitHub is straining when thousands of background scripts start slamming PRs and issues simultaneously. We built tools for humans, and now the bots are taking over the commit history.
+
+Original Link: https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/]]></content>
+        <author>
+            <name>Gergely Orosz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Manual vs. Automated Accessibility Testing]]></title>
+        <id>https://digestweb.dev/articles/2026-12-29/manual-vs-automated-accessibility-testing</id>
+        <link href="https://digestweb.dev/articles/2026-12-29/manual-vs-automated-accessibility-testing"/>
+        <link rel="enclosure" href="https://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg" type="image/jpg"/>
+        <updated>2026-12-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An honest look at where automated accessibility checkers fall short and why human eyes are still essential.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Compares the strengths and weaknesses of automated and manual accessibility audits.
+- Emphasizes that automated scripts miss critical contextual interaction barriers.
+- Advocates for a hybrid approach to ensure truly usable web applications.
+
+## Our Commentary
+
+We rely way too much on CI accessibility bots that check color contrast and call it a day. Real human testing remains the only way to catch the messy reality of actual assistive tech usage.
+
+Original Link: https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Niels Provos on Bcrypt, Honeypots, and AI Agents]]></title>
+        <id>https://digestweb.dev/articles/2026-12-29/niels-provos-bcrypt-honeypots-ai-agents</id>
+        <link href="https://digestweb.dev/articles/2026-12-29/niels-provos-bcrypt-honeypots-ai-agents"/>
+        <link rel="enclosure" href="https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png" type="image/png"/>
+        <updated>2026-12-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A wide-ranging interview with bcrypt co-creator Niels Provos on security, hackathons, and agentic systems.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Features an in-depth conversation with bcrypt co-creator Niels Provos.
+- Touches on the historical origins of hackathons and early cryptographic code.
+- Explores security considerations for emerging AI agent workflows.
+
+## Our Commentary
+
+It's wild reading stuff from folks who built the foundational plumbing of the web we take for granted every day. Hearing Provos talk about security after watching the entire industry pivot to stochastic parrots feels like a nice anchor to reality.
+
+Original Link: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Cypress 16.6.0 Adds Global testTimeout Configuration]]></title>
         <id>https://digestweb.dev/articles/2026-12-28/cypress-16-6-0-adds-global-test-timeout</id>
