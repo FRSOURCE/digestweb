@@ -23,6 +23,84 @@
             }
         },
         {
+            "id": "https://digestweb.dev/articles/2026-12-30/codrops-creative-web-roundup-blender-to-web",
+            "content_html": "## Summary & Key Takeaways\n\n- Showcases experiments bridging Blender models and web platforms.\n- Features a motion-first Astro starter template for content sites.\n- Highlights unique typography designed to emphasize code blocks.\n\n## Our Commentary\n\nIt's always refreshing to take a break from heavy backend tooling and look at weird, beautiful web experiments. The browser remains an incredible canvas when people push it past standard enterprise dashboards.\n\nOriginal Link: https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/",
+            "url": "https://digestweb.dev/articles/2026-12-30/codrops-creative-web-roundup-blender-to-web",
+            "title": "Codrops Creative Web Roundup: Blender to Web and Motion Astro",
+            "summary": "Codrops highlights creative web experiments including Blender-to-Web pipelines, motion-first Astro starters, and code-highlight fonts.",
+            "image": "https://picsum.photos/id/881/800/450",
+            "date_modified": "2026-12-30T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-30/creating-realistic-shadows-when-elements-overlap-in-css",
+            "content_html": "## Summary & Key Takeaways\n\n- Explains why default box-shadows fail visually when UI components intersect.\n- Demonstrates multi-layered CSS shadow techniques for accurate depth perception.\n- Improves component layering aesthetics in design systems.\n\n## Our Commentary\n\nThere is a very specific kind of visual itch that standard single-layer box-shadows fail to scratch when cards overlap. This breakdown hits right at the intersection of polish and practicality.\n\nOriginal Link: https://blog.master.dev/creating-realistic-shadows-when-elements-overlap/",
+            "url": "https://digestweb.dev/articles/2026-12-30/creating-realistic-shadows-when-elements-overlap-in-css",
+            "title": "Creating Realistic Shadows When Elements Overlap in CSS",
+            "summary": "Learn how to move beyond basic box-shadows to render realistic multi-elevation shadows when UI elements overlap.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12651",
+            "date_modified": "2026-12-30T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-30/githubs-top-coding-agent-and-automation-posts-of-2026",
+            "content_html": "## Summary & Key Takeaways\n\n- Compiles the most popular developer-focused content published by GitHub in 2026.\n- Focuses heavily on the rise of coding agents and workflow automation.\n- Reviews advanced Git mechanics and inner-working deep dives.\n\n## Our Commentary\n\nA nice little nostalgia trip for a year where coding agents completely dominated our Slack channels. Looking back at how much workflows shifted in just twelve months is genuinely dizzying.\n\nOriginal Link: https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+            "url": "https://digestweb.dev/articles/2026-12-30/githubs-top-coding-agent-and-automation-posts-of-2026",
+            "title": "GitHub's Top Coding Agent and Automation Posts of 2026",
+            "summary": "A retrospective look at GitHub's most read articles on coding agents, Git workflows, and automation throughout 2026.",
+            "image": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png",
+            "date_modified": "2026-12-30T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-30/how-ai-is-changing-software-development-essays-from-engineers",
+            "content_html": "## Summary & Key Takeaways\n\n- Features excerpts from category winners of a recent software engineering essay contest.\n- Compiles dozens of firsthand accounts from practitioners building with AI.\n- Explores shifts in productivity, testing, and system design.\n\n## Our Commentary\n\nGetting past the marketing hype to read what working engineers actually think about AI assistants is always worth the click. Turns out we are all collectively figuring this out on the fly.\n\nOriginal Link: https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/",
+            "url": "https://digestweb.dev/articles/2026-12-30/how-ai-is-changing-software-development-essays-from-engineers",
+            "title": "How AI is Changing Software Development: Essays from Engineers",
+            "summary": "The Pragmatic Engineer shares winning essays from software engineers exploring the real-world impact of AI on daily coding workflows.",
+            "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/size/w1200/2026/12/HaoMMLkWoAATK8x.jpeg",
+            "date_modified": "2026-12-30T00:00:00.000Z",
+            "author": {
+                "name": "Gergely Orosz"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-30/pnpm-10-34-11-security-update",
+            "content_html": "## Summary & Key Takeaways\n\n- Blocks JSON escapes and section headers in .npmrc files to prevent environment variable leaks.\n- Fixes virtual store directory collision issues between URL, Git, and local path dependencies.\n- Rejects malformed tarballs with invalid entry sizes or PAX record lengths.\n- Updates semver to prevent excessive CPU usage on complex version ranges.\n- Resolves concurrent execution hanging issues in workspace runs.\n\n## Our Commentary\n\nThe `.npmrc` environment leak vulnerability is terrifyingly subtle. We take configuration files for granted, making these kinds of hardening patches exceptionally important.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v10.34.11",
+            "url": "https://digestweb.dev/articles/2026-12-30/pnpm-10-34-11-security-update",
+            "title": "pnpm 10.34.11 Security Update",
+            "summary": "A security patch for pnpm v10 fixes environment variable leakage in .npmrc files and guards against crafted tarball attacks.",
+            "image": "https://opengraph.githubassets.com/8f6694195eff01a9ca802d5507d76cdadf6f188f4da59887a7e0874c810c4457/pnpm/pnpm/releases/tag/v10.34.11",
+            "date_modified": "2026-12-30T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-30/pnpm-11-29-2-security-and-patch-release",
+            "content_html": "## Summary & Key Takeaways\n\n- Revokes trust in a compromised Node.js release key from December 2026.\n- Adds verification for newly issued Node.js release keys.\n- Upgrades embedded `tar` and `minimatch` packages to patch known vulnerabilities.\n- Fixes engineStrict checks for projects using pinned runtime dependencies.\n- Reduces memory consumption during dependency resolution in large workspaces.\n\n## Our Commentary\n\nSecurity maintenance in package managers is exhausting work, and this release shows just how fragile upstream signing keys can be. Glad to see quick patches for the tar and minimatch issues.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v11.29.2",
+            "url": "https://digestweb.dev/articles/2026-12-30/pnpm-11-29-2-security-and-patch-release",
+            "title": "pnpm 11.29.2 Security and Patch Release",
+            "summary": "pnpm 11.29.2 adds support for new Node.js release keys, revokes compromised ones, and fixes dependency vulnerabilities.",
+            "image": "https://opengraph.githubassets.com/c499b8b0fd46e36f6c2e654dd7afc33b5d11c51d90347caa39ca3070b697a46f/pnpm/pnpm/releases/tag/v11.29.2",
+            "date_modified": "2026-12-30T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-30/pnpm-13-alpha-1-released",
+            "content_html": "## Summary & Key Takeaways\n\n- Adds experimental security scanner support compatible with Bun's Security Scanner API.\n- Changes override behavior to correctly target packages installed under npm: aliases.\n- Removes legacy recursiveInstall workspace settings, enforcing stricter validation.\n- Fails frozen lockfile installs if Git conflict markers are detected.\n- Updates CLI execution requirements for `pnnx --shell-mode`.\n\n## Our Commentary\n\nAlpha releases always feel like a peek into a slightly chaotic future. We love seeing pnpm aggressively tackle supply-chain security with native scanner APIs, but breaking changes to workspace settings mean migration won't be entirely painless.\n\nOriginal Link: https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.1",
+            "url": "https://digestweb.dev/articles/2026-12-30/pnpm-13-alpha-1-released",
+            "title": "pnpm v13 Alpha 1 Released",
+            "summary": "The first alpha for pnpm 13 introduces experimental security scanning, stricter alias overrides, and removes legacy workspace settings.",
+            "image": "https://opengraph.githubassets.com/a1cb59e6c8b9139a6d3a4083971ca122d574a0c35aee667777eae3f3bc40ff5b/pnpm/pnpm/releases/tag/v13.0.0-alpha.1",
+            "date_modified": "2026-12-30T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2026-12-30/simon-willison-on-helen-toners-take-on-googles-ai-security",
+            "content_html": "## Summary & Key Takeaways\n\n- Quotes Helen Toner critiquing Google's ambiguous statements about testing environment security.\n- Highlights the lack of transparency around potential model weight exfiltration.\n- Emphasizes the unprecedented nature of such security breaches for leading AI labs.\n\n## Our Commentary\n\nCorporate PR speak around AI security incidents drives us crazy. If proprietary weights walked out the door, just say it instead of hiding behind cryptic compliance jargon.\n\nOriginal Link: https://simonwillison.net/2026/Dec/30/helen-toner/",
+            "url": "https://digestweb.dev/articles/2026-12-30/simon-willison-on-helen-toners-take-on-googles-ai-security",
+            "title": "Simon Willison on Helen Toner's Take on Google's AI Security",
+            "summary": "Simon Willison shares insights from Helen Toner regarding vague corporate announcements on potential AI model weight exfiltration.",
+            "image": "https://picsum.photos/id/133/800/450",
+            "date_modified": "2026-12-30T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-30/voice-controlled-3d-printing-openai-skydive",
             "content_html": "## Summary & Key Takeaways\n\n- Demonstrates voice control of Bambu Studio using OpenAI's Skydive interface.\n- Describes a workflow from spoken prompt to generated 3D model and print execution.\n- Highlights the tangible, sci-fi feeling of modern multimodal AI tooling.\n\n## Our Commentary\n\nI want to dismiss this as a flashy gimmick, but talking to my computer and having a physical object drop onto a printer bed sounds too fun to ignore. We are living in a weird cartoon.\n\nOriginal Link: https://simonwillison.net/2026/Dec/30/jarvis/",
             "url": "https://digestweb.dev/articles/2026-12-30/voice-controlled-3d-printing-openai-skydive",
