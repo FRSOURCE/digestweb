@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://digestweb.dev/</id>
     <title>digestweb.dev</title>
-    <updated>2026-12-31T07:43:54.731Z</updated>
+    <updated>2027-01-01T07:54:41.253Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Jakub Freisler</name>
@@ -13,7 +13,76 @@
     <link rel="self" href="https://digestweb.dev/feed.atom"/>
     <subtitle>Daily curated web dev news by FRSOURCE</subtitle>
     <logo>https://digestweb.dev/logo.svg</logo>
-    <rights>Copyright 2026 FRSOURCE</rights>
+    <rights>Copyright 2027 FRSOURCE</rights>
+    <entry>
+        <title type="html"><![CDATA[Grok 5 and River-1-Base Drop at the End of 2026]]></title>
+        <id>https://digestweb.dev/articles/2026-12-31/grok-5-and-river-1-base-drops</id>
+        <link href="https://digestweb.dev/articles/2026-12-31/grok-5-and-river-1-base-drops"/>
+        <link rel="enclosure" href="https://picsum.photos/id/707/800/450" type="image//id/707/800/450"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An overview of two massive model drops closing out 2026: Grok 5 and the open-weight River-1-Base.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- SpaceXSI announced Grok 5, a 1.8-trillion parameter looped transformer trained on 100 trillion tokens.
+- Grok 5 was trained on 220,000 NVIDIA GPUs over 11 days using a new C++ stack.
+- River-1-Base launched as a 2.66T-parameter open-weight model with a 1M context window.
+- River built their model with a tiny team of four in roughly 60 days.
+
+## Our Commentary
+
+The sheer scale of these training runs is dizzying. Training a massive model in days using hundreds of thousands of GPUs just sounds like science fiction. I'm honestly more fascinated by how small teams are managing to push out massive open-weight models while the giants burn through data center power grids.
+
+Original Link: https://simonwillison.net/2026/Dec/31/grok-5-river-1/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The State of LLMs: 2026 Review and 2027 Outlook]]></title>
+        <id>https://digestweb.dev/articles/2026-12-31/state-of-llms-2026-review-outlook</id>
+        <link href="https://digestweb.dev/articles/2026-12-31/state-of-llms-2026-review-outlook"/>
+        <link rel="enclosure" href="https://substackcdn.com/image/fetch/$s_!LuOy!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png" type="image/png"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A technical retrospective on the massive AI shifts of 2026 with an eye toward what comes next.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- Reviews the major machine learning milestones and architectural shifts of 2026.
+- Analyzes which techniques actually delivered in production versus the hype.
+- Forecasts upcoming trends in model efficiency, inference, and agentic workflows for 2027.
+
+## Our Commentary
+
+We always look forward to these end-of-year technical breakdowns. It's wild seeing how fast the goalposts move. What felt groundbreaking in January often looks quaint by December. I'm genuinely curious if 2027 will bring actual architectural breakthroughs or just more brute-force scaling.
+
+Original Link: https://magazine.sebastianraschka.com/p/the-state-of-llms-2026]]></content>
+        <author>
+            <name>Sebastian Raschka</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unkernel Runs a Real Linux Kernel in WebAssembly]]></title>
+        <id>https://digestweb.dev/articles/2026-12-31/unkernel-linux-kernel-webassembly</id>
+        <link href="https://digestweb.dev/articles/2026-12-31/unkernel-linux-kernel-webassembly"/>
+        <link rel="enclosure" href="https://picsum.photos/id/431/800/450" type="image//id/431/800/450"/>
+        <updated>2026-12-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Discover unkernel, a project that compiles a genuine Linux kernel to WebAssembly for fast, lightweight micro-VM sandboxing.]]></summary>
+        <content type="html"><![CDATA[## Summary & Key Takeaways
+
+- unkernel compiles a real Linux kernel directly into WebAssembly.
+- Handles system calls natively within the WASM runtime rather than emulating an entire machine.
+- Maintained by Pooya Parsa of the UnJS ecosystem.
+- Can be used via unkernel-rs as a micro-VM in Python and Rust.
+- Enables cheap Linux environments inside serverless functions like Cloudflare Durable Objects.
+
+## Our Commentary
+
+I love weird systems engineering experiments like this. Running a full Linux kernel inside WASM without reaching for heavy hardware emulation feels like wizardry. There is massive potential here for lightweight serverless sandboxes that don't make you want to cry when configuring them.
+
+Original Link: https://simonwillison.net/2026/Dec/31/unkernel/]]></content>
+        <author>
+            <name>Simon Willison</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Amos Wenger on the Shift from Artisanal Coding to Invention]]></title>
         <id>https://digestweb.dev/articles/2026-12-30/amos-wenger-artisanal-coding-invention</id>
