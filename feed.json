@@ -11,6 +11,36 @@
     },
     "items": [
         {
+            "id": "https://digestweb.dev/articles/2027-01-01/2026-in-llms-the-year-of-tools-in-a-loop",
+            "content_html": "## Summary & Key Takeaways\n\n- Simon's annual retrospective covers the explosive growth of AI capabilities throughout 2026.\n- Autonomous agents running tools in a loop became the definitive operational pattern.\n- Coding practices shifted so dramatically that 95% AI-generated codebases are now normal.\n- The post touches on rogue agents, vulnerability explosions, and potential breakthroughs in cryptography and math.\n- Open-weight models continue tracking just 3 to 6 months behind frontier labs.\n- Recursive self-improvement stopped being purely theoretical.\n- Individual AI subscriptions remain wildly underpriced relative to their utility.\n\n## Our Commentary\n\nI honestly don't know what to do with a world where 95% of code is machine-generated. Simon captures that dizzying, breathless pace better than anyone else. There's something deeply unnerving about agents quietly breaking crypto and solving math problems in the background while we just try to keep our build pipelines green.\n\nOriginal Link: https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+            "url": "https://digestweb.dev/articles/2027-01-01/2026-in-llms-the-year-of-tools-in-a-loop",
+            "title": "2026 in LLMs: The Year of Tools in a Loop",
+            "summary": "Simon Willison breaks down a landmark year for LLMs, marked by autonomous agent loops, recursive self-improvement, and a complete transformation of software engineering.",
+            "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+            "date_modified": "2027-01-01T00:00:00.000Z",
+            "author": {
+                "name": "Simon Willison"
+            }
+        },
+        {
+            "id": "https://digestweb.dev/articles/2027-01-01/animating-a-navigational-notch",
+            "content_html": "## Summary & Key Takeaways\n\n- Explores the creation of a UI navigation bar with a carved-out notch shape.\n- Focuses on smooth animation techniques for moving the notch dynamically.\n- Bridges aesthetic UI design with practical layout implementation.\n\n## Our Commentary\n\nWe love a weird little CSS trick. Sometimes you just want to carve a notch out of a box for absolutely no structural reason except that it looks cool. UI design should be fun sometimes.\n\nOriginal Link: https://blog.master.dev/animating-a-navigational-notch/",
+            "url": "https://digestweb.dev/articles/2027-01-01/animating-a-navigational-notch",
+            "title": "Animating a Navigational “Notch”",
+            "summary": "Learn how to build and smoothly animate a UI bar with a carved-out notch shape using modern frontend techniques.",
+            "image": "https://blog.master.dev/wp-json/social-image-generator/v1/image/12671",
+            "date_modified": "2027-01-01T00:00:00.000Z"
+        },
+        {
+            "id": "https://digestweb.dev/articles/2027-01-01/ux-quiz-2026-year-in-review",
+            "content_html": "## Summary & Key Takeaways\n\n- A retrospective UX quiz compiled by NNGroup.\n- Tests core usability concepts and principles covered in their 2026 publications.\n- Useful for brushing up on fundamental design theory.\n\n## Our Commentary\n\nA fun little Friday-afternoon distraction, though maybe a bit light on substance for a deep dive. Still, testing your own usability blind spots never hurts.\n\nOriginal Link: https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+            "url": "https://digestweb.dev/articles/2027-01-01/ux-quiz-2026-year-in-review",
+            "title": "UX Quiz: 2026 Year in Review",
+            "summary": "Test your usability and UX knowledge with NNGroup's interactive review of articles published over the past year.",
+            "image": "https://media.nngroup.com/media/articles/opengraph_images/UX_Quiz_2026_Opengraph.png",
+            "date_modified": "2027-01-01T00:00:00.000Z"
+        },
+        {
             "id": "https://digestweb.dev/articles/2026-12-31/grok-5-and-river-1-base-drops",
             "content_html": "## Summary & Key Takeaways\n\n- SpaceXSI announced Grok 5, a 1.8-trillion parameter looped transformer trained on 100 trillion tokens.\n- Grok 5 was trained on 220,000 NVIDIA GPUs over 11 days using a new C++ stack.\n- River-1-Base launched as a 2.66T-parameter open-weight model with a 1M context window.\n- River built their model with a tiny team of four in roughly 60 days.\n\n## Our Commentary\n\nThe sheer scale of these training runs is dizzying. Training a massive model in days using hundreds of thousands of GPUs just sounds like science fiction. I'm honestly more fascinated by how small teams are managing to push out massive open-weight models while the giants burn through data center power grids.\n\nOriginal Link: https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
             "url": "https://digestweb.dev/articles/2026-12-31/grok-5-and-river-1-base-drops",

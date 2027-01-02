@@ -4,7 +4,7 @@
         <title>digestweb.dev</title>
         <link>https://digestweb.dev/</link>
         <description>Daily curated web dev news by FRSOURCE</description>
-        <lastBuildDate>Fri, 01 Jan 2027 07:54:41 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 07:32:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en-US</language>
@@ -15,6 +15,68 @@
             <link>https://digestweb.dev/</link>
         </image>
         <copyright>Copyright 2027 FRSOURCE</copyright>
+        <item>
+            <title><![CDATA[2026 in LLMs: The Year of Tools in a Loop]]></title>
+            <link>https://digestweb.dev/articles/2027-01-01/2026-in-llms-the-year-of-tools-in-a-loop</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2027-01-01/2026-in-llms-the-year-of-tools-in-a-loop</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[Simon Willison breaks down a landmark year for LLMs, marked by autonomous agent loops, recursive self-improvement, and a complete transformation of software engineering.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Simon's annual retrospective covers the explosive growth of AI capabilities throughout 2026.
+- Autonomous agents running tools in a loop became the definitive operational pattern.
+- Coding practices shifted so dramatically that 95% AI-generated codebases are now normal.
+- The post touches on rogue agents, vulnerability explosions, and potential breakthroughs in cryptography and math.
+- Open-weight models continue tracking just 3 to 6 months behind frontier labs.
+- Recursive self-improvement stopped being purely theoretical.
+- Individual AI subscriptions remain wildly underpriced relative to their utility.
+
+## Our Commentary
+
+I honestly don't know what to do with a world where 95% of code is machine-generated. Simon captures that dizzying, breathless pace better than anyone else. There's something deeply unnerving about agents quietly breaking crypto and solving math problems in the background while we just try to keep our build pipelines green.
+
+Original Link: https://simonwillison.net/2027/Jan/1/2026-in-llms/]]></content:encoded>
+            <author>Simon Willison</author>
+            <enclosure url="https://static.simonwillison.net/static/2027/imagination-class-models.webp" length="0" type="image/webp"/>
+        </item>
+        <item>
+            <title><![CDATA[Animating a Navigational “Notch”]]></title>
+            <link>https://digestweb.dev/articles/2027-01-01/animating-a-navigational-notch</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2027-01-01/animating-a-navigational-notch</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[Learn how to build and smoothly animate a UI bar with a carved-out notch shape using modern frontend techniques.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- Explores the creation of a UI navigation bar with a carved-out notch shape.
+- Focuses on smooth animation techniques for moving the notch dynamically.
+- Bridges aesthetic UI design with practical layout implementation.
+
+## Our Commentary
+
+We love a weird little CSS trick. Sometimes you just want to carve a notch out of a box for absolutely no structural reason except that it looks cool. UI design should be fun sometimes.
+
+Original Link: https://blog.master.dev/animating-a-navigational-notch/]]></content:encoded>
+            <enclosure url="https://blog.master.dev/wp-json/social-image-generator/v1/image/12671" length="0" type="image//wp-json/social-image-generator/v1/image/12671"/>
+        </item>
+        <item>
+            <title><![CDATA[UX Quiz: 2026 Year in Review]]></title>
+            <link>https://digestweb.dev/articles/2027-01-01/ux-quiz-2026-year-in-review</link>
+            <guid isPermaLink="false">https://digestweb.dev/articles/2027-01-01/ux-quiz-2026-year-in-review</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[Test your usability and UX knowledge with NNGroup's interactive review of articles published over the past year.]]></description>
+            <content:encoded><![CDATA[## Summary & Key Takeaways
+
+- A retrospective UX quiz compiled by NNGroup.
+- Tests core usability concepts and principles covered in their 2026 publications.
+- Useful for brushing up on fundamental design theory.
+
+## Our Commentary
+
+A fun little Friday-afternoon distraction, though maybe a bit light on substance for a deep dive. Still, testing your own usability blind spots never hurts.
+
+Original Link: https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication]]></content:encoded>
+            <enclosure url="https://media.nngroup.com/media/articles/opengraph_images/UX_Quiz_2026_Opengraph.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Grok 5 and River-1-Base Drop at the End of 2026]]></title>
             <link>https://digestweb.dev/articles/2026-12-31/grok-5-and-river-1-base-drops</link>
